@@ -25950,12 +25950,6 @@
     "arch": ["x86_64"]
   },
   {
-    "packageName": "king-louie",
-    "description": "Easy to use GUI Personal AI Assistant. Win/Linux/Mac...",
-    "icon": "https://raw.githubusercontent.com/Portable-Linux-Apps/Portable-Linux-Apps.github.io/main/icons/king-louie.png",
-    "arch": ["x86_64"]
-  },
-  {
     "packageName": "king-pong",
     "description": "Retro Pong-inspired arcade campaign game for browsers, Android, Linux, and Windows, with multiplayer, progressive paddle shapes, and a secret ending...",
     "icon": "https://raw.githubusercontent.com/Portable-Linux-Apps/Portable-Linux-Apps.github.io/main/icons/king-pong.png",
@@ -27033,18 +27027,6 @@
     "packageName": "kunkun",
     "description": "An open source, cross-platform, extensible app launcher...",
     "icon": "https://raw.githubusercontent.com/Portable-Linux-Apps/Portable-Linux-Apps.github.io/main/icons/kunkun.png",
-    "arch": ["x86_64"]
-  },
-  {
-    "packageName": "kunyin-desktop",
-    "description": "A desktop music player that aggregates audio sources from multiple platforms...",
-    "icon": "https://raw.githubusercontent.com/Portable-Linux-Apps/Portable-Linux-Apps.github.io/main/icons/kunyin-desktop.png",
-    "arch": ["x86_64"]
-  },
-  {
-    "packageName": "kura",
-    "description": "Scan, identify, organize, and transfer your PS1-PS5 & Vita game library (Windows, macOS, Linux), with a bundled PS5 payload for installs, cheats, saves, and fan control...",
-    "icon": "https://raw.githubusercontent.com/Portable-Linux-Apps/Portable-Linux-Apps.github.io/main/icons/kura.png",
     "arch": ["x86_64"]
   },
   {
@@ -28984,12 +28966,6 @@
     "description": "A full-stack web dashboard for browsing and managing AWS resources running on https://localstack.cloud. Provides an AWS Console-like experience for local development with support for S3, SQS, SNS, IAM, CloudFormation, Lambda, and DynamoDB.  Built with Fastify, React, and AWS SDK v3. Available as a web app, docker, standalone...",
     "icon": "https://raw.githubusercontent.com/Portable-Linux-Apps/Portable-Linux-Apps.github.io/main/icons/localstack-explorer.png",
     "arch": ["x86_64"]
-  },
-  {
-    "packageName": "localtusk",
-    "description": "Local PHP development environments, without Docker, with the ease of LocalWP — for any PHP project....",
-    "icon": "https://raw.githubusercontent.com/Portable-Linux-Apps/Portable-Linux-Apps.github.io/main/icons/localtusk.png",
-    "arch": ["x86_64","aarch64"]
   },
   {
     "packageName": "localwallet",
@@ -43935,6 +43911,12 @@
     "packageName": "pymss-studio",
     "description": "Cross-platform desktop GUI for music source separation....",
     "icon": "https://raw.githubusercontent.com/Portable-Linux-Apps/Portable-Linux-Apps.github.io/main/icons/pymss-studio.png",
+    "arch": ["x86_64"]
+  },
+  {
+    "packageName": "pyor",
+    "description": "GitHub pull request review app that groups the diff by importance (closed source, free for personal repositories)...",
+    "icon": "https://raw.githubusercontent.com/Portable-Linux-Apps/Portable-Linux-Apps.github.io/main/icons/pyor.png",
     "arch": ["x86_64"]
   },
   {
