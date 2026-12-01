@@ -54618,6 +54618,12 @@
     "arch": ["x86_64"]
   },
   {
+    "packageName": "termalin",
+    "description": "SSH and terminal client with SFTP, a database client and an RDP / VNC viewer...",
+    "icon": "https://raw.githubusercontent.com/Portable-Linux-Apps/Portable-Linux-Apps.github.io/main/icons/termalin.png",
+    "arch": ["x86_64"]
+  },
+  {
     "packageName": "termalith",
     "description": "SSH, Mosh, SFTP/FTP/FTPS, RDP and VNC, tunnels, serial, Telnet and network tools in one window (Tauri, Rust, React)....",
     "icon": "https://raw.githubusercontent.com/Portable-Linux-Apps/Portable-Linux-Apps.github.io/main/icons/termalith.png",
