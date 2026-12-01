@@ -43824,27 +43824,9 @@
     "arch": ["x86_64"]
   },
   {
-    "packageName": "ps3-game-scraper",
-    "description": "Browse, search, and download PS3 games with cover art, multiple download mirrors, and a self-updating desktop app for Windows, Mac, and Linux...",
-    "icon": "https://raw.githubusercontent.com/Portable-Linux-Apps/Portable-Linux-Apps.github.io/main/icons/ps3-game-scraper.png",
-    "arch": ["x86_64"]
-  },
-  {
-    "packageName": "ps4-game-scraper",
-    "description": "Browse, search, and download PS4 games with cover art, multiple download mirrors, and a self-updating desktop app for Windows, Mac, and Linux...",
-    "icon": "https://raw.githubusercontent.com/Portable-Linux-Apps/Portable-Linux-Apps.github.io/main/icons/ps4-game-scraper.png",
-    "arch": ["x86_64"]
-  },
-  {
     "packageName": "ps5-ffpfs-cli",
     "description": "A cross-platform CLI and GUI tool to pack and build PS5 homebrew images in the .ffpfsc container format for ShadowMountPlus (SMP)...",
     "icon": "https://raw.githubusercontent.com/Portable-Linux-Apps/Portable-Linux-Apps.github.io/main/icons/ps5-ffpfs-cli.png",
-    "arch": ["x86_64"]
-  },
-  {
-    "packageName": "ps5-game-scraper",
-    "description": "Browse, search, and download PS5 games with cover art, multiple download mirrors, and a self-updating desktop app for Windows, Mac, and Linux...",
-    "icon": "https://raw.githubusercontent.com/Portable-Linux-Apps/Portable-Linux-Apps.github.io/main/icons/ps5-game-scraper.png",
     "arch": ["x86_64"]
   },
   {
@@ -43905,12 +43887,6 @@
     "packageName": "psiche",
     "description": "A Markdown and Git writing tool for novelists. Every draft kept, every chapter restorable, every word provably yours....",
     "icon": "https://raw.githubusercontent.com/Portable-Linux-Apps/Portable-Linux-Apps.github.io/main/icons/psiche.png",
-    "arch": ["x86_64"]
-  },
-  {
-    "packageName": "psp-game-scraper",
-    "description": "Browse, search, and download PSP games with cover art, multiple download mirrors, and a self-updating desktop app for Windows, Mac, and Linux...",
-    "icon": "https://raw.githubusercontent.com/Portable-Linux-Apps/Portable-Linux-Apps.github.io/main/icons/psp-game-scraper.png",
     "arch": ["x86_64"]
   },
   {
@@ -53559,12 +53535,6 @@
     "packageName": "switch-frame-tap",
     "description": "stream games at up to 1080p60 with sound over USB-C or the network, no dock or capture card. Record MP4, take native-resolution screenshots, or use it as a webcam. Atmosphère sysmodule + viewers for Windows, Linux, macOS and Android/Android Tv....",
     "icon": "https://raw.githubusercontent.com/Portable-Linux-Apps/Portable-Linux-Apps.github.io/main/icons/switch-frame-tap.png",
-    "arch": ["x86_64"]
-  },
-  {
-    "packageName": "switch-game-scraper",
-    "description": "Browse, search, and download Nintendo Switch games with cover art, multiple download mirrors, and a self-updating desktop app for Windows, Mac, and Linux...",
-    "icon": "https://raw.githubusercontent.com/Portable-Linux-Apps/Portable-Linux-Apps.github.io/main/icons/switch-game-scraper.png",
     "arch": ["x86_64"]
   },
   {
