@@ -47610,12 +47610,6 @@
     "arch": ["x86_64"]
   },
   {
-    "packageName": "rtsp-inspector",
-    "description": "Free Community Edition RTSP stream tester and diagnostic tool for RTSP/RTP/RTCP/H.264 evidence, IP-camera troubleshooting, and JSON preview...",
-    "icon": "https://raw.githubusercontent.com/Portable-Linux-Apps/Portable-Linux-Apps.github.io/main/icons/rtsp-inspector.png",
-    "arch": ["x86_64"]
-  },
-  {
     "packageName": "ruach-studio",
     "description": "The Ultimate YuE2 Studio for Local AI Music Generation. YuE2 Musician, Drama 3 Narrator, AI Writer, Refiner (30+ nodes, Piano Roll, DAW), Cover Artist, MiniMax H3 Videographer, LoRA Trainer, Librarian. SUNO AI alternative...",
     "icon": "https://raw.githubusercontent.com/Portable-Linux-Apps/Portable-Linux-Apps.github.io/main/icons/ruach-studio.png",
@@ -49014,12 +49008,6 @@
     "arch": ["x86_64"]
   },
   {
-    "packageName": "sequence",
-    "description": "39% to 90%, answer time 14.0 s to 7.8 s. Local, Windows and macOS....",
-    "icon": "https://raw.githubusercontent.com/Portable-Linux-Apps/Portable-Linux-Apps.github.io/main/icons/sequence.png",
-    "arch": ["x86_64"]
-  },
-  {
     "packageName": "ser-player",
     "description": "Video player for SER files used for astronomy-imaging...",
     "icon": "https://raw.githubusercontent.com/Portable-Linux-Apps/Portable-Linux-Apps.github.io/main/icons/ser-player.png",
@@ -49168,12 +49156,6 @@
     "description": "Run and track all your Claude Code sessions, across several Claude accounts, in one window. Mac, Windows and Linux...",
     "icon": "https://raw.githubusercontent.com/Portable-Linux-Apps/Portable-Linux-Apps.github.io/main/icons/seshboard.png",
     "arch": ["x86_64","aarch64"]
-  },
-  {
-    "packageName": "session-craft",
-    "description": "Free Community Edition music practice app and stem separation workstation for private local songs, loops, speed, pitch, and six-stem rehearsal...",
-    "icon": "https://raw.githubusercontent.com/Portable-Linux-Apps/Portable-Linux-Apps.github.io/main/icons/session-craft.png",
-    "arch": ["x86_64"]
   },
   {
     "packageName": "session-desktop",
@@ -50424,12 +50406,6 @@
     "arch": ["x86_64"]
   },
   {
-    "packageName": "skylerx",
-    "description": "Cross-platform desktop database management tool (Navicat, DBeaver alternative), built with Electron + Vue 3 + Vite + TypeScript...",
-    "icon": "https://raw.githubusercontent.com/Portable-Linux-Apps/Portable-Linux-Apps.github.io/main/icons/skylerx.png",
-    "arch": ["x86_64","aarch64"]
-  },
-  {
     "packageName": "skylight-wallet",
     "description": "A modern, open-source, and self-custody Monero light-wallet built with Flutter...",
     "icon": "https://raw.githubusercontent.com/Portable-Linux-Apps/Portable-Linux-Apps.github.io/main/icons/skylight-wallet.png",
@@ -50925,12 +50901,6 @@
     "packageName": "socnetv",
     "description": "Social Network Analysis and Visualization software...",
     "icon": "https://raw.githubusercontent.com/Portable-Linux-Apps/Portable-Linux-Apps.github.io/main/icons/socnetv.png",
-    "arch": ["x86_64"]
-  },
-  {
-    "packageName": "socorin",
-    "description": "Lightweight open-source screenshot, annotation and screen recording tool for macOS, Windows and Linux. Built with Tauri v2, Rust and React...",
-    "icon": "https://raw.githubusercontent.com/Portable-Linux-Apps/Portable-Linux-Apps.github.io/main/icons/socorin.png",
     "arch": ["x86_64"]
   },
   {
@@ -54909,12 +54879,6 @@
     "packageName": "texada",
     "description": "natural language, image, broken TeX → valid LaTeX with preview...",
     "icon": "https://raw.githubusercontent.com/Portable-Linux-Apps/Portable-Linux-Apps.github.io/main/icons/texada.png",
-    "arch": ["x86_64"]
-  },
-  {
-    "packageName": "texmacs",
-    "description": "Free scientific text editor, inspired by TeX and GNU Emacs...",
-    "icon": "https://raw.githubusercontent.com/Portable-Linux-Apps/Portable-Linux-Apps.github.io/main/icons/texmacs.png",
     "arch": ["x86_64"]
   },
   {
@@ -59031,12 +58995,6 @@
     "packageName": "vivi",
     "description": "Fast, lightweight Rust media player (Slint + libmpv) inspired by Juxtopposed's VLC redesign...",
     "icon": "https://raw.githubusercontent.com/Portable-Linux-Apps/Portable-Linux-Apps.github.io/main/icons/vivi.png",
-    "arch": ["x86_64"]
-  },
-  {
-    "packageName": "vivi-music-de",
-    "description": "Vivi Music DE (PC Edition) is a sleek, cross-platform YouTube Music client built on Material 3 design principles. As the official desktop port of the acclaimed Vivi Music Android app, it delivers a native audio streaming experience across platforms...",
-    "icon": "https://raw.githubusercontent.com/Portable-Linux-Apps/Portable-Linux-Apps.github.io/main/icons/vivi-music-de.png",
     "arch": ["x86_64"]
   },
   {
