@@ -56352,12 +56352,6 @@
     "arch": ["x86_64"]
   },
   {
-    "packageName": "todesktop",
-    "description": "Take your web app codebase and transform it into a cross platform desktop app with native functionality...",
-    "icon": "https://raw.githubusercontent.com/Portable-Linux-Apps/Portable-Linux-Apps.github.io/main/icons/todesktop.png",
-    "arch": ["x86_64"]
-  },
-  {
     "packageName": "todo-bash",
     "description": "Todo list for the Bash command line...",
     "icon": "https://raw.githubusercontent.com/Portable-Linux-Apps/Portable-Linux-Apps.github.io/main/icons/todo-bash.png",
@@ -57195,12 +57189,6 @@
     "packageName": "tsukuyomi",
     "description": "AI novel import, reading and translation tool. Terminology, characters and memory banks provide context, with dedicated support for web novels and light novels; web version + Electron desktop version. An AI novel translator that supports multiple languages....",
     "icon": "https://raw.githubusercontent.com/Portable-Linux-Apps/Portable-Linux-Apps.github.io/main/icons/tsukuyomi.png",
-    "arch": ["x86_64"]
-  },
-  {
-    "packageName": "tsumugi",
-    "description": "Misskey client for advanced users...",
-    "icon": "https://raw.githubusercontent.com/Portable-Linux-Apps/Portable-Linux-Apps.github.io/main/icons/tsumugi.png",
     "arch": ["x86_64"]
   },
   {
@@ -60438,6 +60426,12 @@
     "arch": ["x86_64","aarch64"]
   },
   {
+    "packageName": "wallrus",
+    "description": "Turn your wallpaper into a window into another world — open-source Rust Three.js 3D wallpaper engine...",
+    "icon": "https://raw.githubusercontent.com/Portable-Linux-Apps/Portable-Linux-Apps.github.io/main/icons/wallrus.png",
+    "arch": ["x86_64"]
+  },
+  {
     "packageName": "walph",
     "description": "A cross-platform desktop IDE with Claude Code built in....",
     "icon": "https://raw.githubusercontent.com/Portable-Linux-Apps/Portable-Linux-Apps.github.io/main/icons/walph.png",
@@ -61575,12 +61569,6 @@
     "packageName": "witch-time",
     "description": "Unofficial static recompilation of Bayonetta 3. Builds the game on your PC from your own legally dumped copy. No game files, keys or SDK code included....",
     "icon": "https://raw.githubusercontent.com/Portable-Linux-Apps/Portable-Linux-Apps.github.io/main/icons/witch-time.png",
-    "arch": ["x86_64","aarch64"]
-  },
-  {
-    "packageName": "witnote",
-    "description": "WitNote is a local-first AI writing companion for macOS and Windows...",
-    "icon": "https://raw.githubusercontent.com/Portable-Linux-Apps/Portable-Linux-Apps.github.io/main/icons/witnote.png",
     "arch": ["x86_64","aarch64"]
   },
   {

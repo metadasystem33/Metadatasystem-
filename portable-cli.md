@@ -3,7 +3,7 @@
 | [Back to Home](index.md) | [Back to Applications](apps.md)
 | --- | --- |
 
-#### Here are listed **325** command line utilities: static and dynamic ELF binaries, or simple scripts.
+#### Here are listed **326** command line utilities: static and dynamic ELF binaries, or simple scripts.
 
 
 <div id="app-search-box" style="margin: 1em 0;">
@@ -404,6 +404,7 @@
 | <img loading="lazy" src="icons/vtm.png" width="48" height="48"><span class="arch-data" data-arch="x86_64" hidden></span> | [***vtm***](apps/vtm.md) | *Text-based desktop environment.*..[ *read more* ](apps/vtm.md)*!* | [*blob*](https://github.com/ivan-hc/AM/blob/main/programs/x86_64/vtm) **/** [*raw*](https://raw.githubusercontent.com/ivan-hc/AM/main/programs/x86_64/vtm) |
 | <img loading="lazy" src="icons/w2vgrep.png" width="48" height="48"><span class="arch-data" data-arch="x86_64" hidden></span> | [***w2vgrep***](apps/w2vgrep.md) | *semantic-grep for words with similar meaning to the query.*..[ *read more* ](apps/w2vgrep.md)*!* | [*blob*](https://github.com/ivan-hc/AM/blob/main/programs/x86_64/w2vgrep) **/** [*raw*](https://raw.githubusercontent.com/ivan-hc/AM/main/programs/x86_64/w2vgrep) |
 | <img loading="lazy" src="icons/walk.png" width="48" height="48"><span class="arch-data" data-arch="x86_64" hidden></span> | [***walk***](apps/walk.md) | *Terminal file manager.*..[ *read more* ](apps/walk.md)*!* | [*blob*](https://github.com/ivan-hc/AM/blob/main/programs/x86_64/walk) **/** [*raw*](https://raw.githubusercontent.com/ivan-hc/AM/main/programs/x86_64/walk) |
+| <img loading="lazy" src="icons/wallrus.png" width="48" height="48"><span class="arch-data" data-arch="x86_64" hidden></span> | [***wallrus***](apps/wallrus.md) | *Turn your wallpaper into a window into another world — open-source Rust Three.js 3D wallpaper engine.*..[ *read more* ](apps/wallrus.md)*!* | [*blob*](https://github.com/ivan-hc/AM/blob/main/programs/x86_64/wallrus) **/** [*raw*](https://raw.githubusercontent.com/ivan-hc/AM/main/programs/x86_64/wallrus) |
 | <img loading="lazy" src="icons/wethr.png" width="48" height="48"><span class="arch-data" data-arch="x86_64" hidden></span> | [***wethr***](apps/wethr.md) | *Command line weather tool.*..[ *read more* ](apps/wethr.md)*!* | [*blob*](https://github.com/ivan-hc/AM/blob/main/programs/x86_64/wethr) **/** [*raw*](https://raw.githubusercontent.com/ivan-hc/AM/main/programs/x86_64/wethr) |
 | <img loading="lazy" src="icons/wkp.png" width="48" height="48"><span class="arch-data" data-arch="x86_64" hidden></span> | [***wkp***](apps/wkp.md) | *A CLI tool designed to fetch Wikipedia excerpts written in Rust.*..[ *read more* ](apps/wkp.md)*!* | [*blob*](https://github.com/ivan-hc/AM/blob/main/programs/x86_64/wkp) **/** [*raw*](https://raw.githubusercontent.com/ivan-hc/AM/main/programs/x86_64/wkp) |
 | <img loading="lazy" src="icons/wtfutil.png" width="48" height="48"><span class="arch-data" data-arch="x86_64" hidden></span> | [***wtfutil***](apps/wtfutil.md) | *The personal information dashboard for your terminal.*..[ *read more* ](apps/wtfutil.md)*!* | [*blob*](https://github.com/ivan-hc/AM/blob/main/programs/x86_64/wtfutil) **/** [*raw*](https://raw.githubusercontent.com/ivan-hc/AM/main/programs/x86_64/wtfutil) |
