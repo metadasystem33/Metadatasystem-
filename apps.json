@@ -21888,12 +21888,6 @@
     "arch": ["x86_64","aarch64"]
   },
   {
-    "packageName": "gui-for-cli",
-    "description": "Make data driven webapps for your CLI tools...",
-    "icon": "https://raw.githubusercontent.com/Portable-Linux-Apps/Portable-Linux-Apps.github.io/main/icons/gui-for-cli.png",
-    "arch": ["x86_64"]
-  },
-  {
     "packageName": "guide-studio",
     "description": "Record your screen, polish it in the editor, and let AI do the tedious parts — all on your own machine...",
     "icon": "https://raw.githubusercontent.com/Portable-Linux-Apps/Portable-Linux-Apps.github.io/main/icons/guide-studio.png",
@@ -25896,12 +25890,6 @@
     "arch": ["x86_64"]
   },
   {
-    "packageName": "kawaicord",
-    "description": "Very kawaii discord, shelter, and your choice of vencord, equicord, or illegalcord...",
-    "icon": "https://raw.githubusercontent.com/Portable-Linux-Apps/Portable-Linux-Apps.github.io/main/icons/kawaicord.png",
-    "arch": ["x86_64"]
-  },
-  {
     "packageName": "kaya",
     "description": "Play, study, and analyze Go — free & open-source app with AI analysis and board recognition from photos...",
     "icon": "https://raw.githubusercontent.com/Portable-Linux-Apps/Portable-Linux-Apps.github.io/main/icons/kaya.png",
@@ -29620,12 +29608,6 @@
     "description": "This is a prototype of a local note-taking application built with Tauri, designed to enable the direct editing of .lake documents on the desktop using the Yuque Lake editor...",
     "icon": "https://raw.githubusercontent.com/Portable-Linux-Apps/Portable-Linux-Apps.github.io/main/icons/local-lake-notes.png",
     "arch": ["x86_64","aarch64"]
-  },
-  {
-    "packageName": "local-media-server",
-    "description": "Turn the movies and shows on your computer into a shared movie night...",
-    "icon": "https://raw.githubusercontent.com/Portable-Linux-Apps/Portable-Linux-Apps.github.io/main/icons/local-media-server.png",
-    "arch": ["x86_64"]
   },
   {
     "packageName": "local-notebook-lm-app",
