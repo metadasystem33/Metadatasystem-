@@ -10674,6 +10674,12 @@
     "arch": ["x86_64"]
   },
   {
+    "packageName": "convertidor",
+    "description": "A handy, high-precision unit converter...",
+    "icon": "https://raw.githubusercontent.com/Portable-Linux-Apps/Portable-Linux-Apps.github.io/main/icons/convertidor.png",
+    "arch": ["x86_64"]
+  },
+  {
     "packageName": "convex-panel",
     "description": "A React component for monitoring and debugging Convex applications...",
     "icon": "https://raw.githubusercontent.com/Portable-Linux-Apps/Portable-Linux-Apps.github.io/main/icons/convex-panel.png",
@@ -34650,12 +34656,6 @@
     "arch": ["x86_64"]
   },
   {
-    "packageName": "my-brain-is-full-crew-ui",
-    "description": "A team of 8+ AI agents and 14 specialized skills that manage your Obsidian vault so your brain doesn't have to...",
-    "icon": "https://raw.githubusercontent.com/Portable-Linux-Apps/Portable-Linux-Apps.github.io/main/icons/my-brain-is-full-crew-ui.png",
-    "arch": ["x86_64"]
-  },
-  {
     "packageName": "my-budget",
     "description": "Offline cross-platform budgeting solution built with Electron...",
     "icon": "https://raw.githubusercontent.com/Portable-Linux-Apps/Portable-Linux-Apps.github.io/main/icons/my-budget.png",
@@ -35098,12 +35098,6 @@
     "description": "Unofficial. Blood port based on EDuke32...",
     "icon": "https://raw.githubusercontent.com/Portable-Linux-Apps/Portable-Linux-Apps.github.io/main/icons/nblood.png",
     "arch": ["x86_64","aarch64"]
-  },
-  {
-    "packageName": "nbpojia-codex",
-    "description": "NB Armor-breaking Codex Assistant｜Cross-platform Codex Provider, prompt words, conversations, Skills/MCP and routing management desktop client. ....",
-    "icon": "https://raw.githubusercontent.com/Portable-Linux-Apps/Portable-Linux-Apps.github.io/main/icons/nbpojia-codex.png",
-    "arch": ["x86_64"]
   },
   {
     "packageName": "ncalayer-linux",
@@ -36009,12 +36003,6 @@
     "packageName": "nitrokey",
     "description": "Manage your Nitrokey devices...",
     "icon": "https://raw.githubusercontent.com/Portable-Linux-Apps/Portable-Linux-Apps.github.io/main/icons/nitrokey.png",
-    "arch": ["x86_64"]
-  },
-  {
-    "packageName": "nitrosense",
-    "description": "This application allows you to monitor CPU/GPU temperatures and performance, as well as control fans...",
-    "icon": "https://raw.githubusercontent.com/Portable-Linux-Apps/Portable-Linux-Apps.github.io/main/icons/nitrosense.png",
     "arch": ["x86_64"]
   },
   {
@@ -39588,12 +39576,6 @@
     "arch": ["x86_64"]
   },
   {
-    "packageName": "openxcom-extended",
-    "description": "OXCE, extended version of openXcom provide better mod support, QoL improvements, new game mechanics, improved and new GUIs...",
-    "icon": "https://raw.githubusercontent.com/Portable-Linux-Apps/Portable-Linux-Apps.github.io/main/icons/openxcom-extended.png",
-    "arch": ["x86_64"]
-  },
-  {
     "packageName": "openxcom3d",
     "description": "Terror From The Deep through a soldier's eyes, with the original assets and rules....",
     "icon": "https://raw.githubusercontent.com/Portable-Linux-Apps/Portable-Linux-Apps.github.io/main/icons/openxcom3d.png",
@@ -41700,12 +41682,6 @@
     "arch": ["x86_64"]
   },
   {
-    "packageName": "pengudroid",
-    "description": "No-KVM, no-container Android compatibility layer for Linux in Rust (Wine/Proton-style)....",
-    "icon": "https://raw.githubusercontent.com/Portable-Linux-Apps/Portable-Linux-Apps.github.io/main/icons/pengudroid.png",
-    "arch": ["x86_64"]
-  },
-  {
     "packageName": "penguin-citizen",
     "description": "Linux management tool for Star Citizen - install, configure, and launch with Wine/Proton...",
     "icon": "https://raw.githubusercontent.com/Portable-Linux-Apps/Portable-Linux-Apps.github.io/main/icons/penguin-citizen.png",
@@ -42039,12 +42015,6 @@
     "packageName": "phoenix-x-server",
     "description": "Unofficial. A new X server, written from scratch in Zig (not a fork). Designed to be a modern alternative to the Xorg server...",
     "icon": "https://raw.githubusercontent.com/Portable-Linux-Apps/Portable-Linux-Apps.github.io/main/icons/phoenix-x-server.png",
-    "arch": ["x86_64","aarch64"]
-  },
-  {
-    "packageName": "phosphor",
-    "description": "chat, diffs, files, terminal and artifacts in one window. Every pi provider, plus Claude Pro/Max and ChatGPT subscriptions. macOS, Linux, Windows...",
-    "icon": "https://raw.githubusercontent.com/Portable-Linux-Apps/Portable-Linux-Apps.github.io/main/icons/phosphor.png",
     "arch": ["x86_64","aarch64"]
   },
   {
@@ -43245,12 +43215,6 @@
     "packageName": "pocketcasts-electron",
     "description": "Pocket Casts wrapper with mapped media keys...",
     "icon": "https://raw.githubusercontent.com/Portable-Linux-Apps/Portable-Linux-Apps.github.io/main/icons/pocketcasts-electron.png",
-    "arch": ["x86_64"]
-  },
-  {
-    "packageName": "pocketpaw",
-    "description": "Your AI agent in 30 seconds. Not 30 hours. Self-hosted, open-source personal AI with desktop installer, multi-agent Command Center(Deep Work), and 7-layer security. Anthropic, OpenAI, or Ollama...",
-    "icon": "https://raw.githubusercontent.com/Portable-Linux-Apps/Portable-Linux-Apps.github.io/main/icons/pocketpaw.png",
     "arch": ["x86_64"]
   },
   {
@@ -46722,6 +46686,12 @@
     "arch": ["x86_64"]
   },
   {
+    "packageName": "recomp-launcher",
+    "description": "PC recomps, all in one place. Find, install, update and play PC recomps from one launcher...",
+    "icon": "https://raw.githubusercontent.com/Portable-Linux-Apps/Portable-Linux-Apps.github.io/main/icons/recomp-launcher.png",
+    "arch": ["x86_64"]
+  },
+  {
     "packageName": "recompose",
     "description": "Every model, in every harness, one gateway to run...",
     "icon": "https://raw.githubusercontent.com/Portable-Linux-Apps/Portable-Linux-Apps.github.io/main/icons/recompose.png",
@@ -47211,12 +47181,6 @@
     "packageName": "repath-studio",
     "description": "A cross-platform vector graphics editor...",
     "icon": "https://raw.githubusercontent.com/Portable-Linux-Apps/Portable-Linux-Apps.github.io/main/icons/repath-studio.png",
-    "arch": ["x86_64"]
-  },
-  {
-    "packageName": "repetier-host",
-    "description": "Repetier-Host is a 3D printing application developed by Hot-World GmbH & Co. KG...",
-    "icon": "https://raw.githubusercontent.com/Portable-Linux-Apps/Portable-Linux-Apps.github.io/main/icons/repetier-host.png",
     "arch": ["x86_64"]
   },
   {
@@ -48654,12 +48618,6 @@
     "arch": ["x86_64"]
   },
   {
-    "packageName": "rustled-4k",
-    "description": "Portable editor for composing, editing and exporting static banners for multi-screen LED walls, 4K Flat panels and defective F-LED controllers...",
-    "icon": "https://raw.githubusercontent.com/Portable-Linux-Apps/Portable-Linux-Apps.github.io/main/icons/rustled-4k.png",
-    "arch": ["x86_64"]
-  },
-  {
     "packageName": "rustmusic",
     "description": "local music library, NetEase Cloud, QQ, Kugou, Bilibili, Navidrome, WASAPI exclusive, 10-band equalizer, QRC·YRC·KRC verbatim and desktop lyrics, extremely low background memory (Windows & Linux)....",
     "icon": "https://raw.githubusercontent.com/Portable-Linux-Apps/Portable-Linux-Apps.github.io/main/icons/rustmusic.png",
@@ -48880,12 +48838,6 @@
     "description": "A free, open-source SSH workbench for macOS, Windows, and Linux...",
     "icon": "https://raw.githubusercontent.com/Portable-Linux-Apps/Portable-Linux-Apps.github.io/main/icons/sageport.png",
     "arch": ["x86_64"]
-  },
-  {
-    "packageName": "sai",
-    "description": "Command-line AI assistant...",
-    "icon": "https://raw.githubusercontent.com/Portable-Linux-Apps/Portable-Linux-Apps.github.io/main/icons/sai.png",
-    "arch": ["x86_64","aarch64"]
   },
   {
     "packageName": "sail",
@@ -57948,6 +57900,12 @@
     "arch": ["x86_64"]
   },
   {
+    "packageName": "tyler-rss",
+    "description": "A local-first RSS reader for macOS, Windows, and Linux. Your feeds. Your pace. Your machine...",
+    "icon": "https://raw.githubusercontent.com/Portable-Linux-Apps/Portable-Linux-Apps.github.io/main/icons/tyler-rss.png",
+    "arch": ["x86_64","aarch64"]
+  },
+  {
     "packageName": "typability",
     "description": "A WYSIWYG markdown editor based on Milkdown...",
     "icon": "https://raw.githubusercontent.com/Portable-Linux-Apps/Portable-Linux-Apps.github.io/main/icons/typability.png",
@@ -60558,12 +60516,6 @@
     "arch": ["x86_64"]
   },
   {
-    "packageName": "vrew",
-    "description": "Your first video editor, your easiest choice...",
-    "icon": "https://raw.githubusercontent.com/Portable-Linux-Apps/Portable-Linux-Apps.github.io/main/icons/vrew.png",
-    "arch": ["x86_64"]
-  },
-  {
     "packageName": "vs-modsupdater-v2",
     "description": "This program automates the management of your mods for the game Vintage Story. It allows you to check for updates, download them (automatically or manually), and generate a list of your installed mods in JSON, PDF, and HTML format...",
     "icon": "https://raw.githubusercontent.com/Portable-Linux-Apps/Portable-Linux-Apps.github.io/main/icons/vs-modsupdater-v2.png",
@@ -62847,6 +62799,12 @@
     "packageName": "xp-minesweeper-classic",
     "description": "Minesweeper XP clone written in Lua using the LÖVE framework...",
     "icon": "https://raw.githubusercontent.com/Portable-Linux-Apps/Portable-Linux-Apps.github.io/main/icons/xp-minesweeper-classic.png",
+    "arch": ["x86_64"]
+  },
+  {
+    "packageName": "xpando",
+    "description": "Fork of espanso; a privacy-first, cross-platform text expander with an easy, modern, UI...",
+    "icon": "https://raw.githubusercontent.com/Portable-Linux-Apps/Portable-Linux-Apps.github.io/main/icons/xpando.png",
     "arch": ["x86_64"]
   },
   {
