@@ -3,7 +3,7 @@
 | [Back to Home](index.md) | [Back to Applications](apps.md)
 | --- | --- |
 
-#### Here are listed **105** programs for this category.
+#### Here are listed **106** programs for this category.
 
 
 <div id="app-search-box" style="margin: 1em 0;">
@@ -101,6 +101,7 @@
 | ICON | PACKAGE NAME | DESCRIPTION | INSTALLER |
 | --- | --- | --- | --- |
 | <img loading="lazy" src="icons/3dnew-world.png" width="48" height="48"><span class="arch-data" data-arch="x86_64" hidden></span> | [***3dnew-world***](apps/3dnew-world.md) | *Super Mario 3D World + Bowser's Fury, statically recompiled for Windows and Linux (Steam Deck). Bring your own game files..*..[ *read more* ](apps/3dnew-world.md)*!* | [*blob*](https://github.com/ivan-hc/AM/blob/main/programs/x86_64/3dnew-world) **/** [*raw*](https://raw.githubusercontent.com/ivan-hc/AM/main/programs/x86_64/3dnew-world) |
+| <img loading="lazy" src="icons/3dnewland.png" width="48" height="48"><span class="arch-data" data-arch="x86_64" hidden></span> | [***3dnewland***](apps/3dnewland.md) | *the game's code recompiled from your own dump, on one screen, widescreen, up to 144 FPS..*..[ *read more* ](apps/3dnewland.md)*!* | [*blob*](https://github.com/ivan-hc/AM/blob/main/programs/x86_64/3dnewland) **/** [*raw*](https://raw.githubusercontent.com/ivan-hc/AM/main/programs/x86_64/3dnewland) |
 | <img loading="lazy" src="icons/accshift.png" width="48" height="48"><span class="arch-data" data-arch="x86_64" hidden></span> | [***accshift***](apps/accshift.md) | *Fast and lightweight account switcher for Steam, Valorant & League of Legends (Riot), Battle.net, Epic Games, Ubisoft Connect, Roblox, GOG and Discord.*..[ *read more* ](apps/accshift.md)*!* | [*blob*](https://github.com/ivan-hc/AM/blob/main/programs/x86_64/accshift) **/** [*raw*](https://raw.githubusercontent.com/ivan-hc/AM/main/programs/x86_64/accshift) |
 | <img loading="lazy" src="icons/airplay-deck.png" width="48" height="48"><span class="arch-data" data-arch="x86_64" hidden></span> | [***airplay-deck***](apps/airplay-deck.md) | *Turn your Steam Deck (or any x86/x64 Linux desktop) into an AirPlay receiver — mirror iPhone/iPad screens with one click..*..[ *read more* ](apps/airplay-deck.md)*!* | [*blob*](https://github.com/ivan-hc/AM/blob/main/programs/x86_64/airplay-deck) **/** [*raw*](https://raw.githubusercontent.com/ivan-hc/AM/main/programs/x86_64/airplay-deck) |
 | <img loading="lazy" src="icons/aladdincollection.png" width="48" height="48"><span class="arch-data" data-arch="x86_64" hidden></span> | [***aladdincollection***](apps/aladdincollection.md) | *the Mega Drive, SNES and Master System games on Windows, Linux, Steam Deck and Android..*..[ *read more* ](apps/aladdincollection.md)*!* | [*blob*](https://github.com/ivan-hc/AM/blob/main/programs/x86_64/aladdincollection) **/** [*raw*](https://raw.githubusercontent.com/ivan-hc/AM/main/programs/x86_64/aladdincollection) |

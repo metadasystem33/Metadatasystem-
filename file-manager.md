@@ -3,7 +3,7 @@
 | [Back to Home](index.md) | [Back to Applications](apps.md)
 | --- | --- |
 
-#### Here are listed **115** programs for this category.
+#### Here are listed **116** programs for this category.
 
 
 <div id="app-search-box" style="margin: 1em 0;">
@@ -102,6 +102,7 @@
 | --- | --- | --- | --- |
 | <img loading="lazy" src="icons/ankibase.png" width="48" height="48"><span class="arch-data" data-arch="x86_64" hidden></span> | [***ankibase***](apps/ankibase.md) | *study your real Anki collection, play Quizlet sets in every mode, and turn your vocabulary into AI stories with tap-to-translate. Offline apps for Android, iPhone, Windows, macOS and Linux, AnkiWeb or your own sync server, multiple profiles, one-line install..*..[ *read more* ](apps/ankibase.md)*!* | [*blob*](https://github.com/ivan-hc/AM/blob/main/programs/x86_64/ankibase) **/** [*raw*](https://raw.githubusercontent.com/ivan-hc/AM/main/programs/x86_64/ankibase) |
 | <img loading="lazy" src="icons/anyscp.png" width="48" height="48"><span class="arch-data" data-arch="x86_64" hidden></span> | [***anyscp***](apps/anyscp.md) | *Free, open-source SSH terminal, SFTP file manager & S3 browser for macOS, Windows & Linux. Alternative to Termius.*..[ *read more* ](apps/anyscp.md)*!* | [*blob*](https://github.com/ivan-hc/AM/blob/main/programs/x86_64/anyscp) **/** [*raw*](https://raw.githubusercontent.com/ivan-hc/AM/main/programs/x86_64/anyscp) |
+| <img loading="lazy" src="icons/atlas-filemanager.png" width="48" height="48"><span class="arch-data" data-arch="x86_64" hidden></span> | [***atlas-filemanager***](apps/atlas-filemanager.md) | *Atlas — a native, GPU-accelerated, local-first file manager for Windows. Built with Rust and GPUI..*..[ *read more* ](apps/atlas-filemanager.md)*!* | [*blob*](https://github.com/ivan-hc/AM/blob/main/programs/x86_64/atlas-filemanager) **/** [*raw*](https://raw.githubusercontent.com/ivan-hc/AM/main/programs/x86_64/atlas-filemanager) |
 | <img loading="lazy" src="icons/blenderbase-public.png" width="48" height="48"><span class="arch-data" data-arch="x86_64 aarch64" hidden></span> | [***blenderbase-public***](apps/blenderbase-public.md) | *Blenderbase public release repository, that hosts released installer files and documentation for Blenderbase - the Blender 3D version, addon and blend file manager.*..[ *read more* ](apps/blenderbase-public.md)*!* | [*blob*](https://github.com/ivan-hc/AM/blob/main/programs/x86_64/blenderbase-public) **/** [*raw*](https://raw.githubusercontent.com/ivan-hc/AM/main/programs/x86_64/blenderbase-public) |
 | <img loading="lazy" src="icons/bubble.png" width="48" height="48"><span class="arch-data" data-arch="x86_64" hidden></span> | [***bubble***](apps/bubble.md) | *A lightweight Qt6/QML file manager.*..[ *read more* ](apps/bubble.md)*!* | [*blob*](https://github.com/ivan-hc/AM/blob/main/programs/x86_64/bubble) **/** [*raw*](https://raw.githubusercontent.com/ivan-hc/AM/main/programs/x86_64/bubble) |
 | <img loading="lazy" src="icons/camelot.png" width="48" height="48"><span class="arch-data" data-arch="x86_64" hidden></span> | [***camelot***](apps/camelot.md) | *Camelot is cross-platform file manager written in C.*..[ *read more* ](apps/camelot.md)*!* | [*blob*](https://github.com/ivan-hc/AM/blob/main/programs/x86_64/camelot) **/** [*raw*](https://raw.githubusercontent.com/ivan-hc/AM/main/programs/x86_64/camelot) |

@@ -108,6 +108,12 @@
     "arch": ["x86_64"]
   },
   {
+    "packageName": "3dnewland",
+    "description": "the game's code recompiled from your own dump, on one screen, widescreen, up to 144 FPS....",
+    "icon": "https://raw.githubusercontent.com/Portable-Linux-Apps/Portable-Linux-Apps.github.io/main/icons/3dnewland.png",
+    "arch": ["x86_64"]
+  },
+  {
     "packageName": "3dtd",
     "description": "Tower defense on your actual street. You type in an address, the game loads the..",
     "icon": "https://raw.githubusercontent.com/Portable-Linux-Apps/Portable-Linux-Apps.github.io/main/icons/3dtd.png",
@@ -768,6 +774,12 @@
     "arch": ["x86_64","aarch64"]
   },
   {
+    "packageName": "agent-remote-control",
+    "description": "Send a message from anywhere and a team of specialized AI coding agents, running on your machine with the CLIs you already use, scopes the request, plans it, writes the code, reviews it and opens the pull request....",
+    "icon": "https://raw.githubusercontent.com/Portable-Linux-Apps/Portable-Linux-Apps.github.io/main/icons/agent-remote-control.png",
+    "arch": ["x86_64"]
+  },
+  {
     "packageName": "agent-skills",
     "description": "Lightweight, high-performance cross-platform desktop app to browse, sync, and manage AI agent skills across Claude Code, Cursor, Gemini CLI, Copilot, and more. (Lightweight, high-performance cross-platform AI Agent Skills management tool)....",
     "icon": "https://raw.githubusercontent.com/Portable-Linux-Apps/Portable-Linux-Apps.github.io/main/icons/agent-skills.png",
@@ -940,6 +952,12 @@
     "description": "drop in footage, say what you want, point at the frame, and get a before/after for every change. Runs on your own computer, phone, or cloud worker...",
     "icon": "https://raw.githubusercontent.com/Portable-Linux-Apps/Portable-Linux-Apps.github.io/main/icons/agentshot.png",
     "arch": ["x86_64","aarch64"]
+  },
+  {
+    "packageName": "agentworks",
+    "description": "Multiplayer AI across multiple coding CLIs — run Claude Code, Codex, Cursor, Antigravity & Pi side by side in a unified team workspace with shared skills, tools, deep context, and 24/7 workflows. MIT open source....",
+    "icon": "https://raw.githubusercontent.com/Portable-Linux-Apps/Portable-Linux-Apps.github.io/main/icons/agentworks.png",
+    "arch": ["x86_64"]
   },
   {
     "packageName": "aggregate-mail",
@@ -1716,6 +1734,12 @@
     "arch": ["x86_64"]
   },
   {
+    "packageName": "alolite",
+    "description": "Lightweight native Linux & Windows messaging client for Zalo in Rust + Tauri v2, with offline SQLCipher cache and MCP server....",
+    "icon": "https://raw.githubusercontent.com/Portable-Linux-Apps/Portable-Linux-Apps.github.io/main/icons/alolite.png",
+    "arch": ["x86_64"]
+  },
+  {
     "packageName": "aloud",
     "description": "A voice-powered facilitator for meditation, parts work, and somatic exploration...",
     "icon": "https://raw.githubusercontent.com/Portable-Linux-Apps/Portable-Linux-Apps.github.io/main/icons/aloud.png",
@@ -2121,6 +2145,12 @@
     "packageName": "anicraft",
     "description": "An open-source 2D animation editor written from scratch in pure Rust....",
     "icon": "https://raw.githubusercontent.com/Portable-Linux-Apps/Portable-Linux-Apps.github.io/main/icons/anicraft.png",
+    "arch": ["x86_64","aarch64"]
+  },
+  {
+    "packageName": "anigui-rust",
+    "description": "Rust desktop client for Anitsu Cloud...",
+    "icon": "https://raw.githubusercontent.com/Portable-Linux-Apps/Portable-Linux-Apps.github.io/main/icons/anigui-rust.png",
     "arch": ["x86_64","aarch64"]
   },
   {
@@ -3420,6 +3450,12 @@
     "arch": ["x86_64"]
   },
   {
+    "packageName": "asciieye",
+    "description": "Procedural gothic ASCII eye that tracks u cursor....",
+    "icon": "https://raw.githubusercontent.com/Portable-Linux-Apps/Portable-Linux-Apps.github.io/main/icons/asciieye.png",
+    "arch": ["x86_64"]
+  },
+  {
     "packageName": "asciismash",
     "description": "Convert images and video to ASCII. Patterns, effects, and a terminal player...",
     "icon": "https://raw.githubusercontent.com/Portable-Linux-Apps/Portable-Linux-Apps.github.io/main/icons/asciismash.png",
@@ -3537,6 +3573,12 @@
     "packageName": "asteria",
     "description": "AI Reads your Birthchart..",
     "icon": "https://raw.githubusercontent.com/Portable-Linux-Apps/Portable-Linux-Apps.github.io/main/icons/asteria.png",
+    "arch": ["x86_64"]
+  },
+  {
+    "packageName": "asterism",
+    "description": "A desktop workbench for agents, resources, and work in progress....",
+    "icon": "https://raw.githubusercontent.com/Portable-Linux-Apps/Portable-Linux-Apps.github.io/main/icons/asterism.png",
     "arch": ["x86_64"]
   },
   {
@@ -3714,6 +3756,12 @@
     "arch": ["x86_64"]
   },
   {
+    "packageName": "atlas-filemanager",
+    "description": "Atlas — a native, GPU-accelerated, local-first file manager for Windows. Built with Rust and GPUI....",
+    "icon": "https://raw.githubusercontent.com/Portable-Linux-Apps/Portable-Linux-Apps.github.io/main/icons/atlas-filemanager.png",
+    "arch": ["x86_64"]
+  },
+  {
     "packageName": "atomic-agent",
     "description": "Atomic Agent is a local-first AI agent. Runs open-weight models on your own machine via llama.cpp...",
     "icon": "https://raw.githubusercontent.com/Portable-Linux-Apps/Portable-Linux-Apps.github.io/main/icons/atomic-agent.png",
@@ -3741,6 +3789,12 @@
     "packageName": "atomik-rack",
     "description": "a modular DAW written in Rust (GPL-3.0-or-later)....",
     "icon": "https://raw.githubusercontent.com/Portable-Linux-Apps/Portable-Linux-Apps.github.io/main/icons/atomik-rack.png",
+    "arch": ["x86_64"]
+  },
+  {
+    "packageName": "atrium-senda",
+    "description": "processes, publications, clients, tasks, documents and supervised judicial integrations...",
+    "icon": "https://raw.githubusercontent.com/Portable-Linux-Apps/Portable-Linux-Apps.github.io/main/icons/atrium-senda.png",
     "arch": ["x86_64"]
   },
   {
@@ -3969,6 +4023,12 @@
     "packageName": "auramail",
     "description": "Modern, fast and customizable email client...",
     "icon": "https://raw.githubusercontent.com/Portable-Linux-Apps/Portable-Linux-Apps.github.io/main/icons/auramail.png",
+    "arch": ["x86_64"]
+  },
+  {
+    "packageName": "aureon",
+    "description": "Unofficial Yandex Music client for Windows and Linux....",
+    "icon": "https://raw.githubusercontent.com/Portable-Linux-Apps/Portable-Linux-Apps.github.io/main/icons/aureon.png",
     "arch": ["x86_64"]
   },
   {
@@ -4440,6 +4500,12 @@
     "arch": ["x86_64"]
   },
   {
+    "packageName": "backstage",
+    "description": "an open-source desktop app that records your screen, edits the video and designs the thumbnail, by hand or through an AI agent, all on your own computer....",
+    "icon": "https://raw.githubusercontent.com/Portable-Linux-Apps/Portable-Linux-Apps.github.io/main/icons/backstage.png",
+    "arch": ["x86_64"]
+  },
+  {
     "packageName": "backtickle",
     "description": "no network, nothing runs...",
     "icon": "https://raw.githubusercontent.com/Portable-Linux-Apps/Portable-Linux-Apps.github.io/main/icons/backtickle.png",
@@ -4887,6 +4953,12 @@
     "packageName": "bcm-convertor",
     "description": "Package Kitten3/Kitten4/KittenN projects into Windows/Mac/Linux desktop applications or Android APKs...",
     "icon": "https://raw.githubusercontent.com/Portable-Linux-Apps/Portable-Linux-Apps.github.io/main/icons/bcm-convertor.png",
+    "arch": ["x86_64"]
+  },
+  {
+    "packageName": "bd2modmanager",
+    "description": "Brown Dust 2 Mod Manager to help you manage mods....",
+    "icon": "https://raw.githubusercontent.com/Portable-Linux-Apps/Portable-Linux-Apps.github.io/main/icons/bd2modmanager.png",
     "arch": ["x86_64"]
   },
   {
@@ -6238,6 +6310,12 @@
     "description": "Voice call desktop app — Tauri + Rust signaling backend + WebRTC mesh...",
     "icon": "https://raw.githubusercontent.com/Portable-Linux-Apps/Portable-Linux-Apps.github.io/main/icons/boracall.png",
     "arch": ["x86_64"]
+  },
+  {
+    "packageName": "boreal",
+    "description": "A fast, native SSH client and terminal for Windows....",
+    "icon": "https://raw.githubusercontent.com/Portable-Linux-Apps/Portable-Linux-Apps.github.io/main/icons/boreal.png",
+    "arch": ["x86_64","aarch64"]
   },
   {
     "packageName": "boris",
@@ -7941,6 +8019,12 @@
     "packageName": "centrality",
     "description": "Visualize how Claude Code interacts with your codebase...",
     "icon": "https://raw.githubusercontent.com/Portable-Linux-Apps/Portable-Linux-Apps.github.io/main/icons/centrality.png",
+    "arch": ["x86_64"]
+  },
+  {
+    "packageName": "cerberus",
+    "description": "A terminal for Claude Code with several accounts side by side, each tab on the account you pick. Windows, with a macOS preview....",
+    "icon": "https://raw.githubusercontent.com/Portable-Linux-Apps/Portable-Linux-Apps.github.io/main/icons/cerberus.png",
     "arch": ["x86_64"]
   },
   {
@@ -9906,6 +9990,12 @@
     "arch": ["x86_64"]
   },
   {
+    "packageName": "codex-dragongirl",
+    "description": "A desktop companion for Codex with multi-instance quota tracking and a local usage ledger. Supports Windows, macOS, and Linux. Created by Hey、小怪兽....",
+    "icon": "https://raw.githubusercontent.com/Portable-Linux-Apps/Portable-Linux-Apps.github.io/main/icons/codex-dragongirl.png",
+    "arch": ["x86_64"]
+  },
+  {
     "packageName": "codex-gpui",
     "description": "a native, fast, lightweight GPUI port of OpenAI Codex for macOS and Linux - WIP....",
     "icon": "https://raw.githubusercontent.com/Portable-Linux-Apps/Portable-Linux-Apps.github.io/main/icons/codex-gpui.png",
@@ -10836,6 +10926,12 @@
     "arch": ["x86_64"]
   },
   {
+    "packageName": "coreferry",
+    "description": "a GTK/libadwaita app over a reims-vgpu macOS VM....",
+    "icon": "https://raw.githubusercontent.com/Portable-Linux-Apps/Portable-Linux-Apps.github.io/main/icons/coreferry.png",
+    "arch": ["x86_64"]
+  },
+  {
     "packageName": "corefm",
     "description": "A lightweight file-manager for C Suite...",
     "icon": "https://raw.githubusercontent.com/Portable-Linux-Apps/Portable-Linux-Apps.github.io/main/icons/corefm.png",
@@ -11058,6 +11154,12 @@
     "arch": ["x86_64"]
   },
   {
+    "packageName": "cotapdf",
+    "description": "Fast, lightweight all-in-one PDF reader, editor, stylus note-taking app & CAD measurement tool built from scratch in Rust (Windows, macOS & Android)....",
+    "icon": "https://raw.githubusercontent.com/Portable-Linux-Apps/Portable-Linux-Apps.github.io/main/icons/cotapdf.png",
+    "arch": ["x86_64"]
+  },
+  {
     "packageName": "cotect",
     "description": "watch AI-written changes land live and review every hunk before it ships...",
     "icon": "https://raw.githubusercontent.com/Portable-Linux-Apps/Portable-Linux-Apps.github.io/main/icons/cotect.png",
@@ -11256,6 +11358,12 @@
     "arch": ["x86_64","aarch64"]
   },
   {
+    "packageName": "craft-port",
+    "description": "A minecraft launcher using GTK and Libadwaita for linux....",
+    "icon": "https://raw.githubusercontent.com/Portable-Linux-Apps/Portable-Linux-Apps.github.io/main/icons/craft-port.png",
+    "arch": ["x86_64"]
+  },
+  {
     "packageName": "craftos-pc",
     "description": "Advanced ComputerCraft emulator written in C++...",
     "icon": "https://raw.githubusercontent.com/Portable-Linux-Apps/Portable-Linux-Apps.github.io/main/icons/craftos-pc.png",
@@ -11326,6 +11434,12 @@
     "description": "AI in the real terminal...",
     "icon": "https://raw.githubusercontent.com/Portable-Linux-Apps/Portable-Linux-Apps.github.io/main/icons/crescent.png",
     "arch": ["x86_64"]
+  },
+  {
+    "packageName": "cresoedit",
+    "description": "Native code editor for macOS and Linux in Rust/GPUI with built-in Claude Code, Codex, Cursor, OpenCode, Copilot & Pi agents. GPU-rendered, no Electron, GPL-3.0....",
+    "icon": "https://raw.githubusercontent.com/Portable-Linux-Apps/Portable-Linux-Apps.github.io/main/icons/cresoedit.png",
+    "arch": ["x86_64","aarch64"]
   },
   {
     "packageName": "crew44",
@@ -11817,6 +11931,12 @@
     "packageName": "cursor-tool-free",
     "description": "A small tool for cursor's cookie management account, account switching, import, and application. It follows the binding of one number to one machine code to reduce the probability of account risk control...",
     "icon": "https://raw.githubusercontent.com/Portable-Linux-Apps/Portable-Linux-Apps.github.io/main/icons/cursor-tool-free.png",
+    "arch": ["x86_64"]
+  },
+  {
+    "packageName": "cursor-zh",
+    "description": "Change Cursor’s menu, settings, command panel, and Agent interface into Simplified Chinese, and restore them with one click (Windows, macOS, Linux)....",
+    "icon": "https://raw.githubusercontent.com/Portable-Linux-Apps/Portable-Linux-Apps.github.io/main/icons/cursor-zh.png",
     "arch": ["x86_64"]
   },
   {
@@ -12618,6 +12738,12 @@
     "arch": ["x86_64"]
   },
   {
+    "packageName": "dectalk-rs",
+    "description": "DECtalk 4.60 (the NWS_US build used by NOAA Weather Radio) as native Rust. Sample-for-sample identical to the original Windows dectalk.dll, with no DLL, no Wine and no emulator...",
+    "icon": "https://raw.githubusercontent.com/Portable-Linux-Apps/Portable-Linux-Apps.github.io/main/icons/dectalk-rs.png",
+    "arch": ["x86_64","aarch64"]
+  },
+  {
     "packageName": "dectalkmini",
     "description": "A version of dectalk intended for portability between platforms...",
     "icon": "https://raw.githubusercontent.com/Portable-Linux-Apps/Portable-Linux-Apps.github.io/main/icons/dectalkmini.png",
@@ -12772,6 +12898,18 @@
     "description": "DeepThink, A Loop Engineering App Running On Desktop, and Integregate IM channels (feishu, wexin, etc.)..",
     "icon": "https://raw.githubusercontent.com/Portable-Linux-Apps/Portable-Linux-Apps.github.io/main/icons/deepthink.png",
     "arch": ["x86_64","aarch64"]
+  },
+  {
+    "packageName": "deeptutor",
+    "description": "https://deeptutor.studio/....",
+    "icon": "https://raw.githubusercontent.com/Portable-Linux-Apps/Portable-Linux-Apps.github.io/main/icons/deeptutor.png",
+    "arch": ["x86_64"]
+  },
+  {
+    "packageName": "deepwrite",
+    "description": "A deep Harness agent dedicated to writing....",
+    "icon": "https://raw.githubusercontent.com/Portable-Linux-Apps/Portable-Linux-Apps.github.io/main/icons/deepwrite.png",
+    "arch": ["x86_64"]
   },
   {
     "packageName": "deerportal",
@@ -13194,6 +13332,12 @@
     "arch": ["x86_64","aarch64"]
   },
   {
+    "packageName": "dezirclip",
+    "description": "A Tauri-based clipboard manager for Windows and Linux, forked from the Windows version of jimuzhe/tiez-clipboard....",
+    "icon": "https://raw.githubusercontent.com/Portable-Linux-Apps/Portable-Linux-Apps.github.io/main/icons/dezirclip.png",
+    "arch": ["x86_64","aarch64"]
+  },
+  {
     "packageName": "dezor",
     "description": "The web browser including VPN and Adblocker...",
     "icon": "https://raw.githubusercontent.com/Portable-Linux-Apps/Portable-Linux-Apps.github.io/main/icons/dezor.png",
@@ -13246,6 +13390,12 @@
     "description": "VST3 emulator of the Roland D-110, built on munt's mt32emu engine + JUCE...",
     "icon": "https://raw.githubusercontent.com/Portable-Linux-Apps/Portable-Linux-Apps.github.io/main/icons/di-111-synth.png",
     "arch": ["x86_64"]
+  },
+  {
+    "packageName": "diacraft",
+    "description": "Free, open-source diagram editor for flowcharts, process flows and architecture diagrams. Opens, edits and saves Visio (.vsdx) and OpenDocument drawings on Linux, Windows, macOS and in the browser, with a CLI and an MCP server for AI agents....",
+    "icon": "https://raw.githubusercontent.com/Portable-Linux-Apps/Portable-Linux-Apps.github.io/main/icons/diacraft.png",
+    "arch": ["x86_64","aarch64"]
   },
   {
     "packageName": "diagramcraft",
@@ -14343,6 +14493,12 @@
     "packageName": "drill",
     "description": "Search files without indexing, but clever crawling...",
     "icon": "https://raw.githubusercontent.com/Portable-Linux-Apps/Portable-Linux-Apps.github.io/main/icons/drill.png",
+    "arch": ["x86_64"]
+  },
+  {
+    "packageName": "drip",
+    "description": "A wine drip that finds and installs missing runtimes (WebView2, Visual C++, .NET, DirectX…) for Windows programs under Wine and Proton....",
+    "icon": "https://raw.githubusercontent.com/Portable-Linux-Apps/Portable-Linux-Apps.github.io/main/icons/drip.png",
     "arch": ["x86_64"]
   },
   {
@@ -15756,6 +15912,12 @@
     "arch": ["x86_64"]
   },
   {
+    "packageName": "email",
+    "description": "Vibe-coded email client....",
+    "icon": "https://raw.githubusercontent.com/Portable-Linux-Apps/Portable-Linux-Apps.github.io/main/icons/email.png",
+    "arch": ["x86_64"]
+  },
+  {
     "packageName": "emailops",
     "description": "Privacy-first, AI-native desktop email client...",
     "icon": "https://raw.githubusercontent.com/Portable-Linux-Apps/Portable-Linux-Apps.github.io/main/icons/emailops.png",
@@ -15988,6 +16150,12 @@
     "description": "View, annotate and store measurements of the eNose sensor...",
     "icon": "https://raw.githubusercontent.com/Portable-Linux-Apps/Portable-Linux-Apps.github.io/main/icons/enoseannotator.png",
     "arch": ["x86_64"]
+  },
+  {
+    "packageName": "enquadre",
+    "description": "The fastest, lightest screenshot tool for windows, macos and linux....",
+    "icon": "https://raw.githubusercontent.com/Portable-Linux-Apps/Portable-Linux-Apps.github.io/main/icons/enquadre.png",
+    "arch": ["x86_64","aarch64"]
   },
   {
     "packageName": "enroll",
@@ -17853,6 +18021,12 @@
     "packageName": "fitfileviewer",
     "description": "Fit File Viewer - Cross-Platform application to analyze Fit files...",
     "icon": "https://raw.githubusercontent.com/Portable-Linux-Apps/Portable-Linux-Apps.github.io/main/icons/fitfileviewer.png",
+    "arch": ["x86_64"]
+  },
+  {
+    "packageName": "fitgirl-repacks-downloader",
+    "description": "Free desktop app for Windows, macOS and Linux. Paste a repack page, and it finds every FuckingFast part, gets the direct links and downloads them with pause, resume and auto-retry. It can also export the links for JDownloader, IDM or aria2....",
+    "icon": "https://raw.githubusercontent.com/Portable-Linux-Apps/Portable-Linux-Apps.github.io/main/icons/fitgirl-repacks-downloader.png",
     "arch": ["x86_64"]
   },
   {
@@ -21036,6 +21210,12 @@
     "arch": ["x86_64","aarch64"]
   },
   {
+    "packageName": "gobbonet",
+    "description": "A one click install front end, entirely local, entirely private....",
+    "icon": "https://raw.githubusercontent.com/Portable-Linux-Apps/Portable-Linux-Apps.github.io/main/icons/gobbonet.png",
+    "arch": ["x86_64"]
+  },
+  {
     "packageName": "goblintown",
     "description": "Multi-agent orchestration protocol for OpenAI. A pack of Goblins races on a task while a Gremlin attacks each output and a Troll arbitrates. Raccoons gather context, Ogres handle fallback, Pigeons ship results between Warrens...",
     "icon": "https://raw.githubusercontent.com/Portable-Linux-Apps/Portable-Linux-Apps.github.io/main/icons/goblintown.png",
@@ -21052,6 +21232,12 @@
     "description": "21:9 and 32:9 show more of the world at the sides with the same vertical view, without stretching the gameplay image. The HUD and menus keep their proportions...",
     "icon": "https://raw.githubusercontent.com/Portable-Linux-Apps/Portable-Linux-Apps.github.io/main/icons/god-of-war-sons-of-sparta.png",
     "arch": ["x86_64"]
+  },
+  {
+    "packageName": "godesk",
+    "description": "Native, self-hostable remote desktop build with Tango— hardware H.264, file transfer, privacy screen, remote unlock. macOS, Windows, iOS, Android....",
+    "icon": "https://raw.githubusercontent.com/Portable-Linux-Apps/Portable-Linux-Apps.github.io/main/icons/godesk.png",
+    "arch": ["x86_64","aarch64"]
   },
   {
     "packageName": "godmode",
@@ -21148,6 +21334,12 @@
     "description": "Unofficial. An advanced dictionary lookup program, supporting many formats...",
     "icon": "https://raw.githubusercontent.com/Portable-Linux-Apps/Portable-Linux-Apps.github.io/main/icons/goldendict-ng.png",
     "arch": ["x86_64","aarch64"]
+  },
+  {
+    "packageName": "golem",
+    "description": "What if Unity Hub and GitHub Desktop had a Baby but its Adopted? Yeah.....",
+    "icon": "https://raw.githubusercontent.com/Portable-Linux-Apps/Portable-Linux-Apps.github.io/main/icons/golem.png",
+    "arch": ["x86_64"]
   },
   {
     "packageName": "golivebypass",
@@ -21630,6 +21822,12 @@
     "arch": ["x86_64"]
   },
   {
+    "packageName": "gridlock",
+    "description": "Native Linux IDE built for parallel and distributed computing. C/C++/Fortran, MPI, OpenMP, multi-rank debugging, deadlock detection, scientific visualization, binary analysis, and Lua extensibility. Powered by C++23, Qt6, GDB/MI3, and LLDB-DAP....",
+    "icon": "https://raw.githubusercontent.com/Portable-Linux-Apps/Portable-Linux-Apps.github.io/main/icons/gridlock.png",
+    "arch": ["x86_64"]
+  },
+  {
     "packageName": "gridman",
     "description": "Gridman is a workspace-first API client derived from Bruno, with strict workspace-owned collections and Git sync at the workspace root...",
     "icon": "https://raw.githubusercontent.com/Portable-Linux-Apps/Portable-Linux-Apps.github.io/main/icons/gridman.png",
@@ -22008,6 +22206,12 @@
     "arch": ["x86_64","aarch64"]
   },
   {
+    "packageName": "h-reader",
+    "description": "A desktop PDF reader that lets you click on anything you don't understand...",
+    "icon": "https://raw.githubusercontent.com/Portable-Linux-Apps/Portable-Linux-Apps.github.io/main/icons/h-reader.png",
+    "arch": ["x86_64"]
+  },
+  {
     "packageName": "ha-desktop-widget",
     "description": "Free, open-source Home Assistant desktop app and widget for Windows, macOS, and Linux. Control devices, view sensors, and pin entities to your desktop...",
     "icon": "https://raw.githubusercontent.com/Portable-Linux-Apps/Portable-Linux-Apps.github.io/main/icons/ha-desktop-widget.png",
@@ -22071,6 +22275,12 @@
     "packageName": "halo-3",
     "description": "Unofficial Native 64-bit (x86_64) PC port of retail Halo 3 (Xbox 360, 2007) built from decompiled C++ game source and a clean-room implementation of the Xbox 360 runtime...",
     "icon": "https://raw.githubusercontent.com/Portable-Linux-Apps/Portable-Linux-Apps.github.io/main/icons/halo-3.png",
+    "arch": ["x86_64"]
+  },
+  {
+    "packageName": "halo-3-reloaded",
+    "description": "Halo 3 Reloaded also referred to as OpenH3 is the original Halo 3 (2007), rebuilt for PC....",
+    "icon": "https://raw.githubusercontent.com/Portable-Linux-Apps/Portable-Linux-Apps.github.io/main/icons/halo-3-reloaded.png",
     "arch": ["x86_64"]
   },
   {
@@ -22479,6 +22689,12 @@
     "packageName": "hecate",
     "description": "AI workspace and runtime for projects, chats, providers, memory, approvals, and supervised agents...",
     "icon": "https://raw.githubusercontent.com/Portable-Linux-Apps/Portable-Linux-Apps.github.io/main/icons/hecate.png",
+    "arch": ["x86_64"]
+  },
+  {
+    "packageName": "hedon",
+    "description": "Connect Bluetooth toys to your VRChat avatar using OSC. Buttplug.io built in, SPS and TPS support....",
+    "icon": "https://raw.githubusercontent.com/Portable-Linux-Apps/Portable-Linux-Apps.github.io/main/icons/hedon.png",
     "arch": ["x86_64"]
   },
   {
@@ -22956,6 +23172,12 @@
     "arch": ["x86_64"]
   },
   {
+    "packageName": "hivedock",
+    "description": "a local desktop application that centrally manages memory, Skills and MCP. ....",
+    "icon": "https://raw.githubusercontent.com/Portable-Linux-Apps/Portable-Linux-Apps.github.io/main/icons/hivedock.png",
+    "arch": ["x86_64"]
+  },
+  {
     "packageName": "hiveory",
     "description": "A local-first desktop app for running coding-agent CLIs side by side, each in its own Git worktree,..",
     "icon": "https://raw.githubusercontent.com/Portable-Linux-Apps/Portable-Linux-Apps.github.io/main/icons/hiveory.png",
@@ -23188,6 +23410,12 @@
     "description": "The Linux perf GUI for performance analysis...",
     "icon": "https://raw.githubusercontent.com/Portable-Linux-Apps/Portable-Linux-Apps.github.io/main/icons/hotspot.png",
     "arch": ["x86_64"]
+  },
+  {
+    "packageName": "hotspot-bypass-vpn",
+    "description": "🚀 Unlimited Hotspot! Stealthily share unlimited mobile data with Windows & Android via Wi-Fi Direct + tun2socks. No-root, low-latency for gaming, and carrier-invisible. 📱💻♾️....",
+    "icon": "https://raw.githubusercontent.com/Portable-Linux-Apps/Portable-Linux-Apps.github.io/main/icons/hotspot-bypass-vpn.png",
+    "arch": ["x86_64","aarch64"]
   },
   {
     "packageName": "houdinimd",
@@ -23556,6 +23784,12 @@
     "arch": ["x86_64"]
   },
   {
+    "packageName": "hyprland-camera",
+    "description": "A small Linux webcam app built with Tauri....",
+    "icon": "https://raw.githubusercontent.com/Portable-Linux-Apps/Portable-Linux-Apps.github.io/main/icons/hyprland-camera.png",
+    "arch": ["x86_64"]
+  },
+  {
     "packageName": "hyprmark",
     "description": "Markdown viewer for the Hyprland ecosystem...",
     "icon": "https://raw.githubusercontent.com/Portable-Linux-Apps/Portable-Linux-Apps.github.io/main/icons/hyprmark.png",
@@ -23824,6 +24058,12 @@
     "description": "Intermediate image viewer...",
     "icon": "https://raw.githubusercontent.com/Portable-Linux-Apps/Portable-Linux-Apps.github.io/main/icons/iiviewer.png",
     "arch": ["x86_64","aarch64"]
+  },
+  {
+    "packageName": "ikoch",
+    "description": "Lightweight open-source Medal.tv & ShadowPlay alternative for Windows 10/11 & Linux (Wayland/X11) built with Rust, Tauri v2 & GPU capture....",
+    "icon": "https://raw.githubusercontent.com/Portable-Linux-Apps/Portable-Linux-Apps.github.io/main/icons/ikoch.png",
+    "arch": ["x86_64"]
   },
   {
     "packageName": "ileapp",
@@ -24730,6 +24970,12 @@
     "description": "ITerm is a cross-platform desktop terminal built with Tauri 2, Rust, React and xterm.js, supporting serial ports, ...",
     "icon": "https://raw.githubusercontent.com/Portable-Linux-Apps/Portable-Linux-Apps.github.io/main/icons/iterm.png",
     "arch": ["x86_64"]
+  },
+  {
+    "packageName": "itervox",
+    "description": "Your codebase's journey, narrated by agents - Orchestrate AI agents across issues, profiles, and machines. Full visibility from dispatch to PR....",
+    "icon": "https://raw.githubusercontent.com/Portable-Linux-Apps/Portable-Linux-Apps.github.io/main/icons/itervox.png",
+    "arch": ["x86_64","aarch64"]
   },
   {
     "packageName": "itgmania",
@@ -26208,6 +26454,12 @@
     "arch": ["x86_64"]
   },
   {
+    "packageName": "kertomus",
+    "description": "Local-first AI chat and story-writing studio for Windows, macOS and Linux. Electron + React + SQLite....",
+    "icon": "https://raw.githubusercontent.com/Portable-Linux-Apps/Portable-Linux-Apps.github.io/main/icons/kertomus.png",
+    "arch": ["x86_64","aarch64"]
+  },
+  {
     "packageName": "kettleclient",
     "description": "Client for Kettle REST service...",
     "icon": "https://raw.githubusercontent.com/Portable-Linux-Apps/Portable-Linux-Apps.github.io/main/icons/kettleclient.png",
@@ -27207,6 +27459,12 @@
     "packageName": "komi-store",
     "description": "Komi Store is a cross-platform app store for GitHub releases, designed to simplify discovering and installing open-source software...",
     "icon": "https://raw.githubusercontent.com/Portable-Linux-Apps/Portable-Linux-Apps.github.io/main/icons/komi-store.png",
+    "arch": ["x86_64"]
+  },
+  {
+    "packageName": "kompacter",
+    "description": "Compress any file, any time. With better quality and more for those apps. All local....",
+    "icon": "https://raw.githubusercontent.com/Portable-Linux-Apps/Portable-Linux-Apps.github.io/main/icons/kompacter.png",
     "arch": ["x86_64"]
   },
   {
@@ -28746,6 +29004,12 @@
     "arch": ["x86_64"]
   },
   {
+    "packageName": "libregate",
+    "description": "Free & Open Source VPN Gate (VPNGate) Client for Linux & macOS. Lightweight and portable cross-platform VPN client for VPNGate and SoftEther, supports Linux, Mac, written in Go....",
+    "icon": "https://raw.githubusercontent.com/Portable-Linux-Apps/Portable-Linux-Apps.github.io/main/icons/libregate.png",
+    "arch": ["x86_64","aarch64"]
+  },
+  {
     "packageName": "librelane",
     "description": "ASIC implementation flow infrastructure, successor to OpenLane...",
     "icon": "https://raw.githubusercontent.com/Portable-Linux-Apps/Portable-Linux-Apps.github.io/main/icons/librelane.png",
@@ -28846,6 +29110,12 @@
     "description": "LiFE Parental Control...",
     "icon": "https://raw.githubusercontent.com/Portable-Linux-Apps/Portable-Linux-Apps.github.io/main/icons/life-parental-control.png",
     "arch": ["x86_64"]
+  },
+  {
+    "packageName": "lifeglance",
+    "description": "Your life, at a glance. A zoomable personal timeline for milestones, past and future. Runs in your browser, with no account and no server unless you bring your own...",
+    "icon": "https://raw.githubusercontent.com/Portable-Linux-Apps/Portable-Linux-Apps.github.io/main/icons/lifeglance.png",
+    "arch": ["x86_64","aarch64"]
   },
   {
     "packageName": "lifeline",
@@ -29922,6 +30192,12 @@
     "arch": ["x86_64"]
   },
   {
+    "packageName": "loopcraft",
+    "description": "An open-source music production studio and beat maker written from scratch in pure Rust....",
+    "icon": "https://raw.githubusercontent.com/Portable-Linux-Apps/Portable-Linux-Apps.github.io/main/icons/loopcraft.png",
+    "arch": ["x86_64","aarch64"]
+  },
+  {
     "packageName": "looper",
     "description": "Advance music player for the linux and android with lyrics support for offline and online mode...",
     "icon": "https://raw.githubusercontent.com/Portable-Linux-Apps/Portable-Linux-Apps.github.io/main/icons/looper.png",
@@ -30441,6 +30717,12 @@
     "packageName": "luxmc",
     "description": "Luxmc brings together Java versions, modpacks, instance organization, customization and social features. The backend uses Rust and Tauri 2; the interface uses Svelte 5 and TypeScript. The project has roots in Linux and a native installer for Windows...",
     "icon": "https://raw.githubusercontent.com/Portable-Linux-Apps/Portable-Linux-Apps.github.io/main/icons/luxmc.png",
+    "arch": ["x86_64"]
+  },
+  {
+    "packageName": "luxtunes",
+    "description": "A native Linux music application designed for library management and iPod/Android sync....",
+    "icon": "https://raw.githubusercontent.com/Portable-Linux-Apps/Portable-Linux-Apps.github.io/main/icons/luxtunes.png",
     "arch": ["x86_64"]
   },
   {
@@ -32028,6 +32310,12 @@
     "arch": ["x86_64"]
   },
   {
+    "packageName": "melomaniac",
+    "description": "Transfer playlists between Spotify, Apple Music and YouTube Music. Organize, download and play them locally. Free and open source for Windows and Linux....",
+    "icon": "https://raw.githubusercontent.com/Portable-Linux-Apps/Portable-Linux-Apps.github.io/main/icons/melomaniac.png",
+    "arch": ["x86_64"]
+  },
+  {
     "packageName": "melonds",
     "description": "DS emulator, sorta...",
     "icon": "https://raw.githubusercontent.com/Portable-Linux-Apps/Portable-Linux-Apps.github.io/main/icons/melonds.png",
@@ -32338,6 +32626,12 @@
     "description": "The Meshtastic client app for communicating over open-source mesh radios...",
     "icon": "https://raw.githubusercontent.com/Portable-Linux-Apps/Portable-Linux-Apps.github.io/main/icons/meshtastic.png",
     "arch": ["x86_64","aarch64"]
+  },
+  {
+    "packageName": "meshtastic-plus",
+    "description": "Mesh+ is a small, open-source Android and iPhone app for Meshtastic radios and an independent alternative to the official app, with private rooms, encrypted DMs, an SMS relay and firmware updates for nRF52 radios....",
+    "icon": "https://raw.githubusercontent.com/Portable-Linux-Apps/Portable-Linux-Apps.github.io/main/icons/meshtastic-plus.png",
+    "arch": ["x86_64"]
   },
   {
     "packageName": "meshtastic-visualizer",
@@ -32904,6 +33198,12 @@
     "arch": ["x86_64"]
   },
   {
+    "packageName": "minincm",
+    "description": "Qingyin MiniNCM - unofficial NetEase Cloud Music client, available on Android, Linux and Windows. The Rust core is responsible for protocols, identities, encryption, decryption, and playback. Flutter runs three terminals in one UI (adaptive three-level layout); it supports search within the playlist, unified long-press/right-click song menu on the secondary page, and frequent listening on other people's homepages. MIT is open source and is for study and research only. ....",
+    "icon": "https://raw.githubusercontent.com/Portable-Linux-Apps/Portable-Linux-Apps.github.io/main/icons/minincm.png",
+    "arch": ["x86_64"]
+  },
+  {
     "packageName": "minion-mind",
     "description": "Minion-mind-releases...",
     "icon": "https://raw.githubusercontent.com/Portable-Linux-Apps/Portable-Linux-Apps.github.io/main/icons/minion-mind.png",
@@ -33394,6 +33694,12 @@
     "description": "3D modeling for design. Fast push/pull modeling with groups, components, guides and inference snapping, for massing and early design...",
     "icon": "https://raw.githubusercontent.com/Portable-Linux-Apps/Portable-Linux-Apps.github.io/main/icons/modelcraft.png",
     "arch": ["x86_64"]
+  },
+  {
+    "packageName": "modelprobe",
+    "description": "The native desktop workbench & CLI for verifying AI API endpoints, model authenticity, capabilities, and keys....",
+    "icon": "https://raw.githubusercontent.com/Portable-Linux-Apps/Portable-Linux-Apps.github.io/main/icons/modelprobe.png",
+    "arch": ["x86_64","aarch64"]
   },
   {
     "packageName": "modelrelay",
@@ -35070,6 +35376,12 @@
     "arch": ["x86_64"]
   },
   {
+    "packageName": "navigo-3d-controller",
+    "description": "PCB-free DIY 6-DOF 3D navigation controller powered by RP2040-Zero with native plugins for 8 CAD, 3D & game-engine platforms (Windows & Linux)....",
+    "icon": "https://raw.githubusercontent.com/Portable-Linux-Apps/Portable-Linux-Apps.github.io/main/icons/navigo-3d-controller.png",
+    "arch": ["x86_64"]
+  },
+  {
     "packageName": "navkit",
     "description": "World of Assassination Scenes in the Glacier 2 Engine....",
     "icon": "https://raw.githubusercontent.com/Portable-Linux-Apps/Portable-Linux-Apps.github.io/main/icons/navkit.png",
@@ -35877,6 +36189,12 @@
     "packageName": "niffler",
     "description": "A grin gui wallet...",
     "icon": "https://raw.githubusercontent.com/Portable-Linux-Apps/Portable-Linux-Apps.github.io/main/icons/niffler.png",
+    "arch": ["x86_64"]
+  },
+  {
+    "packageName": "nightcap-mac",
+    "description": "Roblox on Linux through Roblox's macOS client. Nightcap's Darwin layer runs the Mac build natively and draws its Metal graphics with Vulkan....",
+    "icon": "https://raw.githubusercontent.com/Portable-Linux-Apps/Portable-Linux-Apps.github.io/main/icons/nightcap-mac.png",
     "arch": ["x86_64"]
   },
   {
@@ -36762,6 +37080,12 @@
     "arch": ["x86_64"]
   },
   {
+    "packageName": "null-jsfx",
+    "description": "177 professional audio plugins for Cockos Reaper. Pure EEL2 scripting, native sliders, zero dependencies. Free and open source....",
+    "icon": "https://raw.githubusercontent.com/Portable-Linux-Apps/Portable-Linux-Apps.github.io/main/icons/null-jsfx.png",
+    "arch": ["x86_64"]
+  },
+  {
     "packageName": "nullchat",
     "description": "NullChat is an almost serverless, peer-to-peer messaging and voice app. No logs, no history - everything vanishes when the window closes...",
     "icon": "https://raw.githubusercontent.com/Portable-Linux-Apps/Portable-Linux-Apps.github.io/main/icons/nullchat.png",
@@ -36801,6 +37125,12 @@
     "packageName": "nuphus",
     "description": "real desktop execution + a second screen on your phone. Local-first AI agent with real desktop execution and dual-device real-time sync....",
     "icon": "https://raw.githubusercontent.com/Portable-Linux-Apps/Portable-Linux-Apps.github.io/main/icons/nuphus.png",
+    "arch": ["x86_64"]
+  },
+  {
+    "packageName": "nurb",
+    "description": "Agentic CAD for 3D printing....",
+    "icon": "https://raw.githubusercontent.com/Portable-Linux-Apps/Portable-Linux-Apps.github.io/main/icons/nurb.png",
     "arch": ["x86_64"]
   },
   {
@@ -36880,6 +37210,12 @@
     "description": "A GUI to install and manage AppImages, Nitrux OS...",
     "icon": "https://raw.githubusercontent.com/Portable-Linux-Apps/Portable-Linux-Apps.github.io/main/icons/nx-software-center.png",
     "arch": ["x86_64"]
+  },
+  {
+    "packageName": "nx2android",
+    "description": "A compatibility layer for porting Switch games to Android, one game at a time....",
+    "icon": "https://raw.githubusercontent.com/Portable-Linux-Apps/Portable-Linux-Apps.github.io/main/icons/nx2android.png",
+    "arch": ["x86_64","aarch64"]
   },
   {
     "packageName": "nxengine-evo",
@@ -37245,6 +37581,12 @@
     "packageName": "offdesk",
     "description": "vibe code from your phone on the terminal you left at home...",
     "icon": "https://raw.githubusercontent.com/Portable-Linux-Apps/Portable-Linux-Apps.github.io/main/icons/offdesk.png",
+    "arch": ["x86_64"]
+  },
+  {
+    "packageName": "offerrouter",
+    "description": "Local-first AI job selection, enterprise risk control assessment and multi-platform delivery collaborative desktop application (Pure Rust + Tauri 2)....",
+    "icon": "https://raw.githubusercontent.com/Portable-Linux-Apps/Portable-Linux-Apps.github.io/main/icons/offerrouter.png",
     "arch": ["x86_64"]
   },
   {
@@ -37644,6 +37986,12 @@
     "arch": ["x86_64"]
   },
   {
+    "packageName": "omnimail",
+    "description": "Local-first, zero-cloud upload lightweight desktop email and AI Agent mailbox workbench (Go + Wails v3 + React). Natively compatible with Linux.do, Meta Muse, WorkBuddy and 15+ mainstream post offices, with built-in Key-free fidelity translation and BYOK AI. Local-first desktop mail & AI agent mailbox client....",
+    "icon": "https://raw.githubusercontent.com/Portable-Linux-Apps/Portable-Linux-Apps.github.io/main/icons/omnimail.png",
+    "arch": ["x86_64","aarch64"]
+  },
+  {
     "packageName": "omnimath-pro",
     "description": "A VS Code-style immersive mathematics workspace built with Tauri 2, Next.js 16, and React 19, supporting cross-platform desktop execution...",
     "icon": "https://raw.githubusercontent.com/Portable-Linux-Apps/Portable-Linux-Apps.github.io/main/icons/omnimath-pro.png",
@@ -37710,6 +38058,12 @@
     "arch": ["x86_64"]
   },
   {
+    "packageName": "omnixa",
+    "description": "Everything, Agentized — Open-source multi-agent AI workbench for coding, workflows, and custom agent orchestration across Desktop, Web, TUI, and CLI....",
+    "icon": "https://raw.githubusercontent.com/Portable-Linux-Apps/Portable-Linux-Apps.github.io/main/icons/omnixa.png",
+    "arch": ["x86_64","aarch64"]
+  },
+  {
     "packageName": "omnyssh",
     "description": "Fast, open-source SSH client and server manager for macOS, Windows and Linux. Desktop GUI and terminal TUI with a live metrics dashboard, tabbed terminal, SFTP file manager, port forwarding, one-click SSH keys and snippets. Built in Rust...",
     "icon": "https://raw.githubusercontent.com/Portable-Linux-Apps/Portable-Linux-Apps.github.io/main/icons/omnyssh.png",
@@ -37767,6 +38121,12 @@
     "packageName": "onair",
     "description": "digital TV (DVB-T/T2, DVB-C, DVB-S/S2, ATSC, ISDB-T, DTMB), DAB+, FM, DRM, aviation (ADS-B, ACARS, VDL2), satellites, GNSS, ham modes (FT8, PSK31, CW), digital voice, cell towers and a spectrum analyser. HackRF, RTL-SDR, Airspy, SDRplay, BladeRF, LimeSDR, Pluto, USRP....",
     "icon": "https://raw.githubusercontent.com/Portable-Linux-Apps/Portable-Linux-Apps.github.io/main/icons/onair.png",
+    "arch": ["x86_64","aarch64"]
+  },
+  {
+    "packageName": "onair-sdr",
+    "description": "digital TV (DVB-T/T2/C/S2, ATSC 1.0/3.0, ISDB-T, DTMB), DAB+, FM/RDS, DRM, ADS-B, ACARS, AIS, weather satellites, GNSS, FT8 and ham modes, DMR/P25/TETRA, pagers and more. HackRF, RTL-SDR, Airspy, SDRplay, BladeRF, LimeSDR, Pluto, USRP....",
+    "icon": "https://raw.githubusercontent.com/Portable-Linux-Apps/Portable-Linux-Apps.github.io/main/icons/onair-sdr.png",
     "arch": ["x86_64","aarch64"]
   },
   {
@@ -39594,6 +39954,12 @@
     "arch": ["x86_64"]
   },
   {
+    "packageName": "openxtalk-beyond",
+    "description": "build apps in an English-like language in the HyperCard tradition. Continues OpenXTalk Lite on the LiveCode Community 9 engine....",
+    "icon": "https://raw.githubusercontent.com/Portable-Linux-Apps/Portable-Linux-Apps.github.io/main/icons/openxtalk-beyond.png",
+    "arch": ["x86_64","aarch64"]
+  },
+  {
     "packageName": "opera",
     "description": "Unofficial. Fast and secure web browser, Stable version...",
     "icon": "https://raw.githubusercontent.com/Portable-Linux-Apps/Portable-Linux-Apps.github.io/main/icons/opera.png",
@@ -41346,6 +41712,12 @@
     "arch": ["x86_64"]
   },
   {
+    "packageName": "pcbcraft",
+    "description": "Electronics design that feels like KiCad, built for people and agents to work on the same board....",
+    "icon": "https://raw.githubusercontent.com/Portable-Linux-Apps/Portable-Linux-Apps.github.io/main/icons/pcbcraft.png",
+    "arch": ["x86_64"]
+  },
+  {
     "packageName": "pcbu-desktop",
     "description": "Desktop app for PC Bio Unlock...",
     "icon": "https://raw.githubusercontent.com/Portable-Linux-Apps/Portable-Linux-Apps.github.io/main/icons/pcbu-desktop.png",
@@ -42618,6 +42990,12 @@
     "arch": ["x86_64"]
   },
   {
+    "packageName": "pipixiv",
+    "description": "Cross-platform Pixiv client (Compose Multiplatform), a full-platform third-party Pixiv client, supports agent-free direct connection, AI translation of novels and animation export....",
+    "icon": "https://raw.githubusercontent.com/Portable-Linux-Apps/Portable-Linux-Apps.github.io/main/icons/pipixiv.png",
+    "arch": ["x86_64"]
+  },
+  {
     "packageName": "piplus",
     "description": "Project-based programming assistant....",
     "icon": "https://raw.githubusercontent.com/Portable-Linux-Apps/Portable-Linux-Apps.github.io/main/icons/piplus.png",
@@ -43002,6 +43380,12 @@
     "arch": ["x86_64"]
   },
   {
+    "packageName": "playontv",
+    "description": "A simple 10-foot UI app Launcher....",
+    "icon": "https://raw.githubusercontent.com/Portable-Linux-Apps/Portable-Linux-Apps.github.io/main/icons/playontv.png",
+    "arch": ["x86_64"]
+  },
+  {
     "packageName": "playwright-test-studio",
     "description": "Playwright Test Studio helps you test web apps using plain language tests...",
     "icon": "https://raw.githubusercontent.com/Portable-Linux-Apps/Portable-Linux-Apps.github.io/main/icons/playwright-test-studio.png",
@@ -43074,6 +43458,12 @@
     "arch": ["x86_64"]
   },
   {
+    "packageName": "plinth",
+    "description": "a fast, calm, local-first Markdown writing app built with Rust....",
+    "icon": "https://raw.githubusercontent.com/Portable-Linux-Apps/Portable-Linux-Apps.github.io/main/icons/plinth.png",
+    "arch": ["x86_64"]
+  },
+  {
     "packageName": "ploq",
     "description": "real-time collaboration for MuseScore (desktop app, GPLv3)....",
     "icon": "https://raw.githubusercontent.com/Portable-Linux-Apps/Portable-Linux-Apps.github.io/main/icons/ploq.png",
@@ -43131,6 +43521,12 @@
     "packageName": "plus42",
     "description": "Unofficial. An enhanced HP-42S calculator simulator...",
     "icon": "https://raw.githubusercontent.com/Portable-Linux-Apps/Portable-Linux-Apps.github.io/main/icons/plus42.png",
+    "arch": ["x86_64"]
+  },
+  {
+    "packageName": "plyfold",
+    "description": "A desktop app that runs coding agent CLIs (Claude Code, Codex, OpenCode, Gemini CLI) side by side over ACP, with several API keys per CLI and a git worktree per session....",
+    "icon": "https://raw.githubusercontent.com/Portable-Linux-Apps/Portable-Linux-Apps.github.io/main/icons/plyfold.png",
     "arch": ["x86_64"]
   },
   {
@@ -43894,6 +44290,12 @@
     "description": "a source-available (free for noncommercial use), Vectric Aspire-style 2D/3D design and CNC toolpath app in Rust....",
     "icon": "https://raw.githubusercontent.com/Portable-Linux-Apps/Portable-Linux-Apps.github.io/main/icons/powerwhittle.png",
     "arch": ["x86_64"]
+  },
+  {
+    "packageName": "pp-clash",
+    "description": "Cross-platform mihomo client supports macOS, Windows, Linux and Android. ....",
+    "icon": "https://raw.githubusercontent.com/Portable-Linux-Apps/Portable-Linux-Apps.github.io/main/icons/pp-clash.png",
+    "arch": ["x86_64","aarch64"]
   },
   {
     "packageName": "ppet3",
@@ -47250,6 +47652,12 @@
     "arch": ["x86_64"]
   },
   {
+    "packageName": "resettlered4",
+    "description": "the game's x86 code translated to C, with a native SDL3 runtime....",
+    "icon": "https://raw.githubusercontent.com/Portable-Linux-Apps/Portable-Linux-Apps.github.io/main/icons/resettlered4.png",
+    "arch": ["x86_64","aarch64"]
+  },
+  {
     "packageName": "resgrid-unit",
     "description": "Resgrid Unit Application which is a tablet and laptop optimized application for Apparatuses, Vehicles, Teams and Squads...",
     "icon": "https://raw.githubusercontent.com/Portable-Linux-Apps/Portable-Linux-Apps.github.io/main/icons/resgrid-unit.png",
@@ -47544,6 +47952,12 @@
     "arch": ["x86_64"]
   },
   {
+    "packageName": "reze",
+    "description": "fast native Markdown notes for Linux, Android and Windows, with Live editing, LaTeX, diagrams, step-by-step study notes and Typst PDF export....",
+    "icon": "https://raw.githubusercontent.com/Portable-Linux-Apps/Portable-Linux-Apps.github.io/main/icons/reze.png",
+    "arch": ["x86_64"]
+  },
+  {
     "packageName": "rezeptor",
     "description": "Install and run Windows software on Linux with tested Proton-GE recipes...",
     "icon": "https://raw.githubusercontent.com/Portable-Linux-Apps/Portable-Linux-Apps.github.io/main/icons/rezeptor.png",
@@ -47763,6 +48177,12 @@
     "packageName": "ringdrop-gui",
     "description": "Tauri v2 GUI for ringdrop — P2P file sharing with ring-based access control...",
     "icon": "https://raw.githubusercontent.com/Portable-Linux-Apps/Portable-Linux-Apps.github.io/main/icons/ringdrop-gui.png",
+    "arch": ["x86_64"]
+  },
+  {
+    "packageName": "ringout",
+    "description": "Native PC port of a GameCube fighting game via static recompilation - PowerPC translated to C, run as native x86-64 on a Dolphin-derived runtime....",
+    "icon": "https://raw.githubusercontent.com/Portable-Linux-Apps/Portable-Linux-Apps.github.io/main/icons/ringout.png",
     "arch": ["x86_64"]
   },
   {
@@ -48075,6 +48495,12 @@
     "packageName": "rolestab",
     "description": "The browser built for multi-role testing...",
     "icon": "https://raw.githubusercontent.com/Portable-Linux-Apps/Portable-Linux-Apps.github.io/main/icons/rolestab.png",
+    "arch": ["x86_64"]
+  },
+  {
+    "packageName": "rolidium",
+    "description": "Direct-modeling 3D CAD for mechanical parts with built-in static strength analysis (experimental) and a live MCP server for AI agents. Linux and Windows, written in Rust....",
+    "icon": "https://raw.githubusercontent.com/Portable-Linux-Apps/Portable-Linux-Apps.github.io/main/icons/rolidium.png",
     "arch": ["x86_64"]
   },
   {
@@ -48604,6 +49030,12 @@
     "description": "A dictionary CLI tool in Rust inspired by BetaPictoris's dict...",
     "icon": "https://raw.githubusercontent.com/Portable-Linux-Apps/Portable-Linux-Apps.github.io/main/icons/rustdict.png",
     "arch": ["x86_64"]
+  },
+  {
+    "packageName": "rustdlna",
+    "description": "Fast, lightweight, performance-oriented, portable DLNA and UPnP AV Digital Media Server (DMS) written in Rust with a native desktop GUI for Windows, macOS, and Linux....",
+    "icon": "https://raw.githubusercontent.com/Portable-Linux-Apps/Portable-Linux-Apps.github.io/main/icons/rustdlna.png",
+    "arch": ["x86_64","aarch64"]
   },
   {
     "packageName": "rustidian",
@@ -50526,6 +50958,12 @@
     "arch": ["x86_64"]
   },
   {
+    "packageName": "sidespeed",
+    "description": "compiles them to native code ahead of time and keeps them compiled after updates....",
+    "icon": "https://raw.githubusercontent.com/Portable-Linux-Apps/Portable-Linux-Apps.github.io/main/icons/sidespeed.png",
+    "arch": ["x86_64"]
+  },
+  {
     "packageName": "sideswapclient",
     "description": "Cross‑platform, non‑custodial wallet and atomic swap marketplace for the Liquid Network...",
     "icon": "https://raw.githubusercontent.com/Portable-Linux-Apps/Portable-Linux-Apps.github.io/main/icons/sideswapclient.png",
@@ -51330,6 +51768,12 @@
     "arch": ["x86_64","aarch64"]
   },
   {
+    "packageName": "slidecraft",
+    "description": "Ultra-lightweight Rust + Tauri 2 desktop compiler that converts any HTML slide deck 1:1 into natively editable PowerPoint (.pptx)....",
+    "icon": "https://raw.githubusercontent.com/Portable-Linux-Apps/Portable-Linux-Apps.github.io/main/icons/slidecraft.png",
+    "arch": ["x86_64"]
+  },
+  {
     "packageName": "slideflow",
     "description": "Slideflow turns the scattered pile of PowerPoint files on your machine into a single, instantly searchable library of individual slides...",
     "icon": "https://raw.githubusercontent.com/Portable-Linux-Apps/Portable-Linux-Apps.github.io/main/icons/slideflow.png",
@@ -51544,6 +51988,12 @@
     "description": "a casual standalone version of the Super Metroid & A Link to the Past Crossover Randomizer with built-in automatic item tracking and Twitch integration...",
     "icon": "https://raw.githubusercontent.com/Portable-Linux-Apps/Portable-Linux-Apps.github.io/main/icons/smz3randomizer.png",
     "arch": ["x86_64"]
+  },
+  {
+    "packageName": "snacks",
+    "description": "Automated transcoding for your video and music libraries. Doubles as a media server with cluster support....",
+    "icon": "https://raw.githubusercontent.com/Portable-Linux-Apps/Portable-Linux-Apps.github.io/main/icons/snacks.png",
+    "arch": ["x86_64","aarch64"]
   },
   {
     "packageName": "snag",
@@ -53256,6 +53706,12 @@
     "arch": ["x86_64"]
   },
   {
+    "packageName": "stellarhub",
+    "description": "No bloatware, no account, no subscriptions, no payments, no telemetry; free forever. Top Tier control for your Windows, MacOS or Linux PC. Live hardware stats, drivers, apps, disk space, cleanup and hardware tests, all in one app....",
+    "icon": "https://raw.githubusercontent.com/Portable-Linux-Apps/Portable-Linux-Apps.github.io/main/icons/stellarhub.png",
+    "arch": ["x86_64"]
+  },
+  {
     "packageName": "stellaris-galaxy-forge",
     "description": "Desktop editor for Stellaris galaxy maps. Move systems, draw and cut hyperlanes, add new systems and nebulae to a save, or build a custom galaxy for a new game. Only what you change is rewritten, with backups and undo...",
     "icon": "https://raw.githubusercontent.com/Portable-Linux-Apps/Portable-Linux-Apps.github.io/main/icons/stellaris-galaxy-forge.png",
@@ -53302,6 +53758,12 @@
     "description": "Separate any song into stems directly on your machine using hardware acceleration and state-of-the-art models....",
     "icon": "https://raw.githubusercontent.com/Portable-Linux-Apps/Portable-Linux-Apps.github.io/main/icons/stemd.png",
     "arch": ["x86_64","aarch64"]
+  },
+  {
+    "packageName": "stemify-audio-splitter",
+    "description": "🎵 AI-powered audio separation tool - Split any audio file into vocals, drums, bass, and other instruments using advanced machine learning. Built with React, Flask, and Facebook's Demucs v4 model....",
+    "icon": "https://raw.githubusercontent.com/Portable-Linux-Apps/Portable-Linux-Apps.github.io/main/icons/stemify-audio-splitter.png",
+    "arch": ["x86_64"]
   },
   {
     "packageName": "stemkit",
@@ -53488,6 +53950,12 @@
     "description": "Unoffical Storytel Player for Desktop — a cross-platform desktop application for playing Storytel audiobooks, built with TypeScript, React, Fastify, and Electron...",
     "icon": "https://raw.githubusercontent.com/Portable-Linux-Apps/Portable-Linux-Apps.github.io/main/icons/storytel-player.png",
     "arch": ["x86_64","aarch64"]
+  },
+  {
+    "packageName": "stow",
+    "description": "Offline whole-phone Android backup & restore across USB-C drives, microSD cards, and Windows/macOS/Linux computers with zero-staging smart compression and byte-resumable transfers....",
+    "icon": "https://raw.githubusercontent.com/Portable-Linux-Apps/Portable-Linux-Apps.github.io/main/icons/stow.png",
+    "arch": ["x86_64"]
   },
   {
     "packageName": "strahlender-xnu",
@@ -55674,6 +56142,12 @@
     "arch": ["x86_64"]
   },
   {
+    "packageName": "termpulse",
+    "description": "Open-source cross-platform SSH terminal · Live server telemetry · Agent-TUI smart completion · High-speed SFTP workspace...",
+    "icon": "https://raw.githubusercontent.com/Portable-Linux-Apps/Portable-Linux-Apps.github.io/main/icons/termpulse.png",
+    "arch": ["x86_64"]
+  },
+  {
     "packageName": "termshot",
     "description": "Creates screenshots based on terminal command output...",
     "icon": "https://raw.githubusercontent.com/Portable-Linux-Apps/Portable-Linux-Apps.github.io/main/icons/termshot.png",
@@ -55798,6 +56272,12 @@
     "description": "Linux + iPhone Continuity, iMessage and SMS...",
     "icon": "https://raw.githubusercontent.com/Portable-Linux-Apps/Portable-Linux-Apps.github.io/main/icons/tether.png",
     "arch": ["x86_64","aarch64"]
+  },
+  {
+    "packageName": "tetherdesk",
+    "description": "Zero-relay-cost, proxy-conflict-free encrypted P2P mesh for full-speed RustDesk direct IP, SSH/IDE remote dev, and zero-sudo temporary remote assist....",
+    "icon": "https://raw.githubusercontent.com/Portable-Linux-Apps/Portable-Linux-Apps.github.io/main/icons/tetherdesk.png",
+    "arch": ["x86_64"]
   },
   {
     "packageName": "tev",
@@ -57699,6 +58179,12 @@
     "packageName": "tutanota",
     "description": "Tuta is an email service with a strong focus on security and privacy that lets you encrypt emails, contacts and calendar entries on all your devices...",
     "icon": "https://raw.githubusercontent.com/Portable-Linux-Apps/Portable-Linux-Apps.github.io/main/icons/tutanota.png",
+    "arch": ["x86_64"]
+  },
+  {
+    "packageName": "tux-doctor",
+    "description": " Find out why your Linux system crashed, froze or misbehaved — explained in plain words...",
+    "icon": "https://raw.githubusercontent.com/Portable-Linux-Apps/Portable-Linux-Apps.github.io/main/icons/tux-doctor.png",
     "arch": ["x86_64"]
   },
   {
@@ -59880,6 +60366,12 @@
     "arch": ["x86_64"]
   },
   {
+    "packageName": "visionmpv",
+    "description": "Windows, macOS, Android, iOS, Android TV, poster wall library, Blu-ray original disc, HDR and Atmos.....",
+    "icon": "https://raw.githubusercontent.com/Portable-Linux-Apps/Portable-Linux-Apps.github.io/main/icons/visionmpv.png",
+    "arch": ["x86_64"]
+  },
+  {
     "packageName": "visipics",
     "description": "Unofficial. Find and remove duplicate pictures, powered by WINE...",
     "icon": "https://raw.githubusercontent.com/Portable-Linux-Apps/Portable-Linux-Apps.github.io/main/icons/visipics.png",
@@ -60201,6 +60693,12 @@
     "packageName": "voiceai",
     "description": "LocalFlow is an open-source, private voice typing and local speech-to-text app for Windows, macOS, and Linux. Hold a global hotkey, speak, release it, and LocalFlow transcribes your voice and pastes the text into the active app — browser, editor, messenger, terminal, or IDE...",
     "icon": "https://raw.githubusercontent.com/Portable-Linux-Apps/Portable-Linux-Apps.github.io/main/icons/voiceai.png",
+    "arch": ["x86_64"]
+  },
+  {
+    "packageName": "voicebox",
+    "description": "The open-source AI voice studio. Clone, dictate, create....",
+    "icon": "https://raw.githubusercontent.com/Portable-Linux-Apps/Portable-Linux-Apps.github.io/main/icons/voicebox.png",
     "arch": ["x86_64"]
   },
   {
@@ -61974,6 +62472,12 @@
     "arch": ["x86_64"]
   },
   {
+    "packageName": "wondershot",
+    "description": "Super Mario Bros. Wonder (Switch 2 Edition) recompilation for PC, built on Longshot. Get WondershotBuilder from Releases. No game files included....",
+    "icon": "https://raw.githubusercontent.com/Portable-Linux-Apps/Portable-Linux-Apps.github.io/main/icons/wondershot.png",
+    "arch": ["x86_64"]
+  },
+  {
     "packageName": "wondersuite-ai-bug-bounty",
     "description": "AI-Powered Offensive Security Research Engine - desktop-native security testing platform with native MCP integration. 90 tools, MITM proxy, stealth browser, autonomous AI agent. Built on Tauri + Rust + React...",
     "icon": "https://raw.githubusercontent.com/Portable-Linux-Apps/Portable-Linux-Apps.github.io/main/icons/wondersuite-ai-bug-bounty.png",
@@ -62655,6 +63159,12 @@
     "packageName": "xiphos",
     "description": "Unofficial. A Bible study tool using GTK...",
     "icon": "https://raw.githubusercontent.com/Portable-Linux-Apps/Portable-Linux-Apps.github.io/main/icons/xiphos.png",
+    "arch": ["x86_64","aarch64"]
+  },
+  {
+    "packageName": "xisostudio",
+    "description": "A high-performance, cross-platform desktop utility for the Xbox preservation and emulation community, running on Windows, Linux, and macOS. Convert, verify, and explore Xbox and Xbox 360 images (ISO, CSO, ZAR, and CHD), powered by the XISOSharp and CHDSharp libraries....",
+    "icon": "https://raw.githubusercontent.com/Portable-Linux-Apps/Portable-Linux-Apps.github.io/main/icons/xisostudio.png",
     "arch": ["x86_64","aarch64"]
   },
   {
@@ -64102,6 +64612,12 @@
     "description": "a Rust and GPUI optical-code generator for third-party Vision Pro lens compatibility, on desktop and WebAssembly...",
     "icon": "https://raw.githubusercontent.com/Portable-Linux-Apps/Portable-Linux-Apps.github.io/main/icons/zeuss-lens.png",
     "arch": ["x86_64"]
+  },
+  {
+    "packageName": "zevan",
+    "description": "Local-first MCP gateway desktop app for routing and isolating tools across AI clients....",
+    "icon": "https://raw.githubusercontent.com/Portable-Linux-Apps/Portable-Linux-Apps.github.io/main/icons/zevan.png",
+    "arch": ["x86_64","aarch64"]
   },
   {
     "packageName": "zfind",
