@@ -19860,6 +19860,12 @@
     "arch": ["x86_64"]
   },
   {
+    "packageName": "ganttproject",
+    "description": "GanttProject is a free project management app for desktops...",
+    "icon": "https://raw.githubusercontent.com/Portable-Linux-Apps/Portable-Linux-Apps.github.io/main/icons/ganttproject.png",
+    "arch": ["x86_64"]
+  },
+  {
     "packageName": "gap-secret-editor",
     "description": "GUI to edit secret environment variables for GAP applications...",
     "icon": "https://raw.githubusercontent.com/Portable-Linux-Apps/Portable-Linux-Apps.github.io/main/icons/gap-secret-editor.png",
