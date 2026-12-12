@@ -51270,6 +51270,12 @@
     "arch": ["x86_64"]
   },
   {
+    "packageName": "simpliplay",
+    "description": "The desktop app for the cross-platform video player SimpliPlay :D...",
+    "icon": "https://raw.githubusercontent.com/Portable-Linux-Apps/Portable-Linux-Apps.github.io/main/icons/simpliplay.png",
+    "arch": ["x86_64"]
+  },
+  {
     "packageName": "simpmusic",
     "description": "A cross-platform music app using YouTube Music for backend...",
     "icon": "https://raw.githubusercontent.com/Portable-Linux-Apps/Portable-Linux-Apps.github.io/main/icons/simpmusic.png",
