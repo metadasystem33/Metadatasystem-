@@ -3,7 +3,7 @@
 | [Back to Home](index.md) | [Back to Applications](apps.md)
 | --- | --- |
 
-#### Here are listed **326** command line utilities: static and dynamic ELF binaries, or simple scripts.
+#### Here are listed **327** command line utilities: static and dynamic ELF binaries, or simple scripts.
 
 
 <div id="app-search-box" style="margin: 1em 0;">
@@ -426,6 +426,7 @@
 | <img loading="lazy" src="icons/zk.png" width="48" height="48"><span class="arch-data" data-arch="x86_64" hidden></span> | [***zk***](apps/zk.md) | *A plain text note-taking assistant*..[ *read more* ](apps/zk.md)*!* | [*blob*](https://github.com/ivan-hc/AM/blob/main/programs/x86_64/zk) **/** [*raw*](https://raw.githubusercontent.com/ivan-hc/AM/main/programs/x86_64/zk) |
 | <img loading="lazy" src="icons/zoxide.png" width="48" height="48"><span class="arch-data" data-arch="x86_64" hidden></span> | [***zoxide***](apps/zoxide.md) | *A smarter cd command. Supports all major shells.*..[ *read more* ](apps/zoxide.md)*!* | [*blob*](https://github.com/ivan-hc/AM/blob/main/programs/x86_64/zoxide) **/** [*raw*](https://raw.githubusercontent.com/ivan-hc/AM/main/programs/x86_64/zoxide) |
 | <img loading="lazy" src="icons/zramen.png" width="48" height="48"><span class="arch-data" data-arch="x86_64 aarch64" hidden></span> | [***zramen***](apps/zramen.md) | *Manage zram swap space.*..[ *read more* ](apps/zramen.md)*!* | [*blob*](https://github.com/ivan-hc/AM/blob/main/programs/x86_64/zramen) **/** [*raw*](https://raw.githubusercontent.com/ivan-hc/AM/main/programs/x86_64/zramen) |
+| <img loading="lazy" src="icons/zsh-patina.png" width="48" height="48"><span class="arch-data" data-arch="x86_64" hidden></span> | [***zsh-patina***](apps/zsh-patina.md) | *A blazingly fast Zsh plugin performing syntax highlighting of your command line while you type.*..[ *read more* ](apps/zsh-patina.md)*!* | [*blob*](https://github.com/ivan-hc/AM/blob/main/programs/x86_64/zsh-patina) **/** [*raw*](https://raw.githubusercontent.com/ivan-hc/AM/main/programs/x86_64/zsh-patina) |
 
 
 ---
