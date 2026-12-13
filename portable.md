@@ -3,7 +3,7 @@
 | [Back to Home](index.md) | [Back to Applications](apps.md)
 | --- | --- |
 
-#### Here are listed **413** portable programs NOT in AppImage format.
+#### Here are listed **414** portable programs NOT in AppImage format.
 
 
 <div id="app-search-box" style="margin: 1em 0;">
@@ -325,6 +325,7 @@
 | <img loading="lazy" src="icons/mangadesk.png" width="48" height="48"><span class="arch-data" data-arch="x86_64" hidden></span> | [***mangadesk***](apps/mangadesk.md) | *Terminal client for MangaDex.*..[ *read more* ](apps/mangadesk.md)*!* | [*blob*](https://github.com/ivan-hc/AM/blob/main/programs/x86_64/mangadesk) **/** [*raw*](https://raw.githubusercontent.com/ivan-hc/AM/main/programs/x86_64/mangadesk) |
 | <img loading="lazy" src="icons/mangal.png" width="48" height="48"><span class="arch-data" data-arch="x86_64" hidden></span> | [***mangal***](apps/mangal.md) | *Most advanced, yet simple CLI manga downloader in the universe!*..[ *read more* ](apps/mangal.md)*!* | [*blob*](https://github.com/ivan-hc/AM/blob/main/programs/x86_64/mangal) **/** [*raw*](https://raw.githubusercontent.com/ivan-hc/AM/main/programs/x86_64/mangal) |
 | <img loading="lazy" src="icons/matm.png" width="48" height="48"><span class="arch-data" data-arch="x86_64" hidden></span> | [***matm***](apps/matm.md) | *Watch anime, movies, tv shows and read manga from comfort of the cli.*..[ *read more* ](apps/matm.md)*!* | [*blob*](https://github.com/ivan-hc/AM/blob/main/programs/x86_64/matm) **/** [*raw*](https://raw.githubusercontent.com/ivan-hc/AM/main/programs/x86_64/matm) |
+| <img loading="lazy" src="icons/maud.png" width="48" height="48"><span class="arch-data" data-arch="x86_64" hidden></span> | [***maud***](apps/maud.md) | *A minimalist native Markdown reader for Linux (GNOME, Wayland); not an editor.*..[ *read more* ](apps/maud.md)*!* | [*blob*](https://github.com/ivan-hc/AM/blob/main/programs/x86_64/maud) **/** [*raw*](https://raw.githubusercontent.com/ivan-hc/AM/main/programs/x86_64/maud) |
 | <img loading="lazy" src="icons/mcfly.png" width="48" height="48"><span class="arch-data" data-arch="x86_64" hidden></span> | [***mcfly***](apps/mcfly.md) | *Fly through your shell history. Great Scott!*..[ *read more* ](apps/mcfly.md)*!* | [*blob*](https://github.com/ivan-hc/AM/blob/main/programs/x86_64/mcfly) **/** [*raw*](https://raw.githubusercontent.com/ivan-hc/AM/main/programs/x86_64/mcfly) |
 | <img loading="lazy" src="icons/mdcat.png" width="48" height="48"><span class="arch-data" data-arch="x86_64" hidden></span> | [***mdcat***](apps/mdcat.md) | *Command line, "cat" for markdown.*..[ *read more* ](apps/mdcat.md)*!* | [*blob*](https://github.com/ivan-hc/AM/blob/main/programs/x86_64/mdcat) **/** [*raw*](https://raw.githubusercontent.com/ivan-hc/AM/main/programs/x86_64/mdcat) |
 | <img loading="lazy" src="icons/menyoki.png" width="48" height="48"><span class="arch-data" data-arch="x86_64" hidden></span> | [***menyoki***](apps/menyoki.md) | *Screen{shot,cast} and perform ImageOps on the command line.*..[ *read more* ](apps/menyoki.md)*!* | [*blob*](https://github.com/ivan-hc/AM/blob/main/programs/x86_64/menyoki) **/** [*raw*](https://raw.githubusercontent.com/ivan-hc/AM/main/programs/x86_64/menyoki) |

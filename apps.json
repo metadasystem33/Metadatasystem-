@@ -726,6 +726,12 @@
     "arch": ["x86_64","aarch64"]
   },
   {
+    "packageName": "agent-garrett",
+    "description": "Agent Garrett is a desktop AI assistant for chat, scheduled tasks and local file and command-line tools. Hosted AI requires an active plan...",
+    "icon": "https://raw.githubusercontent.com/Portable-Linux-Apps/Portable-Linux-Apps.github.io/main/icons/agent-garrett.png",
+    "arch": ["x86_64","aarch64"]
+  },
+  {
     "packageName": "agent-inbox",
     "description": "Local, cross-project, cross-tool attention inbox for coding agents (MCP + SQLite + viewer)....",
     "icon": "https://raw.githubusercontent.com/Portable-Linux-Apps/Portable-Linux-Apps.github.io/main/icons/agent-inbox.png",
@@ -31842,6 +31848,12 @@
     "arch": ["x86_64"]
   },
   {
+    "packageName": "maud",
+    "description": "A minimalist native Markdown reader for Linux (GNOME, Wayland); not an editor...",
+    "icon": "https://raw.githubusercontent.com/Portable-Linux-Apps/Portable-Linux-Apps.github.io/main/icons/maud.png",
+    "arch": ["x86_64"]
+  },
+  {
     "packageName": "maui-sherpa",
     "description": "Let MAUI Sherpa guide you through all your .NET MAUI dev environment needs...",
     "icon": "https://raw.githubusercontent.com/Portable-Linux-Apps/Portable-Linux-Apps.github.io/main/icons/maui-sherpa.png",
@@ -36195,6 +36207,12 @@
     "packageName": "niffler",
     "description": "A grin gui wallet...",
     "icon": "https://raw.githubusercontent.com/Portable-Linux-Apps/Portable-Linux-Apps.github.io/main/icons/niffler.png",
+    "arch": ["x86_64"]
+  },
+  {
+    "packageName": "nightcap",
+    "description": "Nightcap is a very performant and well maintained client for playing roblox in a Linux desktop. I saw that nightcap-mac variant of the application was already present in the database and reckoned that this one deserves a place on the database as well...",
+    "icon": "https://raw.githubusercontent.com/Portable-Linux-Apps/Portable-Linux-Apps.github.io/main/icons/nightcap.png",
     "arch": ["x86_64"]
   },
   {
@@ -48750,6 +48768,12 @@
     "arch": ["x86_64"]
   },
   {
+    "packageName": "rpm-music-player",
+    "description": "rpm, a music player for your own music collection, with an album wall, a fast library and gapless playback...",
+    "icon": "https://raw.githubusercontent.com/Portable-Linux-Apps/Portable-Linux-Apps.github.io/main/icons/rpm-music-player.png",
+    "arch": ["x86_64"]
+  },
+  {
     "packageName": "rproc",
     "description": "A Linux resource & process monitor inspired by Windows 11's Task Manager. Written in Rust with Slint...",
     "icon": "https://raw.githubusercontent.com/Portable-Linux-Apps/Portable-Linux-Apps.github.io/main/icons/rproc.png",
@@ -61119,6 +61143,12 @@
     "packageName": "vypresschat",
     "description": "Unofficial. VypressChat. A local network chat application for communicating with other users on a LAN...",
     "icon": "https://raw.githubusercontent.com/Portable-Linux-Apps/Portable-Linux-Apps.github.io/main/icons/vypresschat.png",
+    "arch": ["x86_64"]
+  },
+  {
+    "packageName": "vysetv",
+    "description": "Everything you watch, in one app...",
+    "icon": "https://raw.githubusercontent.com/Portable-Linux-Apps/Portable-Linux-Apps.github.io/main/icons/vysetv.png",
     "arch": ["x86_64"]
   },
   {
