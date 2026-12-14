@@ -24297,7 +24297,7 @@
     "packageName": "idea-note",
     "description": "A note-taking application that can run programs in markdown, supports git remote synchronization and AI note-taking assistant....",
     "icon": "https://raw.githubusercontent.com/Portable-Linux-Apps/Portable-Linux-Apps.github.io/main/icons/idea-note.png",
-    "arch": ["x86_64","aarch64"]
+    "arch": ["x86_64"]
   },
   {
     "packageName": "ideaco",
