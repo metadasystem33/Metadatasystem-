@@ -3,7 +3,7 @@
 | [Back to Home](index.md) | [Back to Applications](apps.md)
 | --- | --- |
 
-#### Here are listed **187** programs and **1** items for this category.
+#### Here are listed **188** programs and **1** items for this category.
 
 
 <div id="app-search-box" style="margin: 1em 0;">
@@ -102,6 +102,7 @@
 | --- | --- | --- | --- |
 | <img loading="lazy" src="icons/121gw-open-firmware.png" width="48" height="48"><span class="arch-data" data-arch="x86_64" hidden></span> | [***121gw-open-firmware***](apps/121gw-open-firmware.md) | *Open replacement firmware for the EEVblog 121GW multimeter in hand-written Thumb-2 assembly, with a full emulator.*..[ *read more* ](apps/121gw-open-firmware.md)*!* | [*blob*](https://github.com/ivan-hc/AM/blob/main/programs/x86_64/121gw-open-firmware) **/** [*raw*](https://raw.githubusercontent.com/ivan-hc/AM/main/programs/x86_64/121gw-open-firmware) |
 | <img loading="lazy" src="icons/3dnewland.png" width="48" height="48"><span class="arch-data" data-arch="x86_64" hidden></span> | [***3dnewland***](apps/3dnewland.md) | *the game's code recompiled from your own dump, on one screen, widescreen, up to 144 FPS..*..[ *read more* ](apps/3dnewland.md)*!* | [*blob*](https://github.com/ivan-hc/AM/blob/main/programs/x86_64/3dnewland) **/** [*raw*](https://raw.githubusercontent.com/ivan-hc/AM/main/programs/x86_64/3dnewland) |
+| <img loading="lazy" src="icons/5do.png" width="48" height="48"><span class="arch-data" data-arch="x86_64 aarch64" hidden></span> | [***5do***](apps/5do.md) | *Avalonia desktop, headless CLI, OpenGL/Vulkan presentation, deterministic testing..*..[ *read more* ](apps/5do.md)*!* | [*blob*](https://github.com/ivan-hc/AM/blob/main/programs/x86_64/5do) **/** [*raw*](https://raw.githubusercontent.com/ivan-hc/AM/main/programs/x86_64/5do) |
 | <img loading="lazy" src="icons/6502-emulator.png" width="48" height="48"><span class="arch-data" data-arch="x86_64 aarch64" hidden></span> | [***6502-emulator***](apps/6502-emulator.md) | *Emulator for the AC6502 family of computers.*..[ *read more* ](apps/6502-emulator.md)*!* | [*blob*](https://github.com/ivan-hc/AM/blob/main/programs/x86_64/6502-emulator) **/** [*raw*](https://raw.githubusercontent.com/ivan-hc/AM/main/programs/x86_64/6502-emulator) |
 | <img loading="lazy" src="icons/86box.png" width="48" height="48"><span class="arch-data" data-arch="x86_64 aarch64" hidden></span> | [***86box***](apps/86box.md) | *Emulator of x86-based machines based on PCem.*..[ *read more* ](apps/86box.md)*!* | [*blob*](https://github.com/ivan-hc/AM/blob/main/programs/x86_64/86box) **/** [*raw*](https://raw.githubusercontent.com/ivan-hc/AM/main/programs/x86_64/86box) |
 | <img loading="lazy" src="icons/adb.png" width="48" height="48"><span class="arch-data" data-arch="x86_64" hidden></span> | [***adb***](apps/platform-tools.md) | *Command-line tool for communicating with Android devices or emulators. This is part of "platform-tools".*..[ *read more* ](apps/platform-tools.md)*!* | [*blob*](https://github.com/ivan-hc/AM/blob/main/programs/x86_64/platform-tools) **/** [*raw*](https://raw.githubusercontent.com/ivan-hc/AM/main/programs/x86_64/platform-tools) |

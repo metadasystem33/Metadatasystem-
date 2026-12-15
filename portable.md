@@ -3,7 +3,7 @@
 | [Back to Home](index.md) | [Back to Applications](apps.md)
 | --- | --- |
 
-#### Here are listed **415** portable programs NOT in AppImage format.
+#### Here are listed **416** portable programs NOT in AppImage format.
 
 
 <div id="app-search-box" style="margin: 1em 0;">
@@ -511,6 +511,7 @@
 | <img loading="lazy" src="icons/zfind.png" width="48" height="48"><span class="arch-data" data-arch="x86_64" hidden></span> | [***zfind***](apps/zfind.md) | *Search files, even inside tar/zip/7z/rar using a SQL-WHERE filter.*..[ *read more* ](apps/zfind.md)*!* | [*blob*](https://github.com/ivan-hc/AM/blob/main/programs/x86_64/zfind) **/** [*raw*](https://raw.githubusercontent.com/ivan-hc/AM/main/programs/x86_64/zfind) |
 | <img loading="lazy" src="icons/zfxtop.png" width="48" height="48"><span class="arch-data" data-arch="x86_64" hidden></span> | [***zfxtop***](apps/zfxtop.md) | *[WIP] fetch top for gen Z with X written by bubbletea enjoyer.*..[ *read more* ](apps/zfxtop.md)*!* | [*blob*](https://github.com/ivan-hc/AM/blob/main/programs/x86_64/zfxtop) **/** [*raw*](https://raw.githubusercontent.com/ivan-hc/AM/main/programs/x86_64/zfxtop) |
 | <img loading="lazy" src="icons/zk.png" width="48" height="48"><span class="arch-data" data-arch="x86_64" hidden></span> | [***zk***](apps/zk.md) | *A plain text note-taking assistant*..[ *read more* ](apps/zk.md)*!* | [*blob*](https://github.com/ivan-hc/AM/blob/main/programs/x86_64/zk) **/** [*raw*](https://raw.githubusercontent.com/ivan-hc/AM/main/programs/x86_64/zk) |
+| <img loading="lazy" src="icons/zola.png" width="48" height="48"><span class="arch-data" data-arch="x86_64" hidden></span> | [***zola***](apps/zola.md) | *A fast static site generator in a single binary with everything built-in.*..[ *read more* ](apps/zola.md)*!* | [*blob*](https://github.com/ivan-hc/AM/blob/main/programs/x86_64/zola) **/** [*raw*](https://raw.githubusercontent.com/ivan-hc/AM/main/programs/x86_64/zola) |
 | <img loading="lazy" src="icons/zotero.png" width="48" height="48"><span class="arch-data" data-arch="x86_64" hidden></span> | [***zotero***](apps/zotero.md) | *Collect, organize, cite, and share your research sources.*..[ *read more* ](apps/zotero.md)*!* | [*blob*](https://github.com/ivan-hc/AM/blob/main/programs/x86_64/zotero) **/** [*raw*](https://raw.githubusercontent.com/ivan-hc/AM/main/programs/x86_64/zotero) |
 | <img loading="lazy" src="icons/zoxide.png" width="48" height="48"><span class="arch-data" data-arch="x86_64" hidden></span> | [***zoxide***](apps/zoxide.md) | *A smarter cd command. Supports all major shells.*..[ *read more* ](apps/zoxide.md)*!* | [*blob*](https://github.com/ivan-hc/AM/blob/main/programs/x86_64/zoxide) **/** [*raw*](https://raw.githubusercontent.com/ivan-hc/AM/main/programs/x86_64/zoxide) |
 | <img loading="lazy" src="icons/zramen.png" width="48" height="48"><span class="arch-data" data-arch="x86_64 aarch64" hidden></span> | [***zramen***](apps/zramen.md) | *Manage zram swap space.*..[ *read more* ](apps/zramen.md)*!* | [*blob*](https://github.com/ivan-hc/AM/blob/main/programs/x86_64/zramen) **/** [*raw*](https://raw.githubusercontent.com/ivan-hc/AM/main/programs/x86_64/zramen) |
