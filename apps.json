@@ -5934,12 +5934,6 @@
     "arch": ["x86_64","aarch64"]
   },
   {
-    "packageName": "blastem",
-    "description": "Clone of Mercurial Repo...",
-    "icon": "https://raw.githubusercontent.com/Portable-Linux-Apps/Portable-Linux-Apps.github.io/main/icons/blastem.png",
-    "arch": ["x86_64"]
-  },
-  {
     "packageName": "bldesk",
     "description": "BLDesk is a fast, native desktop client for BinaryLane Cloud...",
     "icon": "https://raw.githubusercontent.com/Portable-Linux-Apps/Portable-Linux-Apps.github.io/main/icons/bldesk.png",
@@ -12615,12 +12609,6 @@
     "packageName": "daw-project-manager",
     "description": "Every project, every DAW, one place. A free, open-source library for your music projects — Ableton Live, Cubase, FL Studio, Logic Pro, REAPER and 20+ more...",
     "icon": "https://raw.githubusercontent.com/Portable-Linux-Apps/Portable-Linux-Apps.github.io/main/icons/daw-project-manager.png",
-    "arch": ["x86_64"]
-  },
-  {
-    "packageName": "dawn",
-    "description": "An installer and launcher for Dawn. Dawn adds authored Lua missions, native gameplay systems, and an in-game loadout studio. The player release includes the DLL, mission scripts, default settings, vendor rules, and event presets together. The game itself is not included...",
-    "icon": "https://raw.githubusercontent.com/Portable-Linux-Apps/Portable-Linux-Apps.github.io/main/icons/dawn.png",
     "arch": ["x86_64"]
   },
   {
@@ -27492,6 +27480,12 @@
     "arch": ["x86_64"]
   },
   {
+    "packageName": "kitab-reader",
+    "description": "A desktop reader for PDF, books and Markdown, written in Rust and drawn on the GPU with GPUI. MuPDF renders the pages. There is no browser engine inside...",
+    "icon": "https://raw.githubusercontent.com/Portable-Linux-Apps/Portable-Linux-Apps.github.io/main/icons/kitab-reader.png",
+    "arch": ["x86_64","aarch64"]
+  },
+  {
     "packageName": "kitawatch",
     "description": "KitaWatch - free desktop anime streaming client (Tauri v2 + React)...",
     "icon": "https://raw.githubusercontent.com/Portable-Linux-Apps/Portable-Linux-Apps.github.io/main/icons/kitawatch.png",
@@ -36894,6 +36888,12 @@
     "arch": ["x86_64"]
   },
   {
+    "packageName": "nidooffice",
+    "description": "Local-first AI office suite for Word (DOCX), Excel (XLSX), PowerPoint (PPTX), PDF, Markdown, and HTML...",
+    "icon": "https://raw.githubusercontent.com/Portable-Linux-Apps/Portable-Linux-Apps.github.io/main/icons/nidooffice.png",
+    "arch": ["x86_64","aarch64"]
+  },
+  {
     "packageName": "nidoran",
     "description": "DB viewer....",
     "icon": "https://raw.githubusercontent.com/Portable-Linux-Apps/Portable-Linux-Apps.github.io/main/icons/nidoran.png",
@@ -37857,12 +37857,6 @@
     "packageName": "numara",
     "description": "Simple notepad calculator built on Electron...",
     "icon": "https://raw.githubusercontent.com/Portable-Linux-Apps/Portable-Linux-Apps.github.io/main/icons/numara.png",
-    "arch": ["x86_64"]
-  },
-  {
-    "packageName": "numdeck",
-    "description": "Turn your ordinary numpad into a customizable Stream Deck-style shortcut controller for Windows....",
-    "icon": "https://raw.githubusercontent.com/Portable-Linux-Apps/Portable-Linux-Apps.github.io/main/icons/numdeck.png",
     "arch": ["x86_64"]
   },
   {
@@ -55086,12 +55080,6 @@
     "arch": ["x86_64"]
   },
   {
-    "packageName": "stone",
-    "description": "Personal, local-first desktop AI gateway for Windows, macOS, and Linux. Connect Claude Code, Codex, and Gemini CLI to OpenAI, Anthropic, Gemini, and compatible providers with protocol conversion, model-aware routing, quota visibility, and OS-protected credentials...",
-    "icon": "https://raw.githubusercontent.com/Portable-Linux-Apps/Portable-Linux-Apps.github.io/main/icons/stone.png",
-    "arch": ["x86_64","aarch64"]
-  },
-  {
     "packageName": "stonebase",
     "description": "AI-powered Go (Baduk) game review for desktop. KataGo analysis, SGF library, position search...",
     "icon": "https://raw.githubusercontent.com/Portable-Linux-Apps/Portable-Linux-Apps.github.io/main/icons/stonebase.png",
@@ -55479,12 +55467,6 @@
     "packageName": "stynps-playselect-",
     "description": "A sleek, Rust-powered Linux controller remapper for DualShock 4 and DualSense. Features a PS5-style interface, auto-profile switching, gyro/touchpad mapping, and seamless AppImage packaging. Inspired by DS4Windows....",
     "icon": "https://raw.githubusercontent.com/Portable-Linux-Apps/Portable-Linux-Apps.github.io/main/icons/stynps-playselect-.png",
-    "arch": ["x86_64"]
-  },
-  {
-    "packageName": "styr",
-    "description": "a kanban board that dispatches AI coding agents into embedded terminals, with an MCP server so agents can drive the board...",
-    "icon": "https://raw.githubusercontent.com/Portable-Linux-Apps/Portable-Linux-Apps.github.io/main/icons/styr.png",
     "arch": ["x86_64"]
   },
   {
@@ -56094,10 +56076,10 @@
     "arch": ["x86_64"]
   },
   {
-    "packageName": "swish",
+    "packageName": "swissfer",
     "description": "Command Line Interface for Swisstransfer Infomaniak's free service...",
-    "icon": "https://raw.githubusercontent.com/Portable-Linux-Apps/Portable-Linux-Apps.github.io/main/icons/swish.png",
-    "arch": ["x86_64"]
+    "icon": "https://raw.githubusercontent.com/Portable-Linux-Apps/Portable-Linux-Apps.github.io/main/icons/swissfer.png",
+    "arch": ["x86_64","aarch64"]
   },
   {
     "packageName": "swissknife-for-ms-graph",
@@ -60027,7 +60009,7 @@
     "packageName": "unbox",
     "description": "A desktop playback client compatible with Tvbox sources...",
     "icon": "https://raw.githubusercontent.com/Portable-Linux-Apps/Portable-Linux-Apps.github.io/main/icons/unbox.png",
-    "arch": ["x86_64","aarch64"]
+    "arch": ["x86_64"]
   },
   {
     "packageName": "uncentral",
