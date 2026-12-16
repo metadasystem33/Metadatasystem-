@@ -8424,6 +8424,12 @@
     "arch": ["x86_64"]
   },
   {
+    "packageName": "chatgpt-desktop",
+    "description": "Unofficial AppImage of OpenAI's ChatGPT desktop application. Works on any Linux distribution. Maintained by the PkgForge project...",
+    "icon": "https://raw.githubusercontent.com/Portable-Linux-Apps/Portable-Linux-Apps.github.io/main/icons/chatgpt-desktop.png",
+    "arch": ["x86_64","aarch64"]
+  },
+  {
     "packageName": "chatgpt-next-web",
     "description": "A cross-platform ChatGPT/Gemini UI...",
     "icon": "https://raw.githubusercontent.com/Portable-Linux-Apps/Portable-Linux-Apps.github.io/main/icons/chatgpt-next-web.png",
@@ -26688,9 +26694,9 @@
     "arch": ["x86_64"]
   },
   {
-    "packageName": "kchess-v2",
+    "packageName": "kchess",
     "description": "play Stockfish and Lichess, review games, solve puzzles and train. For macOS, Windows and Linux....",
-    "icon": "https://raw.githubusercontent.com/Portable-Linux-Apps/Portable-Linux-Apps.github.io/main/icons/kchess-v2.png",
+    "icon": "https://raw.githubusercontent.com/Portable-Linux-Apps/Portable-Linux-Apps.github.io/main/icons/kchess.png",
     "arch": ["x86_64"]
   },
   {
@@ -30567,7 +30573,7 @@
     "packageName": "localsend",
     "description": "An open source cross-platform alternative to AirDrop..",
     "icon": "https://raw.githubusercontent.com/Portable-Linux-Apps/Portable-Linux-Apps.github.io/main/icons/localsend.png",
-    "arch": ["x86_64"]
+    "arch": ["x86_64","aarch64"]
   },
   {
     "packageName": "localstack-explorer",
@@ -39279,6 +39285,12 @@
     "packageName": "open-proxy",
     "description": "The power of `mitmproxy`, wrapped in an Electron + Vue 3 app for macOS, Windows and Linux...",
     "icon": "https://raw.githubusercontent.com/Portable-Linux-Apps/Portable-Linux-Apps.github.io/main/icons/open-proxy.png",
+    "arch": ["x86_64"]
+  },
+  {
+    "packageName": "open-publisher",
+    "description": "Free, professional-grade desktop publishing without ads or subscriptions! 𝗢𝗽𝗲𝗻 𝗣𝘂𝗯𝗹𝗶𝘀𝗵𝗲𝗿 is a Microsoft Publisher alternative for designing flyers, brochures, cards, and booklets with over 300 templates and 300 DPI print tools. Import .pub, PDF, and Word files in your browser or on Windows, macOS, Linux, and FreeBSD. Now with AI tools!...",
+    "icon": "https://raw.githubusercontent.com/Portable-Linux-Apps/Portable-Linux-Apps.github.io/main/icons/open-publisher.png",
     "arch": ["x86_64"]
   },
   {
