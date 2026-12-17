@@ -16734,6 +16734,12 @@
     "arch": ["x86_64","aarch64"]
   },
   {
+    "packageName": "epic-games-launcher",
+    "description": "The Epic Games Launcher is Epic Games' free desktop client for browsing and buying games on the Epic Games Store, managing libraries and updates, and accessing Unreal Engine and developer tools...",
+    "icon": "https://raw.githubusercontent.com/Portable-Linux-Apps/Portable-Linux-Apps.github.io/main/icons/epic-games-launcher.png",
+    "arch": ["x86_64"]
+  },
+  {
     "packageName": "epistulamail",
     "description": "EpistulaMail is a local-first desktop e-mail client. Your mail stays on your machine, in an encrypted database, with no server in between...",
     "icon": "https://raw.githubusercontent.com/Portable-Linux-Apps/Portable-Linux-Apps.github.io/main/icons/epistulamail.png",
@@ -18213,6 +18219,12 @@
     "packageName": "figma-linux",
     "description": "First interface design tool based in the browser, graphics...",
     "icon": "https://raw.githubusercontent.com/Portable-Linux-Apps/Portable-Linux-Apps.github.io/main/icons/figma-linux.png",
+    "arch": ["x86_64","aarch64"]
+  },
+  {
+    "packageName": "figma-linux-next",
+    "description": "A fork of the unofficial, unmaintained runner of Figma on Linux built on Electron. Loads figma.com directly — no private APIs, no data scraping, no account sharing. Not affiliated with or endorsed by Figma, Inc...",
+    "icon": "https://raw.githubusercontent.com/Portable-Linux-Apps/Portable-Linux-Apps.github.io/main/icons/figma-linux-next.png",
     "arch": ["x86_64","aarch64"]
   },
   {
