@@ -3,7 +3,7 @@
 | [Back to Home](index.md) | [Back to Applications](apps.md)
 | --- | --- |
 
-#### Here are listed **44** programs for this category.
+#### Here are listed **45** programs for this category.
 
 
 <div id="app-search-box" style="margin: 1em 0;">
@@ -144,6 +144,7 @@
 | <img loading="lazy" src="icons/veronica.png" width="48" height="48"><span class="arch-data" data-arch="x86_64" hidden></span> | [***veronica***](apps/veronica.md) | *Native Ubuntu control center for agent usage, system utilities, media, clipboard, emoji and GNOME integration.*..[ *read more* ](apps/veronica.md)*!* | [*blob*](https://github.com/ivan-hc/AM/blob/main/programs/x86_64/veronica) **/** [*raw*](https://raw.githubusercontent.com/ivan-hc/AM/main/programs/x86_64/veronica) |
 | <img loading="lazy" src="icons/vutronmusic.png" width="48" height="48"><span class="arch-data" data-arch="x86_64 aarch64" hidden></span> | [***vutronmusic***](apps/vutronmusic.md) | *A good-looking third-party NetEase cloud player; it can support other online music services through self-written plug-ins; it supports streaming music, such as navidrome, jellyfin, and emby; it supports local music playback, offline playlists, word-for-word lyrics, desktop lyrics, Touch Bar lyrics, Mac status bar lyrics display, Linux-gnome and Linux-kde desktop status bar lyrics display; it supports downshifting, custom themes, etc. Supports Windows, macOS, Linux :electron:..*..[ *read more* ](apps/vutronmusic.md)*!* | [*blob*](https://github.com/ivan-hc/AM/blob/main/programs/x86_64/vutronmusic) **/** [*raw*](https://raw.githubusercontent.com/ivan-hc/AM/main/programs/x86_64/vutronmusic) |
 | <img loading="lazy" src="icons/wayswitch.png" width="48" height="48"><span class="arch-data" data-arch="x86_64" hidden></span> | [***wayswitch***](apps/wayswitch.md) | *Автоисправление раскладки ru/en для Linux на Wayland. Keyboard layout auto-corrector for GNOME, KDE Plasma, Sway and Hyprland.*..[ *read more* ](apps/wayswitch.md)*!* | [*blob*](https://github.com/ivan-hc/AM/blob/main/programs/x86_64/wayswitch) **/** [*raw*](https://raw.githubusercontent.com/ivan-hc/AM/main/programs/x86_64/wayswitch) |
+| <img loading="lazy" src="icons/we-layerd.png" width="48" height="48"><span class="arch-data" data-arch="x86_64" hidden></span> | [***we-layerd***](apps/we-layerd.md) | *A native Wallpaper Engine runtime for Linux Wayland, powered by a Rust daemon and supporting GNOME plus layer-shell compositors like niri, Hyprland, and KDE Plasma..*..[ *read more* ](apps/we-layerd.md)*!* | [*blob*](https://github.com/ivan-hc/AM/blob/main/programs/x86_64/we-layerd) **/** [*raw*](https://raw.githubusercontent.com/ivan-hc/AM/main/programs/x86_64/we-layerd) |
 
 
 ---

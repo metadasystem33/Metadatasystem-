@@ -3,7 +3,7 @@
 | [Back to Home](index.md) | [Back to Applications](apps.md)
 | --- | --- |
 
-#### Here are listed **83** programs for this category.
+#### Here are listed **84** programs for this category.
 
 
 <div id="app-search-box" style="margin: 1em 0;">
@@ -156,6 +156,7 @@
 | <img loading="lazy" src="icons/ngxsmk-wallet.png" width="48" height="48"><span class="arch-data" data-arch="x86_64" hidden></span> | [***ngxsmk-wallet***](apps/ngxsmk-wallet.md) | *Privacy-first, zero-knowledge, fully local Digital Identity, Secrets, Passkey, Password & Secure Document Manager built with Tauri, Rust, and React.*..[ *read more* ](apps/ngxsmk-wallet.md)*!* | [*blob*](https://github.com/ivan-hc/AM/blob/main/programs/x86_64/ngxsmk-wallet) **/** [*raw*](https://raw.githubusercontent.com/ivan-hc/AM/main/programs/x86_64/ngxsmk-wallet) |
 | <img loading="lazy" src="icons/niffler.png" width="48" height="48"><span class="arch-data" data-arch="x86_64" hidden></span> | [***niffler***](apps/niffler.md) | *A grin gui wallet.*..[ *read more* ](apps/niffler.md)*!* | [*blob*](https://github.com/ivan-hc/AM/blob/main/programs/x86_64/niffler) **/** [*raw*](https://raw.githubusercontent.com/ivan-hc/AM/main/programs/x86_64/niffler) |
 | <img loading="lazy" src="icons/nunchuk.png" width="48" height="48"><span class="arch-data" data-arch="x86_64" hidden></span> | [***nunchuk***](apps/nunchuk.md) | *Desktop bitcoin wallet with multisig, hardware, nfc and air-gapped key support.*..[ *read more* ](apps/nunchuk.md)*!* | [*blob*](https://github.com/ivan-hc/AM/blob/main/programs/x86_64/nunchuk) **/** [*raw*](https://raw.githubusercontent.com/ivan-hc/AM/main/programs/x86_64/nunchuk) |
+| <img loading="lazy" src="icons/nwc-lab.png" width="48" height="48"><span class="arch-data" data-arch="x86_64" hidden></span> | [***nwc-lab***](apps/nwc-lab.md) | *spec checks, safety tests and load tests..*..[ *read more* ](apps/nwc-lab.md)*!* | [*blob*](https://github.com/ivan-hc/AM/blob/main/programs/x86_64/nwc-lab) **/** [*raw*](https://raw.githubusercontent.com/ivan-hc/AM/main/programs/x86_64/nwc-lab) |
 | <img loading="lazy" src="icons/nym-wallet.png" width="48" height="48"><span class="arch-data" data-arch="x86_64" hidden></span> | [***nym-wallet***](apps/nym-wallet.md) | *Use the Nym network and take advantage of it.*..[ *read more* ](apps/nym-wallet.md)*!* | [*blob*](https://github.com/ivan-hc/AM/blob/main/programs/x86_64/nym-wallet) **/** [*raw*](https://raw.githubusercontent.com/ivan-hc/AM/main/programs/x86_64/nym-wallet) |
 | <img loading="lazy" src="icons/onekey-wallet.png" width="48" height="48"><span class="arch-data" data-arch="x86_64" hidden></span> | [***onekey-wallet***](apps/onekey-wallet.md) | *Open source crypto wallet.*..[ *read more* ](apps/onekey-wallet.md)*!* | [*blob*](https://github.com/ivan-hc/AM/blob/main/programs/x86_64/onekey-wallet) **/** [*raw*](https://raw.githubusercontent.com/ivan-hc/AM/main/programs/x86_64/onekey-wallet) |
 | <img loading="lazy" src="icons/owallet.png" width="48" height="48"><span class="arch-data" data-arch="x86_64" hidden></span> | [***owallet***](apps/owallet.md) | *A comprehensive Ontology desktop wallet.*..[ *read more* ](apps/owallet.md)*!* | [*blob*](https://github.com/ivan-hc/AM/blob/main/programs/x86_64/owallet) **/** [*raw*](https://raw.githubusercontent.com/ivan-hc/AM/main/programs/x86_64/owallet) |
