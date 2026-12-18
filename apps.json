@@ -29863,9 +29863,9 @@
   },
   {
     "packageName": "libreremoteplay",
-    "description": "✨ Free and OpenSource Steam Remote Play 🎮 Alternative powered by WebRTC 🌐and Web APIs...",
+    "description": "✨ Free and OpenSource Steam Remote Play 🎮 Alternative powered by WebRTC 🌐 and Web APIs...",
     "icon": "https://raw.githubusercontent.com/Portable-Linux-Apps/Portable-Linux-Apps.github.io/main/icons/libreremoteplay.png",
-    "arch": ["x86_64"]
+    "arch": ["x86_64","aarch64"]
   },
   {
     "packageName": "librescore",
