@@ -2934,6 +2934,12 @@
     "arch": ["x86_64"]
   },
   {
+    "packageName": "appimage-vault",
+    "description": "Find, install and update Linux AppImages from GitHub...",
+    "icon": "https://raw.githubusercontent.com/Portable-Linux-Apps/Portable-Linux-Apps.github.io/main/icons/appimage-vault.png",
+    "arch": ["x86_64"]
+  },
+  {
     "packageName": "appimagecraft",
     "description": "Powerful build script generator with a focus on AppImages...",
     "icon": "https://raw.githubusercontent.com/Portable-Linux-Apps/Portable-Linux-Apps.github.io/main/icons/appimagecraft.png",
