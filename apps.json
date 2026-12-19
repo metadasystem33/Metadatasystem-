@@ -43596,6 +43596,12 @@
     "arch": ["x86_64"]
   },
   {
+    "packageName": "pg-ai-status",
+    "description": "pg.ai gateway status viewer...",
+    "icon": "https://raw.githubusercontent.com/Portable-Linux-Apps/Portable-Linux-Apps.github.io/main/icons/pg-ai-status.png",
+    "arch": ["x86_64"]
+  },
+  {
     "packageName": "pg-tracker",
     "description": "A desktop software for school information tracking and decision-making assistance specially developed for medical research. ....",
     "icon": "https://raw.githubusercontent.com/Portable-Linux-Apps/Portable-Linux-Apps.github.io/main/icons/pg-tracker.png",
