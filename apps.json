@@ -9132,12 +9132,6 @@
     "arch": ["x86_64"]
   },
   {
-    "packageName": "cinekive",
-    "description": "Local-first cinematic still archive for filmmakers. Search your frames by look, mood, technique or director with SigLIP semantic search; ingest video and URLs; build moodboards. Free desktop app for Win/Mac/Linux, Pro unlocks studio tools. Your library stays on your disk...",
-    "icon": "https://raw.githubusercontent.com/Portable-Linux-Apps/Portable-Linux-Apps.github.io/main/icons/cinekive.png",
-    "arch": ["x86_64"]
-  },
-  {
     "packageName": "cinelerra",
     "description": "CINELERRA-GG is a software program NLE, Non-Linear Editor, that provides a way to edit, record, and play audio or video media. It can also be used to transcode media from one format to another or to correct and retouch photos...",
     "icon": "https://raw.githubusercontent.com/Portable-Linux-Apps/Portable-Linux-Apps.github.io/main/icons/cinelerra.png",
@@ -10059,12 +10053,6 @@
     "packageName": "cloudgaze",
     "description": "Local, open-source AWS resource & live-metrics dashboard — read-only Electron app driven by your own AWS credentials...",
     "icon": "https://raw.githubusercontent.com/Portable-Linux-Apps/Portable-Linux-Apps.github.io/main/icons/cloudgaze.png",
-    "arch": ["x86_64"]
-  },
-  {
-    "packageName": "cloudhub-tools",
-    "description": "A local-first, multi-cloud resource management desktop application. CloudHub Tools consolidates accounts, servers, domains, databases, and storage resources from various cloud providers into a single native client for centralized management. It offers features such as domain resolution, object storage browsing, server connectivity, dashboard views, and operation auditing...",
-    "icon": "https://raw.githubusercontent.com/Portable-Linux-Apps/Portable-Linux-Apps.github.io/main/icons/cloudhub-tools.png",
     "arch": ["x86_64"]
   },
   {
@@ -12724,6 +12712,12 @@
     "description": "A drawn-sound instrument after Daphne Oram's Oramics machine, with printable sheets for workshops....",
     "icon": "https://raw.githubusercontent.com/Portable-Linux-Apps/Portable-Linux-Apps.github.io/main/icons/daphne.png",
     "arch": ["x86_64"]
+  },
+  {
+    "packageName": "darkline",
+    "description": "a free, native PDF reader and editor...",
+    "icon": "https://raw.githubusercontent.com/Portable-Linux-Apps/Portable-Linux-Apps.github.io/main/icons/darkline.png",
+    "arch": ["x86_64","aarch64"]
   },
   {
     "packageName": "darkplaces",
@@ -16446,12 +16440,6 @@
     "arch": ["x86_64"]
   },
   {
-    "packageName": "elephicon",
-    "description": "App icon generator....",
-    "icon": "https://raw.githubusercontent.com/Portable-Linux-Apps/Portable-Linux-Apps.github.io/main/icons/elephicon.png",
-    "arch": ["x86_64"]
-  },
-  {
     "packageName": "eleven",
     "description": "any ACP agent reads, renames and patches binaries, Android apps and GPU kernels next to you...",
     "icon": "https://raw.githubusercontent.com/Portable-Linux-Apps/Portable-Linux-Apps.github.io/main/icons/eleven.png",
@@ -17611,7 +17599,7 @@
   },
   {
     "packageName": "eyecansee",
-    "description": "Flatpak, Fedora COPR and AppImage....",
+    "description": "Flatpak, Fedora COPR and AppImage...",
     "icon": "https://raw.githubusercontent.com/Portable-Linux-Apps/Portable-Linux-Apps.github.io/main/icons/eyecansee.png",
     "arch": ["x86_64"]
   },
@@ -49564,6 +49552,12 @@
     "description": "Vendor-neutral orchestrator that rotates a coding task across multiple AI coding agents...",
     "icon": "https://raw.githubusercontent.com/Portable-Linux-Apps/Portable-Linux-Apps.github.io/main/icons/relay.png",
     "arch": ["x86_64"]
+  },
+  {
+    "packageName": "reliabilitty",
+    "description": "A small, very fast, reliable X11 terminal emulator...",
+    "icon": "https://raw.githubusercontent.com/Portable-Linux-Apps/Portable-Linux-Apps.github.io/main/icons/reliabilitty.png",
+    "arch": ["x86_64","aarch64"]
   },
   {
     "packageName": "reliberty",
