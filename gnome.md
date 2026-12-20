@@ -3,7 +3,7 @@
 | [Back to Home](index.md) | [Back to Applications](apps.md)
 | --- | --- |
 
-#### Here are listed **45** programs for this category.
+#### Here are listed **46** programs for this category.
 
 
 <div id="app-search-box" style="margin: 1em 0;">
@@ -129,6 +129,7 @@
 | <img loading="lazy" src="icons/maud.png" width="48" height="48"><span class="arch-data" data-arch="x86_64" hidden></span> | [***maud***](apps/maud.md) | *A minimalist native Markdown reader for Linux (GNOME, Wayland); not an editor.*..[ *read more* ](apps/maud.md)*!* | [*blob*](https://github.com/ivan-hc/AM/blob/main/programs/x86_64/maud) **/** [*raw*](https://raw.githubusercontent.com/ivan-hc/AM/main/programs/x86_64/maud) |
 | <img loading="lazy" src="icons/mtsync.png" width="48" height="48"><span class="arch-data" data-arch="x86_64" hidden></span> | [***mtsync***](apps/mtsync.md) | *A Gnome frontend to rclone to (auto)mount and sync your data.*..[ *read more* ](apps/mtsync.md)*!* | [*blob*](https://github.com/ivan-hc/AM/blob/main/programs/x86_64/mtsync) **/** [*raw*](https://raw.githubusercontent.com/ivan-hc/AM/main/programs/x86_64/mtsync) |
 | <img loading="lazy" src="icons/parla.png" width="48" height="48"><span class="arch-data" data-arch="x86_64 aarch64" hidden></span> | [***parla***](apps/parla.md) | *Native Gnome DeltaChat client.*..[ *read more* ](apps/parla.md)*!* | [*blob*](https://github.com/ivan-hc/AM/blob/main/programs/x86_64/parla) **/** [*raw*](https://raw.githubusercontent.com/ivan-hc/AM/main/programs/x86_64/parla) |
+| <img loading="lazy" src="icons/pigoune.png" width="48" height="48"><span class="arch-data" data-arch="x86_64" hidden></span> | [***pigoune***](apps/pigoune.md) | *All your graphic assets, organized and within reach. A native, local and free GNOME app..*..[ *read more* ](apps/pigoune.md)*!* | [*blob*](https://github.com/ivan-hc/AM/blob/main/programs/x86_64/pigoune) **/** [*raw*](https://raw.githubusercontent.com/ivan-hc/AM/main/programs/x86_64/pigoune) |
 | <img loading="lazy" src="icons/planify.png" width="48" height="48"><span class="arch-data" data-arch="x86_64" hidden></span> | [***planify***](apps/planify.md) | *Unofficial. Task manager and todo list application designed for GNOME.*..[ *read more* ](apps/planify.md)*!* | [*blob*](https://github.com/ivan-hc/AM/blob/main/programs/x86_64/planify) **/** [*raw*](https://raw.githubusercontent.com/ivan-hc/AM/main/programs/x86_64/planify) |
 | <img loading="lazy" src="icons/ptyxis.png" width="48" height="48"><span class="arch-data" data-arch="x86_64" hidden></span> | [***ptyxis***](apps/ptyxis.md) | *Unofficial. Container-oriented terminal emulator for GNOME.*..[ *read more* ](apps/ptyxis.md)*!* | [*blob*](https://github.com/ivan-hc/AM/blob/main/programs/x86_64/ptyxis) **/** [*raw*](https://raw.githubusercontent.com/ivan-hc/AM/main/programs/x86_64/ptyxis) |
 | <img loading="lazy" src="icons/receiver.png" width="48" height="48"><span class="arch-data" data-arch="x86_64" hidden></span> | [***receiver***](apps/receiver.md) | *Receiver is a modern internet radio player for GNOME, featuring a curated collection of over 30,000 stations from around the world.*..[ *read more* ](apps/receiver.md)*!* | [*blob*](https://github.com/ivan-hc/AM/blob/main/programs/x86_64/receiver) **/** [*raw*](https://raw.githubusercontent.com/ivan-hc/AM/main/programs/x86_64/receiver) |
