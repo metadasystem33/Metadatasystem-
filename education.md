@@ -3,7 +3,7 @@
 | [Back to Home](index.md) | [Back to Applications](apps.md)
 | --- | --- |
 
-#### Here are listed **244** programs for this category.
+#### Here are listed **243** programs for this category.
 
 
 <div id="app-search-box" style="margin: 1em 0;">
@@ -343,7 +343,6 @@
 | <img loading="lazy" src="icons/yt-forge.png" width="48" height="48"><span class="arch-data" data-arch="x86_64 aarch64" hidden></span> | [***yt-forge***](apps/yt-forge.md) | *A free, universal video downloader and yt-dlp GUI for macOS, Windows, and Linux. Download from YouTube, Instagram, TikTok, Facebook, and 1000+ other sites.*..[ *read more* ](apps/yt-forge.md)*!* | [*blob*](https://github.com/ivan-hc/AM/blob/main/programs/x86_64/yt-forge) **/** [*raw*](https://raw.githubusercontent.com/ivan-hc/AM/main/programs/x86_64/yt-forge) |
 | <img loading="lazy" src="icons/zegrapher.png" width="48" height="48"><span class="arch-data" data-arch="x86_64" hidden></span> | [***zegrapher***](apps/zegrapher.md) | *Math graphing software.*..[ *read more* ](apps/zegrapher.md)*!* | [*blob*](https://github.com/ivan-hc/AM/blob/main/programs/x86_64/zegrapher) **/** [*raw*](https://raw.githubusercontent.com/ivan-hc/AM/main/programs/x86_64/zegrapher) |
 | <img loading="lazy" src="icons/zhijiao-reader.png" width="48" height="48"><span class="arch-data" data-arch="x86_64 aarch64" hidden></span> | [***zhijiao-reader***](apps/zhijiao-reader.md) | *AI document reading tool supports PDF translation, terminology explanation, and questioning, and has been adapted to Jiaotong University API..*..[ *read more* ](apps/zhijiao-reader.md)*!* | [*blob*](https://github.com/ivan-hc/AM/blob/main/programs/x86_64/zhijiao-reader) **/** [*raw*](https://raw.githubusercontent.com/ivan-hc/AM/main/programs/x86_64/zhijiao-reader) |
-| <img loading="lazy" src="icons/zoveli-ai.png" width="48" height="48"><span class="arch-data" data-arch="x86_64" hidden></span> | [***zoveli-ai***](apps/zoveli-ai.md) | *Zoveli AI — local-first personal assistant with verified mathematics, capability awareness, and 57 plugins..*..[ *read more* ](apps/zoveli-ai.md)*!* | [*blob*](https://github.com/ivan-hc/AM/blob/main/programs/x86_64/zoveli-ai) **/** [*raw*](https://raw.githubusercontent.com/ivan-hc/AM/main/programs/x86_64/zoveli-ai) |
 
 
 ---

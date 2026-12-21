@@ -50952,12 +50952,6 @@
     "arch": ["x86_64"]
   },
   {
-    "packageName": "root",
-    "description": "Voice, video, and chat plus powerful apps that help your community organize, grow, and thrive. An alternative to Discord...",
-    "icon": "https://raw.githubusercontent.com/Portable-Linux-Apps/Portable-Linux-Apps.github.io/main/icons/root.png",
-    "arch": ["x86_64"]
-  },
-  {
     "packageName": "ropcode",
     "description": "A powerful GUI app for running AI coding agents in parallel - built with Electron and Go...",
     "icon": "https://raw.githubusercontent.com/Portable-Linux-Apps/Portable-Linux-Apps.github.io/main/icons/ropcode.png",
@@ -57960,6 +57954,12 @@
     "arch": ["x86_64"]
   },
   {
+    "packageName": "table-habit",
+    "description": "Open-source Flutter habit tracker with smart scoring, WebDAV sync, local-first storage, privacy-focused design, and cross-platform support...",
+    "icon": "https://raw.githubusercontent.com/Portable-Linux-Apps/Portable-Linux-Apps.github.io/main/icons/table-habit.png",
+    "arch": ["x86_64","aarch64"]
+  },
+  {
     "packageName": "table-x",
     "description": "Table X - A cross-platform SQL Client...",
     "icon": "https://raw.githubusercontent.com/Portable-Linux-Apps/Portable-Linux-Apps.github.io/main/icons/table-x.png",
@@ -58377,12 +58377,6 @@
     "packageName": "tauthy",
     "description": "A private desktop authenticator that keeps your codes within reach...",
     "icon": "https://raw.githubusercontent.com/Portable-Linux-Apps/Portable-Linux-Apps.github.io/main/icons/tauthy.png",
-    "arch": ["x86_64"]
-  },
-  {
-    "packageName": "tauview",
-    "description": "Minimalist image viewer based on Leaflet.js and Tauri....",
-    "icon": "https://raw.githubusercontent.com/Portable-Linux-Apps/Portable-Linux-Apps.github.io/main/icons/tauview.png",
     "arch": ["x86_64"]
   },
   {
@@ -59584,12 +59578,6 @@
     "description": "Open-source LAN scanner and manager for Windows, Linux and macOS. Auto-discovery and cross-vendor device classification, a physical topology map showing which switch port each device is on, backups, firmware updates, an SSH terminal, VNC and a built-in web server. Deep MikroTik/RouterOS support and advanced support for other vendors, too...",
     "icon": "https://raw.githubusercontent.com/Portable-Linux-Apps/Portable-Linux-Apps.github.io/main/icons/tikman.png",
     "arch": ["x86_64","aarch64"]
-  },
-  {
-    "packageName": "tiktok-lyte",
-    "description": "live web runtime, real tabs, mini player, auto-update and page cleanup. Not affiliated with TikTok Ltd....",
-    "icon": "https://raw.githubusercontent.com/Portable-Linux-Apps/Portable-Linux-Apps.github.io/main/icons/tiktok-lyte.png",
-    "arch": ["x86_64"]
   },
   {
     "packageName": "tiktok-octo",
@@ -68110,12 +68098,6 @@
     "description": "An open‑source desktop RAG application that enables semantic search across your Zotero library. Easily discover conceptually related papers and ideas within your PDF collection using local or cloud‑based LLMs. The app provides source attribution, metadata filtering, and seamless integration with Zotero. macOS, Linux, Windows...",
     "icon": "https://raw.githubusercontent.com/Portable-Linux-Apps/Portable-Linux-Apps.github.io/main/icons/zoterorag.png",
     "arch": ["x86_64","aarch64"]
-  },
-  {
-    "packageName": "zoveli-ai",
-    "description": "Zoveli AI — local-first personal assistant with verified mathematics, capability awareness, and 57 plugins....",
-    "icon": "https://raw.githubusercontent.com/Portable-Linux-Apps/Portable-Linux-Apps.github.io/main/icons/zoveli-ai.png",
-    "arch": ["x86_64"]
   },
   {
     "packageName": "zoxide",
