@@ -28086,12 +28086,6 @@
     "arch": ["x86_64"]
   },
   {
-    "packageName": "khaoyu-note",
-    "description": "Milanote alternatives, moodboard note taking with Rust local-first (out of token right now, no update)....",
-    "icon": "https://raw.githubusercontent.com/Portable-Linux-Apps/Portable-Linux-Apps.github.io/main/icons/khaoyu-note.png",
-    "arch": ["x86_64"]
-  },
-  {
     "packageName": "khayt",
     "description": "3D printing production management — invoicing, queue, analytics...",
     "icon": "https://raw.githubusercontent.com/Portable-Linux-Apps/Portable-Linux-Apps.github.io/main/icons/khayt.png",
@@ -28593,12 +28587,6 @@
     "packageName": "klaudio-panels",
     "description": "Klaudio Panels — Tauri v2 + SolidJS desktop that embeds the Claude Code CLI in a PTY, with panels for the terminal, shell dock, git changes and a file tree...",
     "icon": "https://raw.githubusercontent.com/Portable-Linux-Apps/Portable-Linux-Apps.github.io/main/icons/klaudio-panels.png",
-    "arch": ["x86_64"]
-  },
-  {
-    "packageName": "klaussy-desktop",
-    "description": "run a fleet of coding agents (Claude Code, Codex, Gemini, Copilot, Antigravity) across isolated git worktrees, with a commit-time review gate. macOS · Windows · Linux....",
-    "icon": "https://raw.githubusercontent.com/Portable-Linux-Apps/Portable-Linux-Apps.github.io/main/icons/klaussy-desktop.png",
     "arch": ["x86_64"]
   },
   {
@@ -29193,12 +29181,6 @@
     "packageName": "krunker-civilian-client",
     "description": "High performance Krunker client running on a patched electron build...",
     "icon": "https://raw.githubusercontent.com/Portable-Linux-Apps/Portable-Linux-Apps.github.io/main/icons/krunker-civilian-client.png",
-    "arch": ["x86_64"]
-  },
-  {
-    "packageName": "kruthi",
-    "description": "An EPUB reader with a quote-first AI reading companion...",
-    "icon": "https://raw.githubusercontent.com/Portable-Linux-Apps/Portable-Linux-Apps.github.io/main/icons/kruthi.png",
     "arch": ["x86_64"]
   },
   {
@@ -50254,6 +50236,12 @@
     "description": "A lightweight executable that schedules and triggers custom, recurring reminders via pop‑up notifications...",
     "icon": "https://raw.githubusercontent.com/Portable-Linux-Apps/Portable-Linux-Apps.github.io/main/icons/remindme.png",
     "arch": ["x86_64"]
+  },
+  {
+    "packageName": "remio-host",
+    "description": "Remio (Remio Remote Desktop, remio.net) is a free remote desktop app that lets you control your Mac, Windows PC or Linux computer from an iPhone, iPad, Android phone or tablet, Mac, Windows PC, Apple TV or Apple Vision Pro - at home or over the internet...",
+    "icon": "https://raw.githubusercontent.com/Portable-Linux-Apps/Portable-Linux-Apps.github.io/main/icons/remio-host.png",
+    "arch": ["x86_64","aarch64"]
   },
   {
     "packageName": "remix-desktop",
