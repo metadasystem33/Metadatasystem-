@@ -32730,12 +32730,6 @@
     "arch": ["x86_64"]
   },
   {
-    "packageName": "magictoys",
-    "description": "MagicToys – Windows 11 PowerToys for Linux...",
-    "icon": "https://raw.githubusercontent.com/Portable-Linux-Apps/Portable-Linux-Apps.github.io/main/icons/magictoys.png",
-    "arch": ["x86_64"]
-  },
-  {
     "packageName": "magiespdf",
     "description": "Local-first desktop workspace for Word, Excel, PowerPoint and PDF. Merge, convert, protect, edit and automate — everything runs on your machine...",
     "icon": "https://raw.githubusercontent.com/Portable-Linux-Apps/Portable-Linux-Apps.github.io/main/icons/magiespdf.png",
@@ -34077,12 +34071,6 @@
     "packageName": "mellowplayer",
     "description": "Cloud music integration for your desktop...",
     "icon": "https://raw.githubusercontent.com/Portable-Linux-Apps/Portable-Linux-Apps.github.io/main/icons/mellowplayer.png",
-    "arch": ["x86_64"]
-  },
-  {
-    "packageName": "melo",
-    "description": "A YouTube integrated native desktop music player...",
-    "icon": "https://raw.githubusercontent.com/Portable-Linux-Apps/Portable-Linux-Apps.github.io/main/icons/melo.png",
     "arch": ["x86_64"]
   },
   {
@@ -38182,12 +38170,6 @@
     "description": "Nida is a prayer-time app for Windows and Linux that pauses all media while the adhan plays...",
     "icon": "https://raw.githubusercontent.com/Portable-Linux-Apps/Portable-Linux-Apps.github.io/main/icons/nida-adhan-app.png",
     "arch": ["x86_64"]
-  },
-  {
-    "packageName": "nidooffice",
-    "description": "Local-first AI office suite for Word (DOCX), Excel (XLSX), PowerPoint (PPTX), PDF, Markdown, and HTML...",
-    "icon": "https://raw.githubusercontent.com/Portable-Linux-Apps/Portable-Linux-Apps.github.io/main/icons/nidooffice.png",
-    "arch": ["x86_64","aarch64"]
   },
   {
     "packageName": "nidoran",
@@ -42333,12 +42315,6 @@
     "packageName": "optimum",
     "description": "High-performance client fork. Compile-time patches, no Harmony. Same gameplay, faster frames...",
     "icon": "https://raw.githubusercontent.com/Portable-Linux-Apps/Portable-Linux-Apps.github.io/main/icons/optimum.png",
-    "arch": ["x86_64"]
-  },
-  {
-    "packageName": "optix",
-    "description": "Optix is a Windows gaming-performance and system-recovery utility. It fixes the Windows defaults that slow games down, cleans up what's safe to remove, helps you measure the difference — and lets you undo any of it...",
-    "icon": "https://raw.githubusercontent.com/Portable-Linux-Apps/Portable-Linux-Apps.github.io/main/icons/optix.png",
     "arch": ["x86_64"]
   },
   {
@@ -53748,12 +53724,6 @@
     "arch": ["x86_64"]
   },
   {
-    "packageName": "sheet",
-    "description": "A local-first desktop app for UI design, with an infinite canvas, interactive prototypes, and live agent editing over MCP....",
-    "icon": "https://raw.githubusercontent.com/Portable-Linux-Apps/Portable-Linux-Apps.github.io/main/icons/sheet.png",
-    "arch": ["x86_64"]
-  },
-  {
     "packageName": "sheetbro",
     "description": "Sheetbro - spreadsheet alternative...",
     "icon": "https://raw.githubusercontent.com/Portable-Linux-Apps/Portable-Linux-Apps.github.io/main/icons/sheetbro.png",
@@ -59706,12 +59676,6 @@
     "arch": ["x86_64"]
   },
   {
-    "packageName": "test-drive-6-here-in-my-recomp",
-    "description": "an unofficial native Linux and Windows version of Test Drive 6 (1999), recompiled from your own CD. Widescreen, any resolution, controllers with rumble. Windows not yet tested on a real PC....",
-    "icon": "https://raw.githubusercontent.com/Portable-Linux-Apps/Portable-Linux-Apps.github.io/main/icons/test-drive-6-here-in-my-recomp.png",
-    "arch": ["x86_64"]
-  },
-  {
     "packageName": "testaccino",
     "description": "Testaccino is a modern cross-platform QA test automation desktop IDE powered by Playwright and Electron. Visually record web interactions, run real-time Exploratory Testing, build reusable & data-driven test suites, test REST/GraphQL APIs with variable chaining, and export executive reports (.xlsx, .html, .pdf, BDD Gherkin, Playwright .spec.ts, and CI/CD pipelines)....",
     "icon": "https://raw.githubusercontent.com/Portable-Linux-Apps/Portable-Linux-Apps.github.io/main/icons/testaccino.png",
@@ -61197,12 +61161,6 @@
     "packageName": "transcriptionsuite",
     "description": "A fully local and private Speech-To-Text app, offering multiple model backends, diarization & calendar mode - Available for Windows, macOS & Linux...",
     "icon": "https://raw.githubusercontent.com/Portable-Linux-Apps/Portable-Linux-Apps.github.io/main/icons/transcriptionsuite.png",
-    "arch": ["x86_64"]
-  },
-  {
-    "packageName": "transcritorio",
-    "description": "Local desktop app for automatic transcription of interviews in Brazilian Portuguese...",
-    "icon": "https://raw.githubusercontent.com/Portable-Linux-Apps/Portable-Linux-Apps.github.io/main/icons/transcritorio.png",
     "arch": ["x86_64"]
   },
   {
@@ -65088,12 +65046,6 @@
     "arch": ["x86_64"]
   },
   {
-    "packageName": "wanderdial",
-    "description": "World Voices · WanderDial — Turn the knob and roam the world. Turn the dial. Wander the world. Free internet radio, listen to over 55,000 stations around the world, no registration required. Free internet radio for Android, Windows, Chrome and Edge with 55,000+ stations worldwide....",
-    "icon": "https://raw.githubusercontent.com/Portable-Linux-Apps/Portable-Linux-Apps.github.io/main/icons/wanderdial.png",
-    "arch": ["x86_64"]
-  },
-  {
     "packageName": "wanlaicode",
     "description": "Built on OpenCode, Codex-style interaction, desktop and CLI for macOS, Windows and Linux...",
     "icon": "https://raw.githubusercontent.com/Portable-Linux-Apps/Portable-Linux-Apps.github.io/main/icons/wanlaicode.png",
@@ -65134,12 +65086,6 @@
     "description": "Unofficial. Fast and secure file transfer through internet or local network exchanging a word-based code...",
     "icon": "https://raw.githubusercontent.com/Portable-Linux-Apps/Portable-Linux-Apps.github.io/main/icons/warp.png",
     "arch": ["x86_64","aarch64"]
-  },
-  {
-    "packageName": "warp-terminal",
-    "description": "Terminal reimagined with AI and collaborative tools...",
-    "icon": "https://raw.githubusercontent.com/Portable-Linux-Apps/Portable-Linux-Apps.github.io/main/icons/warp-terminal.png",
-    "arch": ["x86_64"]
   },
   {
     "packageName": "warp-translation",
