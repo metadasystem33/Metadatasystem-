@@ -47538,6 +47538,12 @@
     "arch": ["x86_64"]
   },
   {
+    "packageName": "proxy-workbench",
+    "description": "it finds servers and proxies by itself, checks them and connects through one that works...",
+    "icon": "https://raw.githubusercontent.com/Portable-Linux-Apps/Portable-Linux-Apps.github.io/main/icons/proxy-workbench.png",
+    "arch": ["x86_64","aarch64"]
+  },
+  {
     "packageName": "proxya-anty",
     "description": "Free Antidetect browser with 168 coherent fingerprints, automation SDKs, MCP and Docker...",
     "icon": "https://raw.githubusercontent.com/Portable-Linux-Apps/Portable-Linux-Apps.github.io/main/icons/proxya-anty.png",
@@ -60981,6 +60987,12 @@
     "packageName": "torosu",
     "description": "Download beatmap sets from a list of links straight into your Songs folder, skipping the ones you already have....",
     "icon": "https://raw.githubusercontent.com/Portable-Linux-Apps/Portable-Linux-Apps.github.io/main/icons/torosu.png",
+    "arch": ["x86_64"]
+  },
+  {
+    "packageName": "torrent-player",
+    "description": "Stream and download torrents. Watch while it downloads. No tracking...",
+    "icon": "https://raw.githubusercontent.com/Portable-Linux-Apps/Portable-Linux-Apps.github.io/main/icons/torrent-player.png",
     "arch": ["x86_64"]
   },
   {
