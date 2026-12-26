@@ -6444,6 +6444,12 @@
     "arch": ["x86_64"]
   },
   {
+    "packageName": "bluenostr",
+    "description": "A nostr client...",
+    "icon": "https://raw.githubusercontent.com/Portable-Linux-Apps/Portable-Linux-Apps.github.io/main/icons/bluenostr.png",
+    "arch": ["x86_64"]
+  },
+  {
     "packageName": "blueprint",
     "description": "agent handoffs and codebase quality reports, on your machine...",
     "icon": "https://raw.githubusercontent.com/Portable-Linux-Apps/Portable-Linux-Apps.github.io/main/icons/blueprint.png",
@@ -29038,6 +29044,12 @@
     "description": "A document viewer for E Ink devices. Supported fileformats include EPUB, PDF, DjVu, XPS, CBT, CBZ, FB2, PDB, TXT, HTML, RTF, CHM, DOC, MOBI and ZIP files. It’s available for Kindle, Kobo, PocketBook, Android and desktop Linux. Nightly build...",
     "icon": "https://raw.githubusercontent.com/Portable-Linux-Apps/Portable-Linux-Apps.github.io/main/icons/koreader-nightly.png",
     "arch": ["x86_64","aarch64"]
+  },
+  {
+    "packageName": "kos-emojis",
+    "description": "A simple x11 emoji picker...",
+    "icon": "https://raw.githubusercontent.com/Portable-Linux-Apps/Portable-Linux-Apps.github.io/main/icons/kos-emojis.png",
+    "arch": ["x86_64"]
   },
   {
     "packageName": "kosmos",
