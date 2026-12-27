@@ -12894,6 +12894,12 @@
     "arch": ["x86_64"]
   },
   {
+    "packageName": "dart-sass",
+    "description": "Dart Sass, the official implementation of Sass (the world's most mature stylesheet language)...",
+    "icon": "https://raw.githubusercontent.com/Portable-Linux-Apps/Portable-Linux-Apps.github.io/main/icons/dart-sass.png",
+    "arch": ["x86_64","aarch64"]
+  },
+  {
     "packageName": "dartform",
     "description": "A modern, native desktop tool that transforms how you build Dart backends. Supporting Serverpod today, with more coming soon...",
     "icon": "https://raw.githubusercontent.com/Portable-Linux-Apps/Portable-Linux-Apps.github.io/main/icons/dartform.png",
@@ -26602,6 +26608,12 @@
     "description": "A native desktop and mobile music player for Jellyfin and Emby with spotify-like playlists, playback handoff between devices and other useful features...",
     "icon": "https://raw.githubusercontent.com/Portable-Linux-Apps/Portable-Linux-Apps.github.io/main/icons/jellyboxplayer.png",
     "arch": ["x86_64","aarch64"]
+  },
+  {
+    "packageName": "jellybridge",
+    "description": "Open source Jellyfin desktop client with an integrated mpv player. Licensed under GPL-3.0-or-later...",
+    "icon": "https://raw.githubusercontent.com/Portable-Linux-Apps/Portable-Linux-Apps.github.io/main/icons/jellybridge.png",
+    "arch": ["x86_64"]
   },
   {
     "packageName": "jellyfin",
@@ -52428,6 +52440,12 @@
     "arch": ["x86_64"]
   },
   {
+    "packageName": "sass-migrator",
+    "description": "Automatically migrates Sass code to the new module system and other breaking changes...",
+    "icon": "https://raw.githubusercontent.com/Portable-Linux-Apps/Portable-Linux-Apps.github.io/main/icons/sass-migrator.png",
+    "arch": ["x86_64","aarch64"]
+  },
+  {
     "packageName": "sat",
     "description": "Simple AppImage thumbnailer in POSIX shell..",
     "icon": "https://raw.githubusercontent.com/Portable-Linux-Apps/Portable-Linux-Apps.github.io/main/icons/sat.png",
@@ -65598,9 +65616,9 @@
     "arch": ["x86_64"]
   },
   {
-    "packageName": "wemeet",
+    "packageName": "wemeetapp",
     "description": "Unofficial. A cloud-based HD conferencing product leveraging Tencent's 20+ years of experience in audiovisual communications...",
-    "icon": "https://raw.githubusercontent.com/Portable-Linux-Apps/Portable-Linux-Apps.github.io/main/icons/wemeet.png",
+    "icon": "https://raw.githubusercontent.com/Portable-Linux-Apps/Portable-Linux-Apps.github.io/main/icons/wemeetapp.png",
     "arch": ["x86_64"]
   },
   {
