@@ -13800,6 +13800,12 @@
     "arch": ["x86_64","aarch64"]
   },
   {
+    "packageName": "deskport",
+    "description": "Low-latency open-source remote desktop host and viewer based on Moonlight and Sunshine with adaptive display scaling...",
+    "icon": "https://raw.githubusercontent.com/Portable-Linux-Apps/Portable-Linux-Apps.github.io/main/icons/deskport.png",
+    "arch": ["x86_64"]
+  },
+  {
     "packageName": "deskreen",
     "description": "Turns any device with a web browser into a secondary screen...",
     "icon": "https://raw.githubusercontent.com/Portable-Linux-Apps/Portable-Linux-Apps.github.io/main/icons/deskreen.png",
@@ -18711,6 +18717,12 @@
     "packageName": "filebrowser-quantum",
     "description": "Web File Browser...",
     "icon": "https://raw.githubusercontent.com/Portable-Linux-Apps/Portable-Linux-Apps.github.io/main/icons/filebrowser-quantum.png",
+    "arch": ["x86_64","aarch64"]
+  },
+  {
+    "packageName": "filecat",
+    "description": "A cross-platform file manager with multiple panels and tabs, deep file inspection, deleted-file recovery, and support for archives and remote servers...",
+    "icon": "https://raw.githubusercontent.com/Portable-Linux-Apps/Portable-Linux-Apps.github.io/main/icons/filecat.png",
     "arch": ["x86_64","aarch64"]
   },
   {
@@ -24645,6 +24657,12 @@
     "packageName": "horcom",
     "description": "Free, open source astrology program for Windows and Linux. Birth charts in seven house systems with topocentric parallax, transits, directions, solar and lunar returns, Munich rhythm theory. Robert Rettig's HORCOM (1989 to 2010), ported to C++20 and Qt 6....",
     "icon": "https://raw.githubusercontent.com/Portable-Linux-Apps/Portable-Linux-Apps.github.io/main/icons/horcom.png",
+    "arch": ["x86_64"]
+  },
+  {
+    "packageName": "horizon-launcher",
+    "description": "Install, prepare and play Horizon, a Rust implementation of Minecraft Java Edition...",
+    "icon": "https://raw.githubusercontent.com/Portable-Linux-Apps/Portable-Linux-Apps.github.io/main/icons/horizon-launcher.png",
     "arch": ["x86_64"]
   },
   {
