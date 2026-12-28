@@ -2310,6 +2310,12 @@
     "arch": ["x86_64","aarch64"]
   },
   {
+    "packageName": "anicraft-nightly",
+    "description": "An open-source 2D animation editor written from scratch in pure Rust (nightly)...",
+    "icon": "https://raw.githubusercontent.com/Portable-Linux-Apps/Portable-Linux-Apps.github.io/main/icons/anicraft-nightly.png",
+    "arch": ["x86_64","aarch64"]
+  },
+  {
     "packageName": "anigui-rust",
     "description": "Rust desktop client for Anitsu Cloud...",
     "icon": "https://raw.githubusercontent.com/Portable-Linux-Apps/Portable-Linux-Apps.github.io/main/icons/anigui-rust.png",
@@ -7482,6 +7488,12 @@
     "arch": ["x86_64"]
   },
   {
+    "packageName": "cadcraft-nightly",
+    "description": "Computer-aided design and drafting, an open-source CAD app written in pure Rust (nightly)...",
+    "icon": "https://raw.githubusercontent.com/Portable-Linux-Apps/Portable-Linux-Apps.github.io/main/icons/cadcraft-nightly.png",
+    "arch": ["x86_64"]
+  },
+  {
     "packageName": "cadence",
     "description": "synced lyrics, 3D holographic frames, album theming...",
     "icon": "https://raw.githubusercontent.com/Portable-Linux-Apps/Portable-Linux-Apps.github.io/main/icons/cadence.png",
@@ -11940,6 +11952,12 @@
     "arch": ["x86_64","aarch64"]
   },
   {
+    "packageName": "craft-anything-nightly",
+    "description": "understand how any software works, and craft your own (nightly)...",
+    "icon": "https://raw.githubusercontent.com/Portable-Linux-Apps/Portable-Linux-Apps.github.io/main/icons/craft-anything-nightly.png",
+    "arch": ["x86_64","aarch64"]
+  },
+  {
     "packageName": "craft-launcher",
     "description": "The Craft App Launcher...",
     "icon": "https://raw.githubusercontent.com/Portable-Linux-Apps/Portable-Linux-Apps.github.io/main/icons/craft-launcher.png",
@@ -13386,6 +13404,12 @@
     "arch": ["x86_64"]
   },
   {
+    "packageName": "deckcraft-nightly",
+    "description": "Presentations and slide shows, an open-source presentation app written in pure Rust (nightly)...",
+    "icon": "https://raw.githubusercontent.com/Portable-Linux-Apps/Portable-Linux-Apps.github.io/main/icons/deckcraft-nightly.png",
+    "arch": ["x86_64"]
+  },
+  {
     "packageName": "deckd",
     "description": "Context aware virtual controller for your desktop....",
     "icon": "https://raw.githubusercontent.com/Portable-Linux-Apps/Portable-Linux-Apps.github.io/main/icons/deckd.png",
@@ -13749,6 +13773,12 @@
     "packageName": "designcraft",
     "description": "Open-source page layout and publishing, rebuilt in pure Rust...",
     "icon": "https://raw.githubusercontent.com/Portable-Linux-Apps/Portable-Linux-Apps.github.io/main/icons/designcraft.png",
+    "arch": ["x86_64"]
+  },
+  {
+    "packageName": "designcraft-nightly",
+    "description": "Open-source page layout and publishing, rebuilt in pure Rust (nightly)...",
+    "icon": "https://raw.githubusercontent.com/Portable-Linux-Apps/Portable-Linux-Apps.github.io/main/icons/designcraft-nightly.png",
     "arch": ["x86_64"]
   },
   {
@@ -16380,6 +16410,12 @@
     "arch": ["x86_64"]
   },
   {
+    "packageName": "effectcraft-nightly",
+    "description": "Open-source motion graphics and visual effects, built in pure Rust (nightly)...",
+    "icon": "https://raw.githubusercontent.com/Portable-Linux-Apps/Portable-Linux-Apps.github.io/main/icons/effectcraft-nightly.png",
+    "arch": ["x86_64"]
+  },
+  {
     "packageName": "efxlve-launcher",
     "description": "Epic, GOG, Steam, Xbox, EA, Ubisoft, Battle.net, Amazon and Riot in one library, with an in-game overlay, achievements, cloud saves and Spotify/Discord presence...",
     "icon": "https://raw.githubusercontent.com/Portable-Linux-Apps/Portable-Linux-Apps.github.io/main/icons/efxlve-launcher.png",
@@ -18624,6 +18660,12 @@
     "arch": ["x86_64"]
   },
   {
+    "packageName": "figcraft-nightly",
+    "description": "Interface design and prototyping; an open-source, clean-room reimplementation of collaborative design workflows in pure Rust (nightly)...",
+    "icon": "https://raw.githubusercontent.com/Portable-Linux-Apps/Portable-Linux-Apps.github.io/main/icons/figcraft-nightly.png",
+    "arch": ["x86_64"]
+  },
+  {
     "packageName": "figma-linux",
     "description": "First interface design tool based in the browser, graphics...",
     "icon": "https://raw.githubusercontent.com/Portable-Linux-Apps/Portable-Linux-Apps.github.io/main/icons/figma-linux.png",
@@ -18789,6 +18831,12 @@
     "packageName": "filmcraft",
     "description": "Professional, open-source video editing, rebuilt from scratch in Rust...",
     "icon": "https://raw.githubusercontent.com/Portable-Linux-Apps/Portable-Linux-Apps.github.io/main/icons/filmcraft.png",
+    "arch": ["x86_64"]
+  },
+  {
+    "packageName": "filmcraft-nightly",
+    "description": "Professional, open-source video editing, rebuilt from scratch in Rust (nightly)...",
+    "icon": "https://raw.githubusercontent.com/Portable-Linux-Apps/Portable-Linux-Apps.github.io/main/icons/filmcraft-nightly.png",
     "arch": ["x86_64"]
   },
   {
@@ -23007,6 +23055,12 @@
     "packageName": "gridcraft",
     "description": "An open-source spreadsheet app, written in pure Rust...",
     "icon": "https://raw.githubusercontent.com/Portable-Linux-Apps/Portable-Linux-Apps.github.io/main/icons/gridcraft.png",
+    "arch": ["x86_64"]
+  },
+  {
+    "packageName": "gridcraft-nightly",
+    "description": "An open-source spreadsheet app, written in pure Rust (nightly)...",
+    "icon": "https://raw.githubusercontent.com/Portable-Linux-Apps/Portable-Linux-Apps.github.io/main/icons/gridcraft-nightly.png",
     "arch": ["x86_64"]
   },
   {
@@ -30783,6 +30837,12 @@
     "packageName": "lightcraft",
     "description": "An open-source photo library and raw developer that runs on your machine...",
     "icon": "https://raw.githubusercontent.com/Portable-Linux-Apps/Portable-Linux-Apps.github.io/main/icons/lightcraft.png",
+    "arch": ["x86_64"]
+  },
+  {
+    "packageName": "lightcraft-nightly",
+    "description": "An open-source photo library and raw developer that runs on your machine (nightly)...",
+    "icon": "https://raw.githubusercontent.com/Portable-Linux-Apps/Portable-Linux-Apps.github.io/main/icons/lightcraft-nightly.png",
     "arch": ["x86_64"]
   },
   {
@@ -44304,6 +44364,12 @@
     "arch": ["x86_64"]
   },
   {
+    "packageName": "pdfcraft-nightly",
+    "description": "read, organize, combine, split and secure (nightly)...",
+    "icon": "https://raw.githubusercontent.com/Portable-Linux-Apps/Portable-Linux-Apps.github.io/main/icons/pdfcraft-nightly.png",
+    "arch": ["x86_64"]
+  },
+  {
     "packageName": "pdfcube",
     "description": "PDFCube is a PDF presentation viewer with animated transitions, automatic slide timing, and keyboard-controlled zoom. It brings cube rotations, page flips, shattering glass, and smooth fades to slide decks from LaTeX Beamer and office suites...",
     "icon": "https://raw.githubusercontent.com/Portable-Linux-Apps/Portable-Linux-Apps.github.io/main/icons/pdfcube.png",
@@ -44895,6 +44961,12 @@
     "packageName": "photocraft",
     "description": "The open-source image editor you already know how to use...",
     "icon": "https://raw.githubusercontent.com/Portable-Linux-Apps/Portable-Linux-Apps.github.io/main/icons/photocraft.png",
+    "arch": ["x86_64"]
+  },
+  {
+    "packageName": "photocraft-nightly",
+    "description": "The open-source image editor you already know how to use (nightly)...",
+    "icon": "https://raw.githubusercontent.com/Portable-Linux-Apps/Portable-Linux-Apps.github.io/main/icons/photocraft-nightly.png",
     "arch": ["x86_64"]
   },
   {
@@ -54264,6 +54336,12 @@
     "arch": ["x86_64"]
   },
   {
+    "packageName": "silex",
+    "description": "Pure-native offline Markdown knowledge base, daily notes, EPUB and PDF reader, and handwriting notebook with LAN sync...",
+    "icon": "https://raw.githubusercontent.com/Portable-Linux-Apps/Portable-Linux-Apps.github.io/main/icons/silex.png",
+    "arch": ["x86_64","aarch64"]
+  },
+  {
     "packageName": "silex-desktop",
     "description": "This is the official Silex desktop version...",
     "icon": "https://raw.githubusercontent.com/Portable-Linux-Apps/Portable-Linux-Apps.github.io/main/icons/silex-desktop.png",
@@ -55806,6 +55884,12 @@
     "arch": ["x86_64"]
   },
   {
+    "packageName": "soundcraft-nightly",
+    "description": "An open-source digital audio workstation, written in pure Rust (nightly)...",
+    "icon": "https://raw.githubusercontent.com/Portable-Linux-Apps/Portable-Linux-Apps.github.io/main/icons/soundcraft-nightly.png",
+    "arch": ["x86_64"]
+  },
+  {
     "packageName": "soundhop",
     "description": "Hop audio between Linux boxes on your local network without manual pactl plumbing or broken streams....",
     "icon": "https://raw.githubusercontent.com/Portable-Linux-Apps/Portable-Linux-Apps.github.io/main/icons/soundhop.png",
@@ -56277,6 +56361,12 @@
     "packageName": "spm",
     "description": "A simple CLI package manager written in bash mainly for AppImages...",
     "icon": "https://raw.githubusercontent.com/Portable-Linux-Apps/Portable-Linux-Apps.github.io/main/icons/spm.png",
+    "arch": ["x86_64"]
+  },
+  {
+    "packageName": "spokenly",
+    "description": "Spokenly types speech into the focused Linux app with a keyboard shortcut. It is proprietary and offers free offline dictation...",
+    "icon": "https://raw.githubusercontent.com/Portable-Linux-Apps/Portable-Linux-Apps.github.io/main/icons/spokenly.png",
     "arch": ["x86_64"]
   },
   {
@@ -57135,6 +57225,12 @@
     "packageName": "stencilcraft",
     "description": "Cutting prep tool. This is in very early development and is not yet ready for users yet....",
     "icon": "https://raw.githubusercontent.com/Portable-Linux-Apps/Portable-Linux-Apps.github.io/main/icons/stencilcraft.png",
+    "arch": ["x86_64","aarch64"]
+  },
+  {
+    "packageName": "stencilcraft-nightly",
+    "description": "Cutting prep tool. This is in very early development and is not yet ready for users yet (nightly)...",
+    "icon": "https://raw.githubusercontent.com/Portable-Linux-Apps/Portable-Linux-Apps.github.io/main/icons/stencilcraft-nightly.png",
     "arch": ["x86_64","aarch64"]
   },
   {
@@ -59832,6 +59928,12 @@
     "arch": ["x86_64"]
   },
   {
+    "packageName": "texturecraft-nightly",
+    "description": "An open-source, 3D texture painting workflow written from scratch in pure Rust (nightly)...",
+    "icon": "https://raw.githubusercontent.com/Portable-Linux-Apps/Portable-Linux-Apps.github.io/main/icons/texturecraft-nightly.png",
+    "arch": ["x86_64"]
+  },
+  {
     "packageName": "texturelab",
     "description": "Free, Cross-Platform, GPU-Accelerated Procedural Texture Generator...",
     "icon": "https://raw.githubusercontent.com/Portable-Linux-Apps/Portable-Linux-Apps.github.io/main/icons/texturelab.png",
@@ -60471,6 +60573,12 @@
     "packageName": "tinywiibackupmanager",
     "description": "⭐ A tiny game backup and homebrew app manager for the Wii...",
     "icon": "https://raw.githubusercontent.com/Portable-Linux-Apps/Portable-Linux-Apps.github.io/main/icons/tinywiibackupmanager.png",
+    "arch": ["x86_64","aarch64"]
+  },
+  {
+    "packageName": "tio-gui",
+    "description": "Lightweight cross-platform serial terminal GUI built around tio with auto-reconnect, structured logging, and Modbus RTU support...",
+    "icon": "https://raw.githubusercontent.com/Portable-Linux-Apps/Portable-Linux-Apps.github.io/main/icons/tio-gui.png",
     "arch": ["x86_64","aarch64"]
   },
   {
@@ -63195,6 +63303,12 @@
     "packageName": "vectorcraft",
     "description": "Fast, open-source vector illustration, reimagined in pure Rust...",
     "icon": "https://raw.githubusercontent.com/Portable-Linux-Apps/Portable-Linux-Apps.github.io/main/icons/vectorcraft.png",
+    "arch": ["x86_64"]
+  },
+  {
+    "packageName": "vectorcraft-nightly",
+    "description": "Fast, open-source vector illustration, reimagined in pure Rust (nightly)...",
+    "icon": "https://raw.githubusercontent.com/Portable-Linux-Apps/Portable-Linux-Apps.github.io/main/icons/vectorcraft-nightly.png",
     "arch": ["x86_64"]
   },
   {
@@ -66483,6 +66597,12 @@
     "packageName": "wordcraft",
     "description": "An open-source word processor, written in pure Rust...",
     "icon": "https://raw.githubusercontent.com/Portable-Linux-Apps/Portable-Linux-Apps.github.io/main/icons/wordcraft.png",
+    "arch": ["x86_64"]
+  },
+  {
+    "packageName": "wordcraft-nightly",
+    "description": "An open-source word processor, written in pure Rust (nightly)...",
+    "icon": "https://raw.githubusercontent.com/Portable-Linux-Apps/Portable-Linux-Apps.github.io/main/icons/wordcraft-nightly.png",
     "arch": ["x86_64"]
   },
   {
