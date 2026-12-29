@@ -3138,6 +3138,12 @@
     "arch": ["x86_64","aarch64"]
   },
   {
+    "packageName": "appman-gui",
+    "description": "Desktop interface for browsing, installing and updating AppImages with AM or AppMan...",
+    "icon": "https://raw.githubusercontent.com/Portable-Linux-Apps/Portable-Linux-Apps.github.io/main/icons/appman-gui.png",
+    "arch": ["x86_64"]
+  },
+  {
     "packageName": "appmanager",
     "description": "MacOS style AppImage installer and management application...",
     "icon": "https://raw.githubusercontent.com/Portable-Linux-Apps/Portable-Linux-Apps.github.io/main/icons/appmanager.png",
@@ -37513,9 +37519,21 @@
   },
   {
     "packageName": "nectarlink",
-    "description": "Your Android phone and your PC, working as one. Windows and Linux. Local-first, end-to-end encrypted, no account....",
+    "description": "Your Android phone and your PC, working as one. Windows, Mac and Linux. Local-first, end-to-end encrypted, no account...",
     "icon": "https://raw.githubusercontent.com/Portable-Linux-Apps/Portable-Linux-Apps.github.io/main/icons/nectarlink.png",
-    "arch": ["x86_64"]
+    "arch": ["x86_64","aarch64"]
+  },
+  {
+    "packageName": "nectarlink-canary",
+    "description": "Your Android phone and your PC, working as one. Windows, Mac and Linux. Local-first, end-to-end encrypted, no account...",
+    "icon": "https://raw.githubusercontent.com/Portable-Linux-Apps/Portable-Linux-Apps.github.io/main/icons/nectarlink-canary.png",
+    "arch": ["x86_64","aarch64"]
+  },
+  {
+    "packageName": "nectarlink-nightly",
+    "description": "Your Android phone and your PC, working as one. Windows, Mac and Linux. Local-first, end-to-end encrypted, no account...",
+    "icon": "https://raw.githubusercontent.com/Portable-Linux-Apps/Portable-Linux-Apps.github.io/main/icons/nectarlink-nightly.png",
+    "arch": ["x86_64","aarch64"]
   },
   {
     "packageName": "neetan",
@@ -58414,6 +58432,12 @@
     "description": "Switch ROM converter for Windows, macOS, and Linux. Convert NSP and XCI dumps (or firmware) to DNSP, DXCI, or compressed format....",
     "icon": "https://raw.githubusercontent.com/Portable-Linux-Apps/Portable-Linux-Apps.github.io/main/icons/switch-rom-converter.png",
     "arch": ["x86_64","aarch64"]
+  },
+  {
+    "packageName": "switchblade",
+    "description": "Native keyboard launcher for macOS and Linux, written in Blood...",
+    "icon": "https://raw.githubusercontent.com/Portable-Linux-Apps/Portable-Linux-Apps.github.io/main/icons/switchblade.png",
+    "arch": ["x86_64"]
   },
   {
     "packageName": "switchboard",
