@@ -66288,6 +66288,12 @@
     "arch": ["x86_64","aarch64"]
   },
   {
+    "packageName": "winharbor",
+    "description": "Run Windows apps and games on Linux with Wine. Open files in place, manage apps and launch games from your desktop...",
+    "icon": "https://raw.githubusercontent.com/Portable-Linux-Apps/Portable-Linux-Apps.github.io/main/icons/winharbor.png",
+    "arch": ["x86_64"]
+  },
+  {
     "packageName": "winpodx",
     "description": "Windows apps as native Linux windows — real icons, real WM_CLASS, pin-to-taskbar. FreeRDP RemoteApp over dockur/windows. No permanent full-screen desktop, no manual setup...",
     "icon": "https://raw.githubusercontent.com/Portable-Linux-Apps/Portable-Linux-Apps.github.io/main/icons/winpodx.png",
