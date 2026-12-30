@@ -11790,6 +11790,12 @@
     "arch": ["x86_64"]
   },
   {
+    "packageName": "courage-reborn",
+    "description": "Twilight Princess PC Port...",
+    "icon": "https://raw.githubusercontent.com/Portable-Linux-Apps/Portable-Linux-Apps.github.io/main/icons/courage-reborn.png",
+    "arch": ["x86_64"]
+  },
+  {
     "packageName": "coursecraft",
     "description": "Open-source, clean-room eLearning authoring tool in Rust. Publish to SCORM, cmi5, xAPI and LTI....",
     "icon": "https://raw.githubusercontent.com/Portable-Linux-Apps/Portable-Linux-Apps.github.io/main/icons/coursecraft.png",
