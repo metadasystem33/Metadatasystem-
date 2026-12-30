@@ -3,7 +3,7 @@
 | [Back to Home](index.md) | [Back to Applications](apps.md)
 | --- | --- |
 
-#### Here are listed **1109** programs and **10** items for this category.
+#### Here are listed **1110** programs and **10** items for this category.
 
 
 <div id="app-search-box" style="margin: 1em 0;">
@@ -645,6 +645,7 @@
 | <img loading="lazy" src="icons/n8n-desktop.png" width="48" height="48"><span class="arch-data" data-arch="x86_64" hidden></span> | [***n8n-desktop***](apps/n8n-desktop.md) | *no manual Node.js environment configuration required, no Docker installation needed.*..[ *read more* ](apps/n8n-desktop.md)*!* | [*blob*](https://github.com/ivan-hc/AM/blob/main/programs/x86_64/n8n-desktop) **/** [*raw*](https://raw.githubusercontent.com/ivan-hc/AM/main/programs/x86_64/n8n-desktop) |
 | <img loading="lazy" src="icons/nak.png" width="48" height="48"><span class="arch-data" data-arch="x86_64 aarch64" hidden></span> | [***nak***](apps/nak.md) | *A CLI tool for doing all things nostr.*..[ *read more* ](apps/nak.md)*!* | [*blob*](https://github.com/ivan-hc/AM/blob/main/programs/x86_64/nak) **/** [*raw*](https://raw.githubusercontent.com/ivan-hc/AM/main/programs/x86_64/nak) |
 | <img loading="lazy" src="icons/nami.png" width="48" height="48"><span class="arch-data" data-arch="x86_64" hidden></span> | [***nami***](apps/nami.md) | *A clean and tidy decentralized package manager.*..[ *read more* ](apps/nami.md)*!* | [*blob*](https://github.com/ivan-hc/AM/blob/main/programs/x86_64/nami) **/** [*raw*](https://raw.githubusercontent.com/ivan-hc/AM/main/programs/x86_64/nami) |
+| <img loading="lazy" src="icons/nano-node.png" width="48" height="48"><span class="arch-data" data-arch="x86_64" hidden></span> | [***nano-node***](apps/nano-node.md) | *nano_node daemon and nano_rpc server.*..[ *read more* ](apps/nano-node.md)*!* | [*blob*](https://github.com/ivan-hc/AM/blob/main/programs/x86_64/nano-node) **/** [*raw*](https://raw.githubusercontent.com/ivan-hc/AM/main/programs/x86_64/nano-node) |
 | <img loading="lazy" src="icons/nap.png" width="48" height="48"><span class="arch-data" data-arch="x86_64" hidden></span> | [***nap***](apps/nap.md) | *Code spippets in your terminal.*..[ *read more* ](apps/nap.md)*!* | [*blob*](https://github.com/ivan-hc/AM/blob/main/programs/x86_64/nap) **/** [*raw*](https://raw.githubusercontent.com/ivan-hc/AM/main/programs/x86_64/nap) |
 | <img loading="lazy" src="icons/nautilo.png" width="48" height="48"><span class="arch-data" data-arch="x86_64" hidden></span> | [***nautilo***](apps/nautilo.md) | *Nautilo runs on your machine, organizing CLI tools like Codex, Claude Code, and Kimi Code into a team with defined roles and boundaries.*..[ *read more* ](apps/nautilo.md)*!* | [*blob*](https://github.com/ivan-hc/AM/blob/main/programs/x86_64/nautilo) **/** [*raw*](https://raw.githubusercontent.com/ivan-hc/AM/main/programs/x86_64/nautilo) |
 | <img loading="lazy" src="icons/navi.png" width="48" height="48"><span class="arch-data" data-arch="x86_64" hidden></span> | [***navi***](apps/navi.md) | *An interactive cheatsheet tool for the command-line.*..[ *read more* ](apps/navi.md)*!* | [*blob*](https://github.com/ivan-hc/AM/blob/main/programs/x86_64/navi) **/** [*raw*](https://raw.githubusercontent.com/ivan-hc/AM/main/programs/x86_64/navi) |

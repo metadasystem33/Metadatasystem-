@@ -37254,6 +37254,12 @@
     "arch": ["x86_64","aarch64"]
   },
   {
+    "packageName": "nano-node",
+    "description": "nano_node daemon and nano_rpc server...",
+    "icon": "https://raw.githubusercontent.com/Portable-Linux-Apps/Portable-Linux-Apps.github.io/main/icons/nano-node.png",
+    "arch": ["x86_64"]
+  },
+  {
     "packageName": "nanodesk",
     "description": "A desktop controller for the Neural DSP Nano Cortex, for macOS, Windows and Linux....",
     "icon": "https://raw.githubusercontent.com/Portable-Linux-Apps/Portable-Linux-Apps.github.io/main/icons/nanodesk.png",
@@ -37521,12 +37527,6 @@
     "packageName": "nectarlink",
     "description": "Your Android phone and your PC, working as one. Windows, Mac and Linux. Local-first, end-to-end encrypted, no account...",
     "icon": "https://raw.githubusercontent.com/Portable-Linux-Apps/Portable-Linux-Apps.github.io/main/icons/nectarlink.png",
-    "arch": ["x86_64","aarch64"]
-  },
-  {
-    "packageName": "nectarlink-canary",
-    "description": "Your Android phone and your PC, working as one. Windows, Mac and Linux. Local-first, end-to-end encrypted, no account...",
-    "icon": "https://raw.githubusercontent.com/Portable-Linux-Apps/Portable-Linux-Apps.github.io/main/icons/nectarlink-canary.png",
     "arch": ["x86_64","aarch64"]
   },
   {
@@ -56140,6 +56140,12 @@
     "description": "every change is checked against its spec. CLI, desktop app, Node SDK (@speclink/engine), and server....",
     "icon": "https://raw.githubusercontent.com/Portable-Linux-Apps/Portable-Linux-Apps.github.io/main/icons/speclink.png",
     "arch": ["x86_64","aarch64"]
+  },
+  {
+    "packageName": "specshell",
+    "description": "An Apache-2.0 Linux desktop shell for ChatGPT with Vim-style navigation, a configurable shortcuts, custom CSS and user scripts...",
+    "icon": "https://raw.githubusercontent.com/Portable-Linux-Apps/Portable-Linux-Apps.github.io/main/icons/specshell.png",
+    "arch": ["x86_64"]
   },
   {
     "packageName": "specter-ai",

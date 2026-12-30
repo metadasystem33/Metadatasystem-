@@ -3,7 +3,7 @@
 | [Back to Home](index.md) | [Back to Applications](apps.md)
 | --- | --- |
 
-#### Here are listed **421** portable programs NOT in AppImage format.
+#### Here are listed **422** portable programs NOT in AppImage format.
 
 
 <div id="app-search-box" style="margin: 1em 0;">
@@ -336,6 +336,7 @@
 | <img loading="lazy" src="icons/mp4grep.png" width="48" height="48"><span class="arch-data" data-arch="x86_64" hidden></span> | [***mp4grep***](apps/mp4grep.md) | *CLI for transcribing and searching audio/video files.*..[ *read more* ](apps/mp4grep.md)*!* | [*blob*](https://github.com/ivan-hc/AM/blob/main/programs/x86_64/mp4grep) **/** [*raw*](https://raw.githubusercontent.com/ivan-hc/AM/main/programs/x86_64/mp4grep) |
 | <img loading="lazy" src="icons/nak.png" width="48" height="48"><span class="arch-data" data-arch="x86_64 aarch64" hidden></span> | [***nak***](apps/nak.md) | *A CLI tool for doing all things nostr.*..[ *read more* ](apps/nak.md)*!* | [*blob*](https://github.com/ivan-hc/AM/blob/main/programs/x86_64/nak) **/** [*raw*](https://raw.githubusercontent.com/ivan-hc/AM/main/programs/x86_64/nak) |
 | <img loading="lazy" src="icons/nami.png" width="48" height="48"><span class="arch-data" data-arch="x86_64" hidden></span> | [***nami***](apps/nami.md) | *A clean and tidy decentralized package manager.*..[ *read more* ](apps/nami.md)*!* | [*blob*](https://github.com/ivan-hc/AM/blob/main/programs/x86_64/nami) **/** [*raw*](https://raw.githubusercontent.com/ivan-hc/AM/main/programs/x86_64/nami) |
+| <img loading="lazy" src="icons/nano-node.png" width="48" height="48"><span class="arch-data" data-arch="x86_64" hidden></span> | [***nano-node***](apps/nano-node.md) | *nano_node daemon and nano_rpc server.*..[ *read more* ](apps/nano-node.md)*!* | [*blob*](https://github.com/ivan-hc/AM/blob/main/programs/x86_64/nano-node) **/** [*raw*](https://raw.githubusercontent.com/ivan-hc/AM/main/programs/x86_64/nano-node) |
 | <img loading="lazy" src="icons/nap.png" width="48" height="48"><span class="arch-data" data-arch="x86_64" hidden></span> | [***nap***](apps/nap.md) | *Code spippets in your terminal.*..[ *read more* ](apps/nap.md)*!* | [*blob*](https://github.com/ivan-hc/AM/blob/main/programs/x86_64/nap) **/** [*raw*](https://raw.githubusercontent.com/ivan-hc/AM/main/programs/x86_64/nap) |
 | <img loading="lazy" src="icons/naruto-arena.png" width="48" height="48"><span class="arch-data" data-arch="x86_64" hidden></span> | [***naruto-arena***](apps/naruto-arena.md) | *Naruto-based online multiplayer strategy game.*..[ *read more* ](apps/naruto-arena.md)*!* | [*blob*](https://github.com/ivan-hc/AM/blob/main/programs/x86_64/naruto-arena) **/** [*raw*](https://raw.githubusercontent.com/ivan-hc/AM/main/programs/x86_64/naruto-arena) |
 | <img loading="lazy" src="icons/navi.png" width="48" height="48"><span class="arch-data" data-arch="x86_64" hidden></span> | [***navi***](apps/navi.md) | *An interactive cheatsheet tool for the command-line.*..[ *read more* ](apps/navi.md)*!* | [*blob*](https://github.com/ivan-hc/AM/blob/main/programs/x86_64/navi) **/** [*raw*](https://raw.githubusercontent.com/ivan-hc/AM/main/programs/x86_64/navi) |
