@@ -12774,12 +12774,6 @@
     "arch": ["x86_64","aarch64"]
   },
   {
-    "packageName": "d2-web",
-    "description": "Lord of Destruction in your browser — the 1.13c engine reimplemented in C++ and compiled to WebAssembly. Bring your own game files...",
-    "icon": "https://raw.githubusercontent.com/Portable-Linux-Apps/Portable-Linux-Apps.github.io/main/icons/d2-web.png",
-    "arch": ["x86_64"]
-  },
-  {
     "packageName": "d2d",
     "description": "This cross platform project is a data conversion utility for industrial automation and engineers...",
     "icon": "https://raw.githubusercontent.com/Portable-Linux-Apps/Portable-Linux-Apps.github.io/main/icons/d2d.png",
@@ -22950,12 +22944,6 @@
     "arch": ["x86_64"]
   },
   {
-    "packageName": "graphite",
-    "description": "Local-first markdown note-taking app built with Tauri + React...",
-    "icon": "https://raw.githubusercontent.com/Portable-Linux-Apps/Portable-Linux-Apps.github.io/main/icons/graphite.png",
-    "arch": ["x86_64"]
-  },
-  {
     "packageName": "graphprime",
     "description": "Cross-platform prime number calculator with beautiful charts and excellent performance. Made with Tauri...",
     "icon": "https://raw.githubusercontent.com/Portable-Linux-Apps/Portable-Linux-Apps.github.io/main/icons/graphprime.png",
@@ -25275,12 +25263,6 @@
     "packageName": "ibis-office",
     "description": "The next-gen Office suite built with Rust & GPUI. Blazing-fast, memory-safe, and highly accurate editing for DOCX, XLSX, and PPTX with pixel-perfect rendering. Powered by DirectX, Metal, Vulkan & WebGPU for peak performance across Windows, macOS, Linux, and Web (Wasm)...",
     "icon": "https://raw.githubusercontent.com/Portable-Linux-Apps/Portable-Linux-Apps.github.io/main/icons/ibis-office.png",
-    "arch": ["x86_64"]
-  },
-  {
-    "packageName": "ibox",
-    "description": "Your games, back on the shelf. A game library for PC and console games on Windows, and on Steam Deck in preview, with real 3D game cases, controller support and one-click emulator setup....",
-    "icon": "https://raw.githubusercontent.com/Portable-Linux-Apps/Portable-Linux-Apps.github.io/main/icons/ibox.png",
     "arch": ["x86_64"]
   },
   {
@@ -29115,12 +29097,6 @@
     "packageName": "korda",
     "description": "Local, visual canvas to orchestrate AI agents and terminals...",
     "icon": "https://raw.githubusercontent.com/Portable-Linux-Apps/Portable-Linux-Apps.github.io/main/icons/korda.png",
-    "arch": ["x86_64"]
-  },
-  {
-    "packageName": "kore",
-    "description": "Independent AI programming desktop client for Windows and Linux/NixOS — with automatic IP switching, animated ASCII themes, 415 offline skills, community plugin store, and integrated profile...",
-    "icon": "https://raw.githubusercontent.com/Portable-Linux-Apps/Portable-Linux-Apps.github.io/main/icons/kore.png",
     "arch": ["x86_64"]
   },
   {
@@ -45108,12 +45084,6 @@
     "arch": ["x86_64"]
   },
   {
-    "packageName": "physics-optical-assistant",
-    "description": "Physics Optical Assistant....",
-    "icon": "https://raw.githubusercontent.com/Portable-Linux-Apps/Portable-Linux-Apps.github.io/main/icons/physics-optical-assistant.png",
-    "arch": ["x86_64"]
-  },
-  {
     "packageName": "phytograph",
     "description": "Point cloud processing for plant science research....",
     "icon": "https://raw.githubusercontent.com/Portable-Linux-Apps/Portable-Linux-Apps.github.io/main/icons/phytograph.png",
@@ -52989,12 +52959,6 @@
     "packageName": "scribedog",
     "description": "Private AI WYSIWYG Markdown editor with agentic chat & voice dictation. Open source, no cloud, no tracking...",
     "icon": "https://raw.githubusercontent.com/Portable-Linux-Apps/Portable-Linux-Apps.github.io/main/icons/scribedog.png",
-    "arch": ["x86_64"]
-  },
-  {
-    "packageName": "scribl",
-    "description": "Fast, lightweight, infinite-canvas drawing app powered by Tauri v2, React 19, and Rust...",
-    "icon": "https://raw.githubusercontent.com/Portable-Linux-Apps/Portable-Linux-Apps.github.io/main/icons/scribl.png",
     "arch": ["x86_64"]
   },
   {
