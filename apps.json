@@ -62061,7 +62061,13 @@
     "packageName": "twindesk",
     "description": "Use two computers as one desk. Share screens, mouse and keyboard, clipboard, files, sound, notifications, terminals and apps...",
     "icon": "https://raw.githubusercontent.com/Portable-Linux-Apps/Portable-Linux-Apps.github.io/main/icons/twindesk.png",
-    "arch": ["x86_64"]
+    "arch": ["x86_64","aarch64"]
+  },
+  {
+    "packageName": "twindesk-fullkvm",
+    "description": "TwinDesk Professional (FullKVM) — system service for UAC prompts, lock screen, Ctrl+Alt+Del and login screen access...",
+    "icon": "https://raw.githubusercontent.com/Portable-Linux-Apps/Portable-Linux-Apps.github.io/main/icons/twindesk-fullkvm.png",
+    "arch": ["x86_64","aarch64"]
   },
   {
     "packageName": "twinmap-forever",
@@ -64353,7 +64359,7 @@
     "packageName": "vita3k",
     "description": "Experimental PlayStation Vita emulator...",
     "icon": "https://raw.githubusercontent.com/Portable-Linux-Apps/Portable-Linux-Apps.github.io/main/icons/vita3k.png",
-    "arch": ["x86_64"]
+    "arch": ["x86_64","aarch64"]
   },
   {
     "packageName": "vitaeum-ac",
