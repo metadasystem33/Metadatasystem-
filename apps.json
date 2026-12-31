@@ -16140,6 +16140,12 @@
     "arch": ["x86_64"]
   },
   {
+    "packageName": "easyplay",
+    "description": "Open-source multiplatform cinema media player, self-hosted Stremio/Nuvio addon engine, Multi-Debrid and IPTV...",
+    "icon": "https://raw.githubusercontent.com/Portable-Linux-Apps/Portable-Linux-Apps.github.io/main/icons/easyplay.png",
+    "arch": ["x86_64","aarch64"]
+  },
+  {
     "packageName": "easyqueue",
     "description": "EasyQueue is a desktop application for inspecting, publishing, and managing messages across multiple message brokers from a single interface. Browse queues, view messages with a clean JSON viewer, publish payloads, and simplify debugging workflows for RabbitMQ, Amazon SQS, and more...",
     "icon": "https://raw.githubusercontent.com/Portable-Linux-Apps/Portable-Linux-Apps.github.io/main/icons/easyqueue.png",
