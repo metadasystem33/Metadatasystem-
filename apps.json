@@ -31146,6 +31146,12 @@
     "arch": ["x86_64"]
   },
   {
+    "packageName": "linnex-desktop",
+    "description": "Linnex Desktop is a desktop AI assistant that can compare files in a selected folder and use project memory...",
+    "icon": "https://raw.githubusercontent.com/Portable-Linux-Apps/Portable-Linux-Apps.github.io/main/icons/linnex-desktop.png",
+    "arch": ["x86_64","aarch64"]
+  },
+  {
     "packageName": "linphone",
     "description": "A libre SIP client...",
     "icon": "https://raw.githubusercontent.com/Portable-Linux-Apps/Portable-Linux-Apps.github.io/main/icons/linphone.png",
@@ -45870,6 +45876,12 @@
     "arch": ["x86_64"]
   },
   {
+    "packageName": "plainsight",
+    "description": "PlainSight explains source code in everyday language, with nine interactive views and support for 35 file types and 10 languages. Works offline without requiring AI...",
+    "icon": "https://raw.githubusercontent.com/Portable-Linux-Apps/Portable-Linux-Apps.github.io/main/icons/plainsight.png",
+    "arch": ["x86_64"]
+  },
+  {
     "packageName": "plainva",
     "description": "Plainva is an open-source, local-first editor for plain Markdown vaults. It aims to open existing Obsidian-compatible vaults directly from cloud storage and preserve file ownership...",
     "icon": "https://raw.githubusercontent.com/Portable-Linux-Apps/Portable-Linux-Apps.github.io/main/icons/plainva.png",
@@ -50332,6 +50344,12 @@
     "description": "A lightweight executable that schedules and triggers custom, recurring reminders via pop‑up notifications...",
     "icon": "https://raw.githubusercontent.com/Portable-Linux-Apps/Portable-Linux-Apps.github.io/main/icons/remindme.png",
     "arch": ["x86_64"]
+  },
+  {
+    "packageName": "remio",
+    "description": "it opens a Mac, Windows or Linux computer that runs Remio Host. It is proprietary (not open source)...",
+    "icon": "https://raw.githubusercontent.com/Portable-Linux-Apps/Portable-Linux-Apps.github.io/main/icons/remio.png",
+    "arch": ["x86_64","aarch64"]
   },
   {
     "packageName": "remio-host",
