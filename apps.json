@@ -4518,6 +4518,12 @@
     "arch": ["x86_64"]
   },
   {
+    "packageName": "autark",
+    "description": "Free open-source desktop app (Apache-2.0) in which a manager agent delegates work to specialist AI agents on your own computer, using your ChatGPT or Claude plan...",
+    "icon": "https://raw.githubusercontent.com/Portable-Linux-Apps/Portable-Linux-Apps.github.io/main/icons/autark.png",
+    "arch": ["x86_64"]
+  },
+  {
     "packageName": "authenticator",
     "description": "Unofficial. An application which generates 2FA code in realtime...",
     "icon": "https://raw.githubusercontent.com/Portable-Linux-Apps/Portable-Linux-Apps.github.io/main/icons/authenticator.png",
