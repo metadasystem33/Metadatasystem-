@@ -3,7 +3,7 @@
 | [Back to Home](index.md) | [Back to Applications](apps.md)
 | --- | --- |
 
-#### Here are listed **422** portable programs NOT in AppImage format.
+#### Here are listed **421** portable programs NOT in AppImage format.
 
 
 <div id="app-search-box" style="margin: 1em 0;">
@@ -289,7 +289,6 @@
 | <img loading="lazy" src="icons/ironwail.png" width="48" height="48"><span class="arch-data" data-arch="x86_64" hidden></span> | [***ironwail***](apps/ironwail.md) | *High-performance QuakeSpasm fork QuakeSpasm. A modern, cross-platform Quake game engine based on FitzQuake.*..[ *read more* ](apps/ironwail.md)*!* | [*blob*](https://github.com/ivan-hc/AM/blob/main/programs/x86_64/ironwail) **/** [*raw*](https://raw.githubusercontent.com/ivan-hc/AM/main/programs/x86_64/ironwail) |
 | <img loading="lazy" src="icons/jabref.png" width="48" height="48"><span class="arch-data" data-arch="x86_64" hidden></span> | [***jabref***](apps/jabref.md) | *Graphical Java application for managing BibTeX and biblatex (.bib) databases.*..[ *read more* ](apps/jabref.md)*!* | [*blob*](https://github.com/ivan-hc/AM/blob/main/programs/x86_64/jabref) **/** [*raw*](https://raw.githubusercontent.com/ivan-hc/AM/main/programs/x86_64/jabref) |
 | <img loading="lazy" src="icons/jellyfin.png" width="48" height="48"><span class="arch-data" data-arch="x86_64" hidden></span> | [***jellyfin***](apps/jellyfin.md) | *Media player. Stream to any device from your own server.*..[ *read more* ](apps/jellyfin.md)*!* | [*blob*](https://github.com/ivan-hc/AM/blob/main/programs/x86_64/jellyfin) **/** [*raw*](https://raw.githubusercontent.com/ivan-hc/AM/main/programs/x86_64/jellyfin) |
-| <img loading="lazy" src="icons/jgrasp.png" width="48" height="48"><span class="arch-data" data-arch="x86_64" hidden></span> | [***jgrasp***](apps/jgrasp.md) | *An IDE with Visualizations for Improving Software Comprehensibility.*..[ *read more* ](apps/jgrasp.md)*!* | [*blob*](https://github.com/ivan-hc/AM/blob/main/programs/x86_64/jgrasp) **/** [*raw*](https://raw.githubusercontent.com/ivan-hc/AM/main/programs/x86_64/jgrasp) |
 | <img loading="lazy" src="icons/jless.png" width="48" height="48"><span class="arch-data" data-arch="x86_64" hidden></span> | [***jless***](apps/jless.md) | *CLI JSON viewer designed for reading, exploring, and searching.*..[ *read more* ](apps/jless.md)*!* | [*blob*](https://github.com/ivan-hc/AM/blob/main/programs/x86_64/jless) **/** [*raw*](https://raw.githubusercontent.com/ivan-hc/AM/main/programs/x86_64/jless) |
 | <img loading="lazy" src="icons/jnv.png" width="48" height="48"><span class="arch-data" data-arch="x86_64" hidden></span> | [***jnv***](apps/jnv.md) | *Interactive JSON filter using jq.*..[ *read more* ](apps/jnv.md)*!* | [*blob*](https://github.com/ivan-hc/AM/blob/main/programs/x86_64/jnv) **/** [*raw*](https://raw.githubusercontent.com/ivan-hc/AM/main/programs/x86_64/jnv) |
 | <img loading="lazy" src="icons/jottem.png" width="48" height="48"><span class="arch-data" data-arch="x86_64" hidden></span> | [***jottem***](apps/jottem.md) | *A lean, low friction terminal app for managing markdown notes.*..[ *read more* ](apps/jottem.md)*!* | [*blob*](https://github.com/ivan-hc/AM/blob/main/programs/x86_64/jottem) **/** [*raw*](https://raw.githubusercontent.com/ivan-hc/AM/main/programs/x86_64/jottem) |

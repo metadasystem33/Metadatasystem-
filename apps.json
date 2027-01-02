@@ -4506,12 +4506,6 @@
     "arch": ["x86_64"]
   },
   {
-    "packageName": "auryo",
-    "description": "An audio/music desktop client for SoundCloud...",
-    "icon": "https://raw.githubusercontent.com/Portable-Linux-Apps/Portable-Linux-Apps.github.io/main/icons/auryo.png",
-    "arch": ["x86_64"]
-  },
-  {
     "packageName": "ausha",
     "description": "Fast  audio teleportation latency ~80ms on avg....",
     "icon": "https://raw.githubusercontent.com/Portable-Linux-Apps/Portable-Linux-Apps.github.io/main/icons/ausha.png",
@@ -7830,12 +7824,6 @@
     "arch": ["x86_64"]
   },
   {
-    "packageName": "cable-planner",
-    "description": "draw the signal flow, get real cable lengths, patch lists, BOM and QR labels, ATEM multiviewer and Blackmagic Videohub routing. Offline-first Electron + React....",
-    "icon": "https://raw.githubusercontent.com/Portable-Linux-Apps/Portable-Linux-Apps.github.io/main/icons/cable-planner.png",
-    "arch": ["x86_64","aarch64"]
-  },
-  {
     "packageName": "cables-gl",
     "description": "A tool for creating beautiful interactive content. With an easy to navigate interface and real time visuals...",
     "icon": "https://raw.githubusercontent.com/Portable-Linux-Apps/Portable-Linux-Apps.github.io/main/icons/cables-gl.png",
@@ -10599,12 +10587,6 @@
     "packageName": "clipy",
     "description": "Clipy is a fully open-source, bloat-free Electron desktop application for downloading and editing YouTube videos in their original quality without compression or re-encoding. It provides a clean, advanced, and completely free alternative to proprietary tools, with a strong emphasis on user privacy and a high-quality user experience...",
     "icon": "https://raw.githubusercontent.com/Portable-Linux-Apps/Portable-Linux-Apps.github.io/main/icons/clipy.png",
-    "arch": ["x86_64"]
-  },
-  {
-    "packageName": "clitrigger",
-    "description": "A command center for AI coding agents — run Claude, Gemini & Codex in parallel, each in its own git worktree...",
-    "icon": "https://raw.githubusercontent.com/Portable-Linux-Apps/Portable-Linux-Apps.github.io/main/icons/clitrigger.png",
     "arch": ["x86_64"]
   },
   {
@@ -19800,12 +19782,6 @@
     "arch": ["x86_64"]
   },
   {
-    "packageName": "fish-fillets-remake",
-    "description": "Attempting to implement fish fillets game logic with lua...",
-    "icon": "https://raw.githubusercontent.com/Portable-Linux-Apps/Portable-Linux-Apps.github.io/main/icons/fish-fillets-remake.png",
-    "arch": ["x86_64"]
-  },
-  {
     "packageName": "fishbone",
     "description": "projects, requirements, bugs, inspirations, version iterations and Obsidian knowledge base, and opens project data to Agent through MCP. Non-commercial license, commercial use requires authorization. ....",
     "icon": "https://raw.githubusercontent.com/Portable-Linux-Apps/Portable-Linux-Apps.github.io/main/icons/fishbone.png",
@@ -27816,12 +27792,6 @@
     "arch": ["x86_64"]
   },
   {
-    "packageName": "jgrasp",
-    "description": "An IDE with Visualizations for Improving Software Comprehensibility...",
-    "icon": "https://raw.githubusercontent.com/Portable-Linux-Apps/Portable-Linux-Apps.github.io/main/icons/jgrasp.png",
-    "arch": ["x86_64"]
-  },
-  {
     "packageName": "jhentai",
     "description": "A cross-platform manga app made for e-hentai & exhentai by Flutter...",
     "icon": "https://raw.githubusercontent.com/Portable-Linux-Apps/Portable-Linux-Apps.github.io/main/icons/jhentai.png",
@@ -29544,12 +29514,6 @@
     "arch": ["x86_64"]
   },
   {
-    "packageName": "kinoklip",
-    "description": "Kinoklip — fast, GPU-accelerated non-linear video editor for Linux (Qt 6 + FFmpeg)....",
-    "icon": "https://raw.githubusercontent.com/Portable-Linux-Apps/Portable-Linux-Apps.github.io/main/icons/kinoklip.png",
-    "arch": ["x86_64"]
-  },
-  {
     "packageName": "kinopio",
     "description": "Thinking canvas for new ideas and hard problems...",
     "icon": "https://raw.githubusercontent.com/Portable-Linux-Apps/Portable-Linux-Apps.github.io/main/icons/kinopio.png",
@@ -31119,12 +31083,6 @@
     "packageName": "larecomp",
     "description": "A static recompilation project for Windows, MacOS and Linux (x86-64), built on the ReXGlue SDK....",
     "icon": "https://raw.githubusercontent.com/Portable-Linux-Apps/Portable-Linux-Apps.github.io/main/icons/larecomp.png",
-    "arch": ["x86_64"]
-  },
-  {
-    "packageName": "larp-gui",
-    "description": "GUI installer, updater and configurator for the official larp packages (Linux and Windows). Only the GUI; no port or title files included....",
-    "icon": "https://raw.githubusercontent.com/Portable-Linux-Apps/Portable-Linux-Apps.github.io/main/icons/larp-gui.png",
     "arch": ["x86_64"]
   },
   {
@@ -35010,12 +34968,6 @@
     "arch": ["x86_64"]
   },
   {
-    "packageName": "matrix-duo",
-    "description": "Morpheus-Werkzeuge, Werksabbild, Installer, Recovery, Startabbild, Kernel- und Treiber-Patches...",
-    "icon": "https://raw.githubusercontent.com/Portable-Linux-Apps/Portable-Linux-Apps.github.io/main/icons/matrix-duo.png",
-    "arch": ["x86_64"]
-  },
-  {
     "packageName": "mattermost-desktop",
     "description": "Secure collaboration across entire software development...",
     "icon": "https://raw.githubusercontent.com/Portable-Linux-Apps/Portable-Linux-Apps.github.io/main/icons/mattermost-desktop.png",
@@ -35068,12 +35020,6 @@
     "description": "3D CAD viewer and converter based on Qt + OpenCascade...",
     "icon": "https://raw.githubusercontent.com/Portable-Linux-Apps/Portable-Linux-Apps.github.io/main/icons/mayo.png",
     "arch": ["x86_64"]
-  },
-  {
-    "packageName": "mayros",
-    "description": "semantic memory, intelligent model routing, an MCP server, and 67+ integrations...",
-    "icon": "https://raw.githubusercontent.com/Portable-Linux-Apps/Portable-Linux-Apps.github.io/main/icons/mayros.png",
-    "arch": ["x86_64","aarch64"]
   },
   {
     "packageName": "mazesolver",
@@ -42597,12 +42543,6 @@
     "packageName": "openatc-ai",
     "description": "A cross platform AI ATC plugin for X-Plane-12...",
     "icon": "https://raw.githubusercontent.com/Portable-Linux-Apps/Portable-Linux-Apps.github.io/main/icons/openatc-ai.png",
-    "arch": ["x86_64"]
-  },
-  {
-    "packageName": "openaudible",
-    "description": "Download and manage your Audible audiobooks...",
-    "icon": "https://raw.githubusercontent.com/Portable-Linux-Apps/Portable-Linux-Apps.github.io/main/icons/openaudible.png",
     "arch": ["x86_64"]
   },
   {
@@ -51840,12 +51780,6 @@
     "arch": ["x86_64"]
   },
   {
-    "packageName": "recall",
-    "description": "Recall is a desktop app for browsing all AI coding session history across platform that exists on your machine from a single place...",
-    "icon": "https://raw.githubusercontent.com/Portable-Linux-Apps/Portable-Linux-Apps.github.io/main/icons/recall.png",
-    "arch": ["x86_64"]
-  },
-  {
     "packageName": "recast",
     "description": "Local-first screen recording and editing agent...",
     "icon": "https://raw.githubusercontent.com/Portable-Linux-Apps/Portable-Linux-Apps.github.io/main/icons/recast.png",
@@ -55344,12 +55278,6 @@
     "arch": ["x86_64"]
   },
   {
-    "packageName": "secret-of-goku",
-    "description": "Secret of Mana in the browser with Goku, overpowered combat, flight and story shortcuts. Bring your own ROM...",
-    "icon": "https://raw.githubusercontent.com/Portable-Linux-Apps/Portable-Linux-Apps.github.io/main/icons/secret-of-goku.png",
-    "arch": ["x86_64"]
-  },
-  {
     "packageName": "secretgator",
     "description": "Feed the gator, not the cloud. Local-first redaction for logs and configs before they reach an LLM (offline regex + soft privacy, stable placeholders, BYOK streaming analysis)....",
     "icon": "https://raw.githubusercontent.com/Portable-Linux-Apps/Portable-Linux-Apps.github.io/main/icons/secretgator.png",
@@ -56247,12 +56175,6 @@
     "packageName": "shoopdaloop",
     "description": "A (live) looping application with DAW elements...",
     "icon": "https://raw.githubusercontent.com/Portable-Linux-Apps/Portable-Linux-Apps.github.io/main/icons/shoopdaloop.png",
-    "arch": ["x86_64"]
-  },
-  {
-    "packageName": "shortcuts",
-    "description": "A cockpit built for AI — asynchronous multi-tasking, task orchestration, and collaborative code review for AI-assisted engineering....",
-    "icon": "https://raw.githubusercontent.com/Portable-Linux-Apps/Portable-Linux-Apps.github.io/main/icons/shortcuts.png",
     "arch": ["x86_64"]
   },
   {
@@ -62556,18 +62478,6 @@
     "arch": ["x86_64"]
   },
   {
-    "packageName": "theia-blueprint",
-    "description": "Building desktop-based products based on Eclipse Theia...",
-    "icon": "https://raw.githubusercontent.com/Portable-Linux-Apps/Portable-Linux-Apps.github.io/main/icons/theia-blueprint.png",
-    "arch": ["x86_64"]
-  },
-  {
-    "packageName": "theia-ide",
-    "description": "A modern and open IDE for cloud and desktop...",
-    "icon": "https://raw.githubusercontent.com/Portable-Linux-Apps/Portable-Linux-Apps.github.io/main/icons/theia-ide.png",
-    "arch": ["x86_64"]
-  },
-  {
     "packageName": "themagi",
     "description": "Local-first AI coaching for Super Smash Bros. Melee from Slippi .slp replays...",
     "icon": "https://raw.githubusercontent.com/Portable-Linux-Apps/Portable-Linux-Apps.github.io/main/icons/themagi.png",
@@ -63750,12 +63660,6 @@
     "arch": ["x86_64"]
   },
   {
-    "packageName": "trace-boardviewer",
-    "description": "Windows x64; experimental macOS Apple silicon and Linux x86-64...",
-    "icon": "https://raw.githubusercontent.com/Portable-Linux-Apps/Portable-Linux-Apps.github.io/main/icons/trace-boardviewer.png",
-    "arch": ["x86_64"]
-  },
-  {
     "packageName": "traceroost",
     "description": "Agentic AI monitoring and observability — OTEL traces and local log files from Copilot, Claude Code, Codex, and OpenCode. Token usage, cost, summaries, and efficiency insights. VS Code extension, npx, and Docker...",
     "icon": "https://raw.githubusercontent.com/Portable-Linux-Apps/Portable-Linux-Apps.github.io/main/icons/traceroost.png",
@@ -64576,12 +64480,6 @@
     "description": "🌱 Twig — Git client with automations and a command log...",
     "icon": "https://raw.githubusercontent.com/Portable-Linux-Apps/Portable-Linux-Apps.github.io/main/icons/twig.png",
     "arch": ["x86_64"]
-  },
-  {
-    "packageName": "twimshelf",
-    "description": "Save X posts and media to your own devices....",
-    "icon": "https://raw.githubusercontent.com/Portable-Linux-Apps/Portable-Linux-Apps.github.io/main/icons/twimshelf.png",
-    "arch": ["x86_64","aarch64"]
   },
   {
     "packageName": "twindesk",
