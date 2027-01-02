@@ -12708,6 +12708,12 @@
     "arch": ["x86_64"]
   },
   {
+    "packageName": "crogiolo",
+    "description": "Build and install apps from source, as .deb, .rpm or AppImage packages...",
+    "icon": "https://raw.githubusercontent.com/Portable-Linux-Apps/Portable-Linux-Apps.github.io/main/icons/crogiolo.png",
+    "arch": ["x86_64"]
+  },
+  {
     "packageName": "cromagrally",
     "description": "The wildest racing game since man invented the wheel!..",
     "icon": "https://raw.githubusercontent.com/Portable-Linux-Apps/Portable-Linux-Apps.github.io/main/icons/cromagrally.png",
@@ -38272,6 +38278,12 @@
     "description": "Mut Reader is an offline-first, privacy-focused Linux desktop e-reader and personal digital library archive. Built with Go, Wails v2, and Svelte, it encrypts all books, metadata, and reading progress at rest using Argon2id and XChaCha20-Poly1305. Features zero telemetry, format-agnostic storage, isolated readers (PDF, EPUB, FB2)....",
     "icon": "https://raw.githubusercontent.com/Portable-Linux-Apps/Portable-Linux-Apps.github.io/main/icons/mut-reader.png",
     "arch": ["x86_64"]
+  },
+  {
+    "packageName": "mutiny",
+    "description": "Linux desktop terminal with pane mobility and shared human+agent presence over MCP..",
+    "icon": "https://raw.githubusercontent.com/Portable-Linux-Apps/Portable-Linux-Apps.github.io/main/icons/mutiny.png",
+    "arch": ["x86_64","aarch64"]
   },
   {
     "packageName": "muttontext",
